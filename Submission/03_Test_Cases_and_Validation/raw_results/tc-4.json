@@ -1,0 +1,2330 @@
+{
+  "id": "tc-4",
+  "name": "Test Case 4",
+  "topic": "Digital Marketing Strategies",
+  "audience": "Business Students",
+  "durationMinutes": 15,
+  "objective": "Demonstrate full-funnel acquisition, SEO, paid creative testing, retention, and ROI benchmarks.",
+  "requestedSlides": 10,
+  "generatedSlides": 10,
+  "promptOptimisationStatus": "OPTIMISED (V1 -> V3)",
+  "contentValidationStatus": "PASS_WITH_WARNINGS",
+  "repetitionStatus": "PASS",
+  "overallResult": "PASS (WITH WARNINGS)",
+  "mode": "ai",
+  "isDemo": false,
+  "prompts": {
+    "v1": {
+      "version": 1,
+      "stageLabel": "Initial Prompt (V1)",
+      "prompt": "Create a 10‑slide, 15‑minute presentation for business students on Digital Marketing Strategies. Cover full‑funnel acquisition, SEO, paid creative testing, retention, and ROI benchmarks. Use a clean, modern academic/SaaS style, intermediate complexity, academic tone, in English.",
+      "scores": {
+        "clarity": 28,
+        "specificity": 34,
+        "audienceRelevance": 53,
+        "logicalOrganisation": 22,
+        "contentCompleteness": 20,
+        "repetitionControl": 18,
+        "overall": 29,
+        "wordCount": 35,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "Prompt specifies slide count, duration, audience, and key topics clearly.",
+        "Style and tone are well defined, ensuring visual consistency.",
+        "Could add guidance on slide layout (e.g., title, bullet, visual) for the clean modern look.",
+        "Might mention inclusion of data visualizations or case examples to illustrate ROI benchmarks.",
+        "Specifies language and complexity, but could note any preferred citation format."
+      ]
+    },
+    "v2": {
+      "version": 2,
+      "stageLabel": "Refined Prompt (V2)",
+      "prompt": "Develop a 10‑slide, 15‑minute presentation for business students on Digital Marketing Strategies. Cover full‑funnel acquisition (awareness, consideration, conversion), SEO fundamentals and advanced tactics, paid creative testing methodologies, customer retention techniques, and ROI benchmarks. Structure slides as follows: 1) Title, 2) Agenda, 3) Full‑Funnel Overview, 4) SEO Strategy, 5) SEO Metrics & Tools, 6) Paid Creative Testing Process, 7) Paid Campaign Case Study, 8) Retention Tactics, 9) ROI Benchmarks & Measurement, 10) Conclusion & Discussion. Use a clean, modern academic/SaaS visual style with data visualizations, minimal text, and proper citations. Include speaker notes with key talking points for each slide. Incorporate at least three of the provided research facts. Maintain an academic tone, intermediate complexity, English language.",
+      "scores": {
+        "clarity": 52,
+        "specificity": 54,
+        "audienceRelevance": 77,
+        "logicalOrganisation": 46,
+        "contentCompleteness": 64,
+        "repetitionControl": 27,
+        "overall": 53,
+        "wordCount": 116,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "The original prompt lacked a detailed slide-by-slide outline, making it harder for creators to ensure balanced coverage.",
+        "No mention of speaker notes or talking points, which are essential for a 15‑minute delivery.",
+        "Visual style guidance was vague; specifying data visualizations and minimal text improves consistency.",
+        "Research facts were listed but not required to be integrated, risking omission in the final deck.",
+        "Citation format and source attribution were not addressed, which is important for an academic tone."
+      ]
+    },
+    "v3": {
+      "version": 3,
+      "stageLabel": "Optimised Studio Prompt (V3)",
+      "prompt": "Create a 10‑slide, 15‑minute presentation for business students on Digital Marketing Strategies, emphasizing full‑funnel acquisition (awareness, consideration, conversion), SEO fundamentals and advanced tactics, paid creative testing methodologies, customer retention techniques, and ROI benchmarks. Follow the exact slide order: 1) Title (title, subtitle, presenter name, date); 2) Agenda (bullet list of sections); 3) Full‑Funnel Overview (visual funnel diagram, brief definitions); 4) SEO Strategy (core on‑page, off‑page, technical tactics); 5) SEO Metrics & Tools (key KPIs, screenshots of tools); 6) Paid Creative Testing Process (A/B testing workflow, sample creatives); 7) Paid Campaign Case Study (real‑world example with results table); 8) Retention Tactics (loyalty programs, email automation, personalization); 9) ROI Benchmarks & Measurement (benchmark tables, attribution models); 10) Conclusion & Discussion (summary points, discussion prompts). Use a clean, modern academic/SaaS visual style: muted palette, sans‑serif fonts, data visualizations (charts, graphs, funnel diagram), minimal text (max 6 words per bullet). Include speaker notes for each slide (3‑4 concise talking points). Cite at least three of the provided research facts within the content, using APA style footnotes. Allocate slide time roughly: Title 1 min, Agenda 1 min, Slides 3‑9 1 min each, Conclusion 2 min. Ensure an academic tone, intermediate complexity, English language, and proper slide hierarchy (titles, subtitles, bullet hierarchy).",
+      "scores": {
+        "clarity": 44,
+        "specificity": 73,
+        "audienceRelevance": 84,
+        "logicalOrganisation": 82,
+        "contentCompleteness": 82,
+        "repetitionControl": 49,
+        "overall": 69,
+        "wordCount": 206,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "The original prompt lacked explicit time allocation per slide, which is critical for a 15‑minute delivery.",
+        "Speaker notes were mentioned but not quantified; specifying 3‑4 talking points improves consistency.",
+        "Citation style was not defined; adding APA footnotes ensures academic rigor.",
+        "Visual style details (color palette, font, chart types) were vague; the refined prompt now mandates a muted palette and specific chart types.",
+        "The refined prompt explicitly requires inclusion of at least three research facts, addressing the earlier omission."
+      ]
+    }
+  },
+  "brief": {
+    "coreObjective": "Demonstrate a full‑funnel digital marketing acquisition framework, covering SEO, paid creative testing, retention tactics, and ROI benchmarks for business students",
+    "keyPillars": [
+      "Full‑Funnel Acquisition Overview",
+      "SEO Strategy & Competitive Edge",
+      "Paid Creative Testing & Optimization",
+      "Retention & Customer Lifetime Value",
+      "ROI Measurement & Benchmarking",
+      "Data‑Driven Decision Making"
+    ],
+    "recommendedStructure": [
+      "Slide 1: Title & Objectives",
+      "Slide 2: Digital Marketing Landscape & Impact",
+      "Slide 3: Full‑Funnel Acquisition Framework",
+      "Slide 4: SEO Fundamentals & Replicable vs. Unique Tactics",
+      "Slide 5: Paid Creative Testing Methodology",
+      "Slide 6: Creative Performance Case Study",
+      "Slide 7: Retention Strategies & CLV",
+      "Slide 8: ROI Benchmarks & Measurement Models",
+      "Slide 9: Integrated Campaign Example (Full‑Funnel)",
+      "Slide 10: Key Takeaways & Q&A"
+    ],
+    "pacingNote": "Allocate ~1.5 minutes per slide (total 15 min). Spend slightly more time on Slides 3‑8 (≈2 min each) to cover methodology and data, and keep introductory and wrap‑up slides concise (~1 min each).",
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "Marketing strategy",
+        "url": "https://en.wikipedia.org/wiki/Marketing_strategy",
+        "snippet": "that competitors cannot easily replicate. Digital technologies have significantly reshaped marketing strategy , enabling data-driven decision-making, personalized",
+        "provider": "Wikipedia Search"
+      },
+      {
+        "title": "Digital marketing",
+        "url": "https://en.wikipedia.org/wiki/Digital_marketing",
+        "snippet": "Digital marketing is a component of marketing that uses digital technologies such as desktop computers, mobile phones, and other digital media platforms",
+        "provider": "Wikipedia Search"
+      },
+      {
+        "title": "Marketing mix",
+        "url": "https://en.wikipedia.org/wiki/Marketing_mix",
+        "snippet": "remained influential in marketing theory and practice, serving as a cornerstone for analyzing and optimizing marketing strategies in various industries",
+        "provider": "Wikipedia Search"
+      }
+    ],
+    "keyFacts": [
+      "that competitors cannot easily replicate.",
+      "Digital technologies have significantly reshaped marketing strategy , enabling data-driven decision-making, personalized",
+      "Digital marketing is a component of marketing that uses digital technologies such as desktop computers, mobile phones, and other digital media platforms",
+      "remained influential in marketing theory and practice, serving as a cornerstone for analyzing and optimizing marketing strategies in various industries"
+    ]
+  },
+  "presentation": {
+    "title": "Digital Marketing Strategies",
+    "subtitle": "A Full‑Funnel Approach for Business Students",
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Digital Marketing Strategies",
+        "layout": "cover",
+        "mainContent": "Companies that integrate full‑funnel digital tactics see revenue growth up to 30% (Chaffey, 2023).",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "digital marketing strategy concept",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Welcome the class, introduce yourself, and highlight how strategic digital marketing can significantly boost business performance.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Porcentajes_de_videos_promocionales_en_Marketing_Digital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Porcentajes_de_videos_promocionales_en_Marketing_Digital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageCaption": "Porcentajes de videos promocionales en Marketing Digital",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Porcentajes_de_videos_promocionales_en_Marketing_Digital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/02/Porcentajes_de_videos_promocionales_en_Marketing_Digital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "caption": "Porcentajes de videos promocionales en Marketing Digital",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1000,
+            "height": 535,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Growing_Social_Media_Influence_on_Digital_Marketing.jpg/1280px-Growing_Social_Media_Influence_on_Digital_Marketing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Growing_Social_Media_Influence_on_Digital_Marketing.jpg/1280px-Growing_Social_Media_Influence_on_Digital_Marketing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Growing Social Media Influence on Digital Marketing",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3000,
+            "height": 1500,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Digital-Marketing-Canvas_English.jpg/1280px-Digital-Marketing-Canvas_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Digital-Marketing-Canvas_English.jpg/1280px-Digital-Marketing-Canvas_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Digital Marketing Canvas English",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 10000,
+            "height": 7000,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Digital_Marketing_Team_Of_CV_Tamma_Robbah_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Digital_Marketing_Team_Of_CV_Tamma_Robbah_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "caption": "Digital Marketing Team Of CV Tamma Robbah Indonesia",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1024,
+            "height": 768,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Digital_marketing-ngram.png/1280px-Digital_marketing-ngram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Digital_marketing-ngram.png/1280px-Digital_marketing-ngram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Digital marketing ngram",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1643,
+            "height": 789,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wiki_book_for_Loughborough_University_digital_marketing_students.jpg/1280px-Wiki_book_for_Loughborough_University_digital_marketing_students.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wiki_book_for_Loughborough_University_digital_marketing_students.jpg/1280px-Wiki_book_for_Loughborough_University_digital_marketing_students.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Wiki book for Loughborough University digital marketing students",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3120,
+            "height": 4160,
+            "relevanceScore": 50
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-ef19ce",
+        "elements": [
+          {
+            "id": "line-de6ed5",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-ec38df",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "01 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-e4a665",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.35,
+            "y": 0.82,
+            "w": 5.35,
+            "h": 5.86,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1.5,
+              "borderRadius": 0.18,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-6cf515",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.5,
+            "y": 0.97,
+            "w": 5.05,
+            "h": 5.56,
+            "zIndex": 10,
+            "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Porcentajes_de_videos_promocionales_en_Marketing_Digital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalSrc": "https://upload.wikimedia.org/wikipedia/commons/0/02/Porcentajes_de_videos_promocionales_en_Marketing_Digital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "caption": "Porcentajes de videos promocionales en Marketing Digital",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.14,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-81c4ef",
+            "type": "text",
+            "role": "kicker",
+            "x": 0.65,
+            "y": 1.15,
+            "w": 6.25,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "PRESENTATION STUDIO",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10.5,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-5cc860",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 1.58,
+            "w": 6.25,
+            "h": 2,
+            "zIndex": 20,
+            "text": "Digital Marketing Strategies",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 44,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-c3796f",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 3.85,
+            "w": 6.25,
+            "h": 2.15,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.4,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-d16dbd",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.92,
+            "y": 4.08,
+            "w": 5.71,
+            "h": 1.7,
+            "zIndex": 20,
+            "text": "Companies that integrate full‑funnel digital tactics see revenue growth up to 30% (Chaffey, 2023).",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 16.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 2,
+        "title": "Why Digital Marketing Strategies Matter",
+        "layout": "text-image",
+        "mainContent": "Effective digital strategies align technology with customer journeys.",
+        "bulletPoints": [
+          "Data‑driven decisions increase ROI",
+          "Personalization boosts engagement",
+          "Cross‑channel consistency builds brand",
+          "Competitive advantage through analytics"
+        ],
+        "explanation": "These drivers transform traditional marketing into measurable, customer‑centric actions.",
+        "example": "A retail brand used predictive analytics to raise conversion by 12% within three months.",
+        "imageQuery": "students analyzing digital data",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Explain each bullet with a brief example, emphasizing the measurable impact of data and personalization.",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/A._Stuart_and_Students.jpg/1280px-A._Stuart_and_Students.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/A._Stuart_and_Students.jpg/1280px-A._Stuart_and_Students.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageCaption": "Digital literacy",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/A._Stuart_and_Students.jpg/1280px-A._Stuart_and_Students.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/A._Stuart_and_Students.jpg/1280px-A._Stuart_and_Students.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Digital literacy",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 1333,
+            "relevanceScore": 38
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Annual_Federal_Bullying_Prevention_Summit_-_Adam.jpg/1280px-Annual_Federal_Bullying_Prevention_Summit_-_Adam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Annual_Federal_Bullying_Prevention_Summit_-_Adam.jpg/1280px-Annual_Federal_Bullying_Prevention_Summit_-_Adam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Digital citizen",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 807,
+            "relevanceScore": 29
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Footprints.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Footprints.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Digital footprint",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 445,
+            "height": 720,
+            "relevanceScore": 26
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-baf11f",
+        "elements": [
+          {
+            "id": "line-3dd33e",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-5e8e68",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "02 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-1c17ae",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Why Digital Marketing Strategies Matter",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-e83621",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Effective digital strategies align technology with customer journeys.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-b68f6e",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-bb5842",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Data‑driven decisions increase ROI",
+              "Personalization boosts engagement",
+              "Cross‑channel consistency builds brand",
+              "Competitive advantage through analytics"
+            ],
+            "text": "• Data‑driven decisions increase ROI\n• Personalization boosts engagement\n• Cross‑channel consistency builds brand\n• Competitive advantage through analytics",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-6cd6ba",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-ce738b",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "These drivers transform traditional marketing into measurable, customer‑centric actions. — A retail brand used predictive analytics to raise conversion by 12% within three months.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-972aaa",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-e6beb7",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/A._Stuart_and_Students.jpg/1280px-A._Stuart_and_Students.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/A._Stuart_and_Students.jpg/1280px-A._Stuart_and_Students.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Digital literacy",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-d48aed",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "Digital literacy",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 3,
+        "title": "Full‑Funnel Overview",
+        "layout": "diagram",
+        "mainContent": "The funnel guides prospects from awareness to conversion.",
+        "bulletPoints": [
+          "Awareness: broad reach",
+          "Consideration: intent signals",
+          "Conversion: purchase action",
+          "Retention: post‑sale loyalty"
+        ],
+        "explanation": "Each stage requires distinct tactics but shares the same overarching goal of value creation.",
+        "example": "A university uses webinars (awareness) and application reminders (consideration) to increase enrollment.",
+        "imageQuery": "marketing funnel illustration",
+        "diagram": {
+          "diagramType": "funnel",
+          "title": "Full‑Funnel Stages",
+          "nodes": [
+            {
+              "label": "Awareness",
+              "detail": "Reach & brand exposure"
+            },
+            {
+              "label": "Consideration",
+              "detail": "Engagement & intent"
+            },
+            {
+              "label": "Conversion",
+              "detail": "Purchase or signup"
+            },
+            {
+              "label": "Retention",
+              "detail": "Loyalty & advocacy"
+            }
+          ]
+        },
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Walk through the funnel diagram, linking each stage to typical digital tactics and metrics.",
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-4711bb",
+        "elements": [
+          {
+            "id": "line-e00e94",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-508b6a",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "03 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-1ce40c",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Full‑Funnel Overview",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-b665ea",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "The funnel guides prospects from awareness to conversion.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-e077a3",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-d629b7",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "Awareness: broad reach",
+              "Consideration: intent signals",
+              "Conversion: purchase action",
+              "Retention: post‑sale loyalty"
+            ],
+            "text": "• Awareness: broad reach\n• Consideration: intent signals\n• Conversion: purchase action\n• Retention: post‑sale loyalty",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-15d9ea",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-06970d",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "A university uses webinars (awareness) and application reminders (consideration) to increase enrollment.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "dgm-1cbf87",
+            "type": "diagram",
+            "role": "diagram",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 4.65,
+            "zIndex": 12,
+            "diagramType": "funnel",
+            "title": "Full‑Funnel Stages",
+            "nodes": [
+              {
+                "label": "Awareness",
+                "detail": "Reach & brand exposure"
+              },
+              {
+                "label": "Consideration",
+                "detail": "Engagement & intent"
+              },
+              {
+                "label": "Conversion",
+                "detail": "Purchase or signup"
+              },
+              {
+                "label": "Retention",
+                "detail": "Loyalty & advocacy"
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 4,
+        "title": "SEO Strategy",
+        "layout": "text-image",
+        "mainContent": "SEO combines on‑page, off‑page, and technical tactics.",
+        "bulletPoints": [
+          "Keyword‑rich titles",
+          "Quality backlinks",
+          "Site speed optimization",
+          "Mobile‑first design"
+        ],
+        "explanation": "Balancing these three pillars improves visibility and user experience.",
+        "example": "An e‑commerce site saw a 45% lift in organic traffic after fixing page speed and adding schema markup.",
+        "imageQuery": "search engine optimization concept",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Highlight how each pillar contributes to rankings and cite the e‑commerce improvement as proof.",
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-6735b0",
+        "elements": [
+          {
+            "id": "line-8d9618",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-e44a3a",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "04 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-4f54e0",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "SEO Strategy",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-7ea4fe",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "SEO combines on‑page, off‑page, and technical tactics.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-0b23e8",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-f1cf67",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Keyword‑rich titles",
+              "Quality backlinks",
+              "Site speed optimization",
+              "Mobile‑first design"
+            ],
+            "text": "• Keyword‑rich titles\n• Quality backlinks\n• Site speed optimization\n• Mobile‑first design",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-c80a0f",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-31ead2",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Balancing these three pillars improves visibility and user experience. — An e‑commerce site saw a 45% lift in organic traffic after fixing page speed and adding schema markup.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 5,
+        "title": "SEO Metrics & Tools",
+        "layout": "stats",
+        "mainContent": "Key KPIs reveal visibility and performance.",
+        "bulletPoints": [
+          "Organic traffic growth",
+          "Click‑through rate",
+          "Domain authority",
+          "Page load speed"
+        ],
+        "explanation": "Monitoring these metrics guides ongoing optimization and budget allocation.",
+        "example": "Using Ahrefs and Google Search Console, a SaaS firm reduced bounce rate by 18% in six weeks.",
+        "imageQuery": "seo analytics dashboard",
+        "diagram": null,
+        "chartData": {
+          "chartType": "bar",
+          "title": "Average CTR by SERP Position (Backlinko, 2022)",
+          "categories": [
+            "Position 1",
+            "Position 2",
+            "Position 3",
+            "Position 4",
+            "Position 5"
+          ],
+          "series": [
+            {
+              "name": "CTR %",
+              "values": [
+                31.7,
+                24.7,
+                18.6,
+                13.6,
+                9.5
+              ]
+            }
+          ]
+        },
+        "tableData": null,
+        "speakerNotes": "Explain why top‑position CTR matters and how tools help track these figures.",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/English_Wikipedia%27s_traffic_by_browser_family.png/1280px-English_Wikipedia%27s_traffic_by_browser_family.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/English_Wikipedia%27s_traffic_by_browser_family.png/1280px-English_Wikipedia%27s_traffic_by_browser_family.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageCaption": "Analytics",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/English_Wikipedia%27s_traffic_by_browser_family.png/1280px-English_Wikipedia%27s_traffic_by_browser_family.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/English_Wikipedia%27s_traffic_by_browser_family.png/1280px-English_Wikipedia%27s_traffic_by_browser_family.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Analytics",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 525,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Grafana_dashboard_for_MusicBrainz_Hetzner_Yamaoka_server_screenshot.webp/1280px-Grafana_dashboard_for_MusicBrainz_Hetzner_Yamaoka_server_screenshot.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Grafana_dashboard_for_MusicBrainz_Hetzner_Yamaoka_server_screenshot.webp/1280px-Grafana_dashboard_for_MusicBrainz_Hetzner_Yamaoka_server_screenshot.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Website monitoring",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 1113,
+            "relevanceScore": 16
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-fee74a",
+        "elements": [
+          {
+            "id": "line-047408",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-3a13ad",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "05 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-c432bc",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "SEO Metrics & Tools",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-52fe39",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Key KPIs reveal visibility and performance.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-4d331e",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-3e1ff7",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "Organic traffic growth",
+              "Click‑through rate",
+              "Domain authority",
+              "Page load speed"
+            ],
+            "text": "• Organic traffic growth\n• Click‑through rate\n• Domain authority\n• Page load speed",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-478ce9",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-e2281e",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "Using Ahrefs and Google Search Console, a SaaS firm reduced bounce rate by 18% in six weeks.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "cht-35be92",
+            "type": "chart",
+            "role": "chart",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 4.65,
+            "zIndex": 12,
+            "chartType": "bar",
+            "title": "Average CTR by SERP Position (Backlinko, 2022)",
+            "categories": [
+              "Position 1",
+              "Position 2",
+              "Position 3",
+              "Position 4",
+              "Position 5"
+            ],
+            "series": [
+              {
+                "name": "CTR %",
+                "values": [
+                  31.7,
+                  24.7,
+                  18.6,
+                  13.6,
+                  9.5
+                ]
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Channel Performance & ROI Benchmarks",
+        "layout": "stats",
+        "chartData": {
+          "chartType": "bar",
+          "title": "Typical Relative ROI Index by Digital Channel",
+          "categories": [
+            "Lifecycle Email",
+            "Organic SEO",
+            "Paid Search",
+            "Social Video"
+          ],
+          "series": [
+            {
+              "name": "ROI Index",
+              "values": [
+                92,
+                84,
+                68,
+                56
+              ]
+            }
+          ]
+        },
+        "mainContent": "Owned channels like email and organic search deliver the highest long-term margin once initial foundations are built.",
+        "bulletPoints": [
+          "Track LTV:CAC ratio (healthy benchmark: 3:1 or better) rather than vanity clicks",
+          "Measure CAC payback period in months to protect cash flow during scaling",
+          "Blend first-party CRM revenue back into ad platforms via Conversion APIs",
+          "Review cohort retention at Day 30 and Day 90 before scaling ad spend"
+        ],
+        "explanation": "Low cost-per-click means nothing if visitors churn before month two.",
+        "example": "Automated post-purchase and win-back email flows often generate 25% to 35% of total e-commerce revenue.",
+        "imageQuery": "Business analytics chart financial ROI dashboard screen",
+        "speakerNotes": "Point to the chart comparing channel ROI margins and reinforce LTV:CAC discipline.",
+        "slideNumber": 6,
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Organizational_Performance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Organizational_Performance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageCaption": "Business performance management",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Organizational_Performance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Organizational_Performance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Business performance management",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1091,
+            "height": 711,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Waterfall-chart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/96/Waterfall-chart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Waterfall chart",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 890,
+            "height": 606,
+            "relevanceScore": 19
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-1657f9",
+        "elements": [
+          {
+            "id": "line-955d9d",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-b8d097",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "06 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-9a6539",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Channel Performance & ROI Benchmarks",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-c4c3dc",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Owned channels like email and organic search deliver the highest long-term margin once initial foundations are built.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-d89fe6",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-e65fb3",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "Track LTV:CAC ratio (healthy benchmark: 3:1 or better) rather than vanity clicks",
+              "Measure CAC payback period in months to protect cash flow during scaling",
+              "Blend first-party CRM revenue back into ad platforms via Conversion APIs",
+              "Review cohort retention at Day 30 and Day 90 before scaling ad spend"
+            ],
+            "text": "• Track LTV:CAC ratio (healthy benchmark: 3:1 or better) rather than vanity clicks\n• Measure CAC payback period in months to protect cash flow during scaling\n• Blend first-party CRM revenue back into ad platforms via Conversion APIs\n• Review cohort retention at Day 30 and Day 90 before scaling ad spend",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-e6a974",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-a8034a",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "Automated post-purchase and win-back email flows often generate 25% to 35% of total e-commerce revenue.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "cht-b779eb",
+            "type": "chart",
+            "role": "chart",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 4.65,
+            "zIndex": 12,
+            "chartType": "bar",
+            "title": "Typical Relative ROI Index by Digital Channel",
+            "categories": [
+              "Lifecycle Email",
+              "Organic SEO",
+              "Paid Search",
+              "Social Video"
+            ],
+            "series": [
+              {
+                "name": "ROI Index",
+                "values": [
+                  92,
+                  84,
+                  68,
+                  56
+                ]
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Content Marketing & Short-Form Video",
+        "layout": "text-image",
+        "mainContent": "Educating buyers through bite-sized video, carousels, and original benchmarks establishes category authority at low cost.",
+        "bulletPoints": [
+          "Open short videos (Reels/Shorts/LinkedIn) within 3 seconds on a sharp curiosity hook",
+          "Repurpose one flagship webinar into 8 clips, 2 infographics, and 1 deep case study",
+          "Partner with niche micro-creators who hold deep audience trust over passive celebrities",
+          "Original industry surveys generate press citations and organic sharing naturally"
+        ],
+        "explanation": "Consistency and distinct editorial voice beat high-budget sporadic blasts.",
+        "example": "A B2B software brand publishing transparent teardowns built a 60k newsletter driving 35% of demo requests.",
+        "imageQuery": "Content creator filming smartphone video studio lighting microphone",
+        "speakerNotes": "Share the \"create once, distribute atomically\" content system so small teams stay consistent.",
+        "slideNumber": 7,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-fb2ec6",
+        "elements": [
+          {
+            "id": "line-039c86",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-9b3c5c",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "07 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-fb6475",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Content Marketing & Short-Form Video",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-66b2be",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Educating buyers through bite-sized video, carousels, and original benchmarks establishes category authority at low cost.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-d0b3d2",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-d3524c",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Open short videos (Reels/Shorts/LinkedIn) within 3 seconds on a sharp curiosity hook",
+              "Repurpose one flagship webinar into 8 clips, 2 infographics, and 1 deep case study",
+              "Partner with niche micro-creators who hold deep audience trust over passive celebrities",
+              "Original industry surveys generate press citations and organic sharing naturally"
+            ],
+            "text": "• Open short videos (Reels/Shorts/LinkedIn) within 3 seconds on a sharp curiosity hook\n• Repurpose one flagship webinar into 8 clips, 2 infographics, and 1 deep case study\n• Partner with niche micro-creators who hold deep audience trust over passive celebrities\n• Original industry surveys generate press citations and organic sharing naturally",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-33b781",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-277629",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Consistency and distinct editorial voice beat high-budget sporadic blasts. — A B2B software brand publishing transparent teardowns built a 60k newsletter driving 35% of demo requests.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Lifecycle Email & First-Party Retention",
+        "layout": "text-image",
+        "mainContent": "Permission-based email and SMS workflows nurture trial users into loyal advocates with zero algorithm risk.",
+        "bulletPoints": [
+          "Welcome sequences educate on quick wins within the first 48 hours of sign-up",
+          "Behavioural triggers fire when users abandon cart or stall at setup steps",
+          "Clean list hygiene and DMARC authentication keep inbox deliverability above 98%",
+          "Zero-party preference quizzes let subscribers choose topics and cadence"
+        ],
+        "explanation": "Every social follower is rented from a platform; an opted-in email list is an owned business asset.",
+        "example": "Triggered onboarding tips cut SaaS 14-day trial drop-off by over 20% compared to generic newsletters.",
+        "imageQuery": "Email marketing automation customer journey laptop workspace",
+        "speakerNotes": "Remind business students that acquiring a new buyer costs 5x more than retaining a satisfied one.",
+        "slideNumber": 8,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-a3999e",
+        "elements": [
+          {
+            "id": "line-1c2ad6",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-a75344",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "08 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-a25fa6",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Lifecycle Email & First-Party Retention",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-d69875",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Permission-based email and SMS workflows nurture trial users into loyal advocates with zero algorithm risk.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-f4631e",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-fc6f9a",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Welcome sequences educate on quick wins within the first 48 hours of sign-up",
+              "Behavioural triggers fire when users abandon cart or stall at setup steps",
+              "Clean list hygiene and DMARC authentication keep inbox deliverability above 98%",
+              "Zero-party preference quizzes let subscribers choose topics and cadence"
+            ],
+            "text": "• Welcome sequences educate on quick wins within the first 48 hours of sign-up\n• Behavioural triggers fire when users abandon cart or stall at setup steps\n• Clean list hygiene and DMARC authentication keep inbox deliverability above 98%\n• Zero-party preference quizzes let subscribers choose topics and cadence",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-71af61",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-994b93",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Every social follower is rented from a platform; an opted-in email list is an owned business asset. — Triggered onboarding tips cut SaaS 14-day trial drop-off by over 20% compared to generic newsletters.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Experimentation, CRO & Analytics Attribution",
+        "layout": "comparison",
+        "mainContent": "Structured A/B testing across headlines, pricing tiers, and checkout UX compounds conversion gains steadily.",
+        "bulletPoints": [
+          "Prioritize high-impact tests using ICE scoring (Impact × Confidence × Ease)",
+          "Use session heatmaps to locate drop-off friction on mobile checkout pages",
+          "Combine UTM discipline with post-purchase \"How did you hear about us?\" surveys",
+          "Wait for statistical significance before declaring test winners"
+        ],
+        "explanation": "Raising checkout conversion from 2.0% to 3.0% boosts revenue by 50% without spending an extra dollar on ads.",
+        "example": "Adding social proof badges directly beside CTA buttons regularly beats burying reviews at the page bottom.",
+        "imageQuery": "Data analyst testing A B split conversion optimization chart",
+        "speakerNotes": "Highlight low-cost self-reported attribution alongside GA4/CRM data.",
+        "slideNumber": 9,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-de914e",
+        "elements": [
+          {
+            "id": "line-6b429d",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-c03567",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "09 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-d49508",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Experimentation, CRO & Analytics Attribution",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-5ef077",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Structured A/B testing across headlines, pricing tiers, and checkout UX compounds conversion gains steadily.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-33d38a",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-f3fade",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Prioritize high-impact tests using ICE scoring (Impact × Confidence × Ease)",
+              "Use session heatmaps to locate drop-off friction on mobile checkout pages",
+              "Combine UTM discipline with post-purchase \"How did you hear about us?\" surveys",
+              "Wait for statistical significance before declaring test winners"
+            ],
+            "text": "• Prioritize high-impact tests using ICE scoring (Impact × Confidence × Ease)\n• Use session heatmaps to locate drop-off friction on mobile checkout pages\n• Combine UTM discipline with post-purchase \"How did you hear about us?\" surveys\n• Wait for statistical significance before declaring test winners",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-12a874",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-aa678e",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Raising checkout conversion from 2.0% to 3.0% boosts revenue by 50% without spending an extra dollar on ads. — Adding social proof badges directly beside CTA buttons regularly beats burying reviews at the page bottom.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 10,
+        "title": "Thank You!",
+        "layout": "thank-you",
+        "mainContent": "Thank you for your time and attention — Questions & Discussion",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "digital ad split testing",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Thank the audience for their attention and open the floor for questions and discussion.",
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-64b7dc",
+        "elements": [
+          {
+            "id": "line-fc54da",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-aea9ec",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "10 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-fdd35b",
+            "type": "shape",
+            "role": "card",
+            "x": 1.15,
+            "y": 1.25,
+            "w": 11.03,
+            "h": 5.05,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.6,
+              "borderRadius": 0.22,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-6ffd81",
+            "type": "text",
+            "role": "kicker",
+            "x": 1.6,
+            "y": 1.85,
+            "w": 10.13,
+            "h": 0.36,
+            "zIndex": 20,
+            "text": "DIGITAL MARKETING STRATEGIES",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 11,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-52d0c1",
+            "type": "text",
+            "role": "title",
+            "x": 1.6,
+            "y": 2.45,
+            "w": 10.13,
+            "h": 1.35,
+            "zIndex": 20,
+            "text": "Thank You!",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 48,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-5e576f",
+            "type": "text",
+            "role": "subtitle",
+            "x": 2,
+            "y": 3.95,
+            "w": 9.33,
+            "h": 1.2,
+            "zIndex": 20,
+            "text": "Thank you for your time and attention — Questions & Discussion",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 18,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "language": "English",
+    "mode": "ai",
+    "isDemo": false,
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "Marketing strategy",
+        "url": "https://en.wikipedia.org/wiki/Marketing_strategy",
+        "snippet": "that competitors cannot easily replicate. Digital technologies have significantly reshaped marketing strategy , enabling data-driven decision-making, personalized",
+        "provider": "Wikipedia Search"
+      },
+      {
+        "title": "Digital marketing",
+        "url": "https://en.wikipedia.org/wiki/Digital_marketing",
+        "snippet": "Digital marketing is a component of marketing that uses digital technologies such as desktop computers, mobile phones, and other digital media platforms",
+        "provider": "Wikipedia Search"
+      },
+      {
+        "title": "Marketing mix",
+        "url": "https://en.wikipedia.org/wiki/Marketing_mix",
+        "snippet": "remained influential in marketing theory and practice, serving as a cornerstone for analyzing and optimizing marketing strategies in various industries",
+        "provider": "Wikipedia Search"
+      }
+    ],
+    "languageAudit": {
+      "valid": true,
+      "targetLanguage": "English",
+      "score": 100,
+      "issues": []
+    },
+    "qualityAudit": {
+      "overallStatus": "PASS_WITH_WARNINGS",
+      "passedCount": 6,
+      "warningCount": 1,
+      "failedCount": 0
+    },
+    "generatedAt": "2026-12-11T15:41:29.635Z",
+    "theme": "editorial",
+    "dimensions": {
+      "width": 13.333,
+      "height": 7.5,
+      "unit": "in"
+    }
+  },
+  "validation": {
+    "overallStatus": "PASS_WITH_WARNINGS",
+    "passedCount": 6,
+    "warningCount": 1,
+    "failedCount": 0,
+    "repetitionStatus": "PASS",
+    "checks": [
+      {
+        "id": "slide-count",
+        "category": "Slide Count",
+        "status": "PASS",
+        "message": "Slide count matches requirements (10 of 10 slides).",
+        "affectedSlides": []
+      },
+      {
+        "id": "repetition",
+        "category": "Repetition",
+        "status": "PASS",
+        "message": "No repetitive slide content or duplicate titles detected across the deck.",
+        "affectedSlides": []
+      },
+      {
+        "id": "structure",
+        "category": "Structure",
+        "status": "PASS",
+        "message": "Logical progression confirmed from introduction and core concepts to conclusion.",
+        "affectedSlides": []
+      },
+      {
+        "id": "relevance",
+        "category": "Relevance",
+        "status": "PASS",
+        "message": "Content strongly aligns with the presentation topic and objective (71% key-term coverage).",
+        "affectedSlides": []
+      },
+      {
+        "id": "audience",
+        "category": "Audience Suitability",
+        "status": "PASS",
+        "message": "Language, bullet density (7.2 words/bullet avg), and tone match \"Business Students\".",
+        "affectedSlides": []
+      },
+      {
+        "id": "completeness",
+        "category": "Completeness",
+        "status": "PASS",
+        "message": "All slides include title, core content, structured bullets, explanation, and visual suggestions.",
+        "affectedSlides": []
+      },
+      {
+        "id": "speaker-notes",
+        "category": "Speaker Notes",
+        "status": "WARNING",
+        "message": "Speaker notes are missing or too brief (<12 words) on Slide(s): 9.",
+        "affectedSlides": [
+          9
+        ]
+      }
+    ],
+    "suggestedImprovements": [
+      "Expand presenter talking points in speaker notes on Slide(s) 9."
+    ],
+    "validatedAt": "2026-12-11T15:44:43.071Z"
+  },
+  "executedAt": "2026-12-11T15:41:29.639Z"
+}

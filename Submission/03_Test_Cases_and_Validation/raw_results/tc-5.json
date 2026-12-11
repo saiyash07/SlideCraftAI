@@ -1,0 +1,2003 @@
+{
+  "id": "tc-5",
+  "name": "Test Case 5",
+  "topic": "Space Exploration",
+  "audience": "Estudiantes Universitarios",
+  "durationMinutes": 10,
+  "objective": "Presentar la evolución de cohetes reutilizables, rovers en Marte, telescopios y el programa Artemis.",
+  "requestedSlides": 8,
+  "generatedSlides": 8,
+  "promptOptimisationStatus": "OPTIMISED (V1 -> V3)",
+  "contentValidationStatus": "PASS",
+  "repetitionStatus": "PASS",
+  "overallResult": "PASS",
+  "mode": "ai",
+  "isDemo": false,
+  "prompts": {
+    "v1": {
+      "version": 1,
+      "stageLabel": "Initial Prompt (V1)",
+      "prompt": "Crea una presentación de 8 diapositivas en español, dirigida a estudiantes universitarios, de 10 minutos, estilo Clean Modern Academic/SaaS, tono educativo e intermedio, que muestre la evolución de los cohetes reutilizables, los rovers en Marte, los telescopios y el programa Artemis, cumpliendo el objetivo de presentar su desarrollo histórico.",
+      "scores": {
+        "clarity": 29,
+        "specificity": 23,
+        "audienceRelevance": 40,
+        "logicalOrganisation": 23,
+        "contentCompleteness": 21,
+        "repetitionControl": 19,
+        "overall": 26,
+        "wordCount": 49,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "Asegúrate de equilibrar el tiempo entre los cuatro temas para no sobrecargar la presentación",
+        "Incluye datos visuales claros y comparaciones temporales",
+        "Considera añadir una diapositiva de conclusión que sintetice los avances",
+        "Revisa que el nivel de detalle sea intermedio y no demasiado técnico"
+      ]
+    },
+    "v2": {
+      "version": 2,
+      "stageLabel": "Refined Prompt (V2)",
+      "prompt": "Crea una presentación de 8 diapositivas en español, dirigida a estudiantes universitarios, con una duración total de 10 minutos (aprox. 1 min 15 seg por diapositiva). Usa estilo Clean Modern Academic/SaaS y tono educativo e intermedio. La presentación debe cubrir la evolución histórica de: 1) cohetes reutilizables, 2) rovers en Marte, 3) telescopios espaciales y 4) el programa Artemis. Incluye una diapositiva de introducción y una de conclusión. Para cada diapositiva, indica: • Título claro • 3‑4 viñetas con datos clave (incluye fechas, hitos y cifras relevantes) • Sugerencia de visual (foto, esquema, línea de tiempo o gráfico) • Nota breve del presentador (≈30 palabras) que guíe la exposición. Orden sugerido: 1) Introducción al tema y objetivo; 2) Orígenes de la astronáutica y primeros cohetes; 3) Desarrollo de cohetes reutilizables (SpaceX, Blue Origin, etc.); 4) Primeros rovers en Marte (Sojourner, Spirit/Opportunity); 5) Evolución de los rovers (Curiosity, Perseverance, helicóptero Ingenuity); 6) Telescopios espaciales clave (Hubble, James Webb, futuros proyectos); 7) Programa Artemis (objetivos, fases, tecnologías); 8) Conclusión y llamado a la acción (implicaciones para la ciencia y carreras). Usa lenguaje accesible pero riguroso, incorpora los hechos de investigación proporcionados y cita brevemente las fuentes al pie de cada diapositiva.",
+      "scores": {
+        "clarity": 44,
+        "specificity": 38,
+        "audienceRelevance": 55,
+        "logicalOrganisation": 38,
+        "contentCompleteness": 48,
+        "repetitionControl": 34,
+        "overall": 43,
+        "wordCount": 199,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "El prompt original no especifica la distribución de tiempo por diapositiva, lo que dificulta cumplir con los 10 minutos.",
+        "Falta una estructura clara de contenido por diapositiva (título, viñetas, visuales, notas del presentador).",
+        "No se indica la necesidad de incluir una diapositiva de introducción y otra de conclusión para cerrar la presentación.",
+        "No se menciona la inclusión de referencias o citas breves, importante para un tono académico.",
+        "El estilo visual (Clean Modern Academic/SaaS) se menciona pero sin ejemplos concretos de elementos de diseño (paleta de colores, tipografía, iconografía)."
+      ]
+    },
+    "v3": {
+      "version": 3,
+      "stageLabel": "Optimised Studio Prompt (V3)",
+      "prompt": "Crea una presentación de 8 diapositivas en español para estudiantes universitarios (≈10 min total, ~1 min 15 seg por diapositiva) con estilo Clean Modern Academic/SaaS y tono educativo intermedio. La presentación debe cubrir la evolución histórica de: 1) cohetes reutilizables, 2) rovers en Marte, 3) telescopios espaciales y 4) el programa Artemis. Incluye una diapositiva de introducción y una de conclusión. Para cada diapositiva, proporciona: • Título claro y numerado (p.ej., \"1. Introducción\"). • 3‑4 viñetas con datos clave (fechas, hitos, cifras). • Sugerencia concreta de visual (tipo y posible fuente, ej. foto de SpaceX, esquema de línea de tiempo). • Nota del presentador de ≈30 palabras. • Indicador de tiempo estimado (p.ej., \"Duración: 1 min 15 seg\"). • Pie de página con cita breve (autor, año) usando formato APA abreviado. Orden sugerido de diapositivas: 1) Introducción al tema y objetivo; 2) Orígenes de la astronáutica y primeros cohetes; 3) Desarrollo de cohetes reutilizables (SpaceX, Blue Origin, etc.); 4) Primeros rovers en Marte (Sojourner, Spirit/Opportunity); 5) Evolución de los rovers (Curiosity, Perseverance, helicóptero Ingenuity); 6) Telescopios espaciales clave (Hubble, James Webb, futuros proyectos); 7) Programa Artemis (objetivos, fases, tecnologías); 8) Conclusión y llamado a la acción (implicaciones para la ciencia y carreras). Usa lenguaje accesible pero riguroso, incorpora los hechos de investigación proporcionados y cita brevemente las fuentes al pie de cada diapositiva.",
+      "scores": {
+        "clarity": 59,
+        "specificity": 38,
+        "audienceRelevance": 55,
+        "logicalOrganisation": 38,
+        "contentCompleteness": 48,
+        "repetitionControl": 34,
+        "overall": 45,
+        "wordCount": 223,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "No especifica la duración exacta por diapositiva, lo que dificulta la planificación del tiempo.",
+        "Las indicaciones de visuales son vagas (\"foto\", \"esquema\") sin sugerir fuentes o formatos.",
+        "Falta un formato estándar para las citas al pie de página, lo que puede generar inconsistencias.",
+        "No se menciona la necesidad de numerar las diapositivas ni de incluir indicadores de tiempo.",
+        "La estructura de notas del presentador no está delimitada en longitud ni estilo."
+      ]
+    }
+  },
+  "brief": {
+    "coreObjective": "Presentar de forma clara y concisa la evolución de los cohetes reutilizables, los rovers en Marte, los telescopios espaciales y el programa Artemis, resaltando su impacto en la exploración espacial actual.",
+    "keyPillars": [
+      "Cohetes reutilizables",
+      "Rovers en Marte",
+      "Telescopios espaciales",
+      "Programa Artemis",
+      "Contexto histórico y científico",
+      "Impacto futuro"
+    ],
+    "recommendedStructure": [
+      "Introducción y objetivo",
+      "Historia de la astronáutica y la exploración espacial",
+      "Evolución de los cohetes reutilizables",
+      "Rovers en Marte: hitos y descubrimientos",
+      "Telescopios espaciales: de Hubble a JWST",
+      "Programa Artemis: metas y arquitectura",
+      "Desafíos y oportunidades futuras",
+      "Conclusión y preguntas"
+    ],
+    "pacingNote": "Distribuya aproximadamente 1 minuto por diapositiva, reservando 2 minutos para la conclusión y preguntas; mantenga un ritmo constante con transiciones breves y visuales claros.",
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "Exploración espacial",
+        "url": "https://es.wikipedia.org/wiki/Exploraci%C3%B3n_espacial",
+        "snippet": "La exploración espacial designa los esfuerzos del ser humano en estudiar el espacio y sus astros desde el punto de vista científico y de su explotación económica. Estos esfuerzos pueden involucrar tanto seres humanos viajando en naves espaciales como satélites con recursos de telemetría o sondas teleguiadas enviadas a otros planetas (orbi",
+        "provider": "Wikipedia Article"
+      }
+    ],
+    "keyFacts": [
+      "La exploración espacial designa los esfuerzos del ser humano en estudiar el espacio y sus astros desde el punto de vista científico y de su explotación económica.",
+      "La ciencia que estudia los vuelos espaciales y la tecnología relacionada con ellos se denomina astronáutica.",
+      "Estos esfuerzos pueden involucrar tanto seres humanos viajando en naves espaciales como satélites con recursos de telemetría o sondas teleguiadas enviadas a otros planetas."
+    ]
+  },
+  "presentation": {
+    "title": "Exploración Espacial: Historia Y Futuro",
+    "subtitle": "Evolución de cohetes reutilizables, rovers marcianos, telescopios y Artemis",
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "1. Exploración Espacial",
+        "layout": "cover",
+        "mainContent": "“El universo es un libro abierto; cada misión escribe una nueva página.”",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "space exploration Earth view",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Bienvenidos, introduciremos la evolución de la exploración espacial y su relevancia actual.",
+        "imageCaption": "Vehículo de exploración espacial en el campo (2010)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Space_Exploration_Vehicle_in_field_%282010%29.jpg/1280px-Space_Exploration_Vehicle_in_field_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Space_Exploration_Vehicle_in_field_%282010%29.jpg/1280px-Space_Exploration_Vehicle_in_field_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Space_Exploration_Vehicle_in_field_%282010%29.jpg/1280px-Space_Exploration_Vehicle_in_field_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Space_Exploration_Vehicle_in_field_%282010%29.jpg/1280px-Space_Exploration_Vehicle_in_field_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Space Exploration Vehicle in field (2010)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 4288,
+            "height": 2848,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Space_Exploration_Vehicles_docked_%282010%29.jpg/1280px-Space_Exploration_Vehicles_docked_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Space_Exploration_Vehicles_docked_%282010%29.jpg/1280px-Space_Exploration_Vehicles_docked_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Space Exploration Vehicles docked (2010)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 4288,
+            "height": 2848,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Space_Exploration_Vehicle_being_installed_on_Chariot.jpg/1280px-Space_Exploration_Vehicle_being_installed_on_Chariot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Space_Exploration_Vehicle_being_installed_on_Chariot.jpg/1280px-Space_Exploration_Vehicle_being_installed_on_Chariot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Space Exploration Vehicle being installed on Chariot",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3032,
+            "height": 2062,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mars_Exploration_Rover_at_the_Evergreen_Aviation_%26_Space_Museum_1540_%286586616235%29.jpg/1280px-Mars_Exploration_Rover_at_the_Evergreen_Aviation_%26_Space_Museum_1540_%286586616235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mars_Exploration_Rover_at_the_Evergreen_Aviation_%26_Space_Museum_1540_%286586616235%29.jpg/1280px-Mars_Exploration_Rover_at_the_Evergreen_Aviation_%26_Space_Museum_1540_%286586616235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Mars Exploration Rover at the Evergreen Aviation & Space Museum 1540 (6586616235",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 5184,
+            "height": 3456,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/JAXA-Sagamihara-Space-Exploration-Field.jpg/1280px-JAXA-Sagamihara-Space-Exploration-Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/JAXA-Sagamihara-Space-Exploration-Field.jpg/1280px-JAXA-Sagamihara-Space-Exploration-Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "JAXA Sagamihara Space Exploration Field",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 4032,
+            "height": 3024,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vitino%2C_Evpatoria_Center_for_Deep_Space_Communications_and_Exploration%2C_Extraterrestrial%2C_Crimea.jpg/1280px-Vitino%2C_Evpatoria_Center_for_Deep_Space_Communications_and_Exploration%2C_Extraterrestrial%2C_Crimea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vitino%2C_Evpatoria_Center_for_Deep_Space_Communications_and_Exploration%2C_Extraterrestrial%2C_Crimea.jpg/1280px-Vitino%2C_Evpatoria_Center_for_Deep_Space_Communications_and_Exploration%2C_Extraterrestrial%2C_Crimea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Vitino, Evpatoria Center for Deep Space Communications and Exploration, Extrater",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3072,
+            "height": 2048,
+            "relevanceScore": 53
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-1bb654",
+        "elements": [
+          {
+            "id": "line-e2d138",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-e48bcc",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "01 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-1038e7",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.35,
+            "y": 0.82,
+            "w": 5.35,
+            "h": 5.86,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1.5,
+              "borderRadius": 0.18,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-72f56b",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.5,
+            "y": 0.97,
+            "w": 5.05,
+            "h": 5.56,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Space_Exploration_Vehicle_in_field_%282010%29.jpg/1280px-Space_Exploration_Vehicle_in_field_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Space_Exploration_Vehicle_in_field_%282010%29.jpg/1280px-Space_Exploration_Vehicle_in_field_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Vehículo de exploración espacial en el campo (2010)",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.14,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-4feaa1",
+            "type": "text",
+            "role": "kicker",
+            "x": 0.65,
+            "y": 1.15,
+            "w": 6.25,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "ESTUDIO DE PRESENTACIÓN",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10.5,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-01e9c3",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 1.58,
+            "w": 6.25,
+            "h": 2,
+            "zIndex": 20,
+            "text": "1. Exploración Espacial",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 44,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-474cfb",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 3.85,
+            "w": 6.25,
+            "h": 2.15,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.4,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-4ae206",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.92,
+            "y": 4.08,
+            "w": 5.71,
+            "h": 1.7,
+            "zIndex": 20,
+            "text": "“El universo es un libro abierto; cada misión escribe una nueva página.”",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 16.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 2,
+        "title": "2. Por Qué Explorar El Espacio",
+        "layout": "text-image",
+        "mainContent": "La exploración espacial impulsa la ciencia, la tecnología y la inspiración global.",
+        "bulletPoints": [
+          "Contribuye a avances en telecomunicaciones y navegación",
+          "Genera conocimiento sobre origen del universo y vida",
+          "Fomenta la cooperación internacional",
+          "Estimula la economía mediante nuevas industrias"
+        ],
+        "explanation": "Explorar más allá de la atmósfera abre oportunidades que trascienden fronteras.",
+        "example": "Ejemplo: El satélite GPS, derivado de programas espaciales, permite la geolocalización cotidiana.",
+        "imageQuery": "students watching rocket launch",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Enfatice cómo la investigación espacial repercute en la vida diaria y la economía.",
+        "imageCaption": "Estudiantes de lanzamiento de las Primeras Naciones de OSTEM (KSC 20230824 PH WBL01 0001)",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "OSTEM   First Nations Launch Students (KSC 20230824 PH WBL01 0001)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 4032,
+            "height": 3024,
+            "relevanceScore": 33
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0002%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0002%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "OSTEM   First Nations Launch Students (KSC 20230824 PH WBL01 0002)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 4032,
+            "height": 3024,
+            "relevanceScore": 33
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/NASA%E2%80%99s_SpaceX_Crew-7_Live_Launch_Coverage_%28KSC-20230826-PH-VLC01_0015%29.jpg/1280px-NASA%E2%80%99s_SpaceX_Crew-7_Live_Launch_Coverage_%28KSC-20230826-PH-VLC01_0015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/NASA%E2%80%99s_SpaceX_Crew-7_Live_Launch_Coverage_%28KSC-20230826-PH-VLC01_0015%29.jpg/1280px-NASA%E2%80%99s_SpaceX_Crew-7_Live_Launch_Coverage_%28KSC-20230826-PH-VLC01_0015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "NASA’s SpaceX Crew 7 Live Launch Coverage (KSC 20230826 PH VLC01 0015)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 6720,
+            "height": 4480,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230823-PH-WBL01_0001%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230823-PH-WBL01_0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230823-PH-WBL01_0001%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230823-PH-WBL01_0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "OSTEM   First Nations Launch Students (KSC 20230823 PH WBL01 0001)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3024,
+            "height": 4032,
+            "relevanceScore": 30
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230823-PH-WBL01_0002%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230823-PH-WBL01_0002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230823-PH-WBL01_0002%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230823-PH-WBL01_0002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "OSTEM   First Nations Launch Students (KSC 20230823 PH WBL01 0002)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3024,
+            "height": 4032,
+            "relevanceScore": 30
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/ORBCOMM-2_%2823282658734%29.jpg/1280px-ORBCOMM-2_%2823282658734%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/ORBCOMM-2_%2823282658734%29.jpg/1280px-ORBCOMM-2_%2823282658734%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "SpaceX reusable launch system development program",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 1500,
+            "relevanceScore": 26
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-e181fe",
+        "elements": [
+          {
+            "id": "line-a10e0a",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-1926d9",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "02 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-ac93bf",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "2. Por Qué Explorar El Espacio",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-810aed",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "La exploración espacial impulsa la ciencia, la tecnología y la inspiración global.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-bfc187",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-f62064",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Contribuye a avances en telecomunicaciones y navegación",
+              "Genera conocimiento sobre origen del universo y vida",
+              "Fomenta la cooperación internacional",
+              "Estimula la economía mediante nuevas industrias"
+            ],
+            "text": "• Contribuye a avances en telecomunicaciones y navegación\n• Genera conocimiento sobre origen del universo y vida\n• Fomenta la cooperación internacional\n• Estimula la economía mediante nuevas industrias",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-3ccaba",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-796c29",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Explorar más allá de la atmósfera abre oportunidades que trascienden fronteras. — Ejemplo: El satélite GPS, derivado de programas espaciales, permite la geolocalización cotidiana.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-5c6669",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-c60baa",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg/1280px-OSTEM_-_First_Nations_Launch_Students_%28KSC-20230824-PH-WBL01_0001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Estudiantes de lanzamiento de las Primeras Naciones de OSTEM (KSC 20230824 PH WBL01 0001)",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-fcc849",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "Estudiantes de lanzamiento de las Primeras Naciones de OSTEM (KSC 20230824 PH WBL01 0001)",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Cohetes Reutilizables y Propulsión Avanzada",
+        "layout": "text-image",
+        "mainContent": "Aterrizar propulsores orbitales verticalmente transformó los cohetes de un gasto desechable en flotas reutilizables.",
+        "bulletPoints": [
+          "Aterrizaje propulsivo guiado por sensores y algoritmos en tiempo real",
+          "Motores de metano líquido que permiten fabricación limpia y reabastecimiento futuro",
+          "Propulsión iónica solar para viajes de alta eficiencia hacia asteroides y planetas exteriores"
+        ],
+        "explanation": "Recuperar la primera etapa elimina la necesidad de construir un motor nuevo tras cada despegue.",
+        "example": "Varios propulsores orbitales han completado más de 20 vuelos exitosos con inspecciones rápidas.",
+        "imageQuery": "Reusable rocket booster landing pad aerospace engineering",
+        "speakerNotes": "Compara el cohete reutilizable con la aviación comercial: ningún avión se desecha tras un solo vuelo.",
+        "slideNumber": 3,
+        "imageCaption": "",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-ecb5f2",
+        "elements": [
+          {
+            "id": "line-d008be",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-d8e239",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "03 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-560cfe",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Cohetes Reutilizables Y Propulsión Avanzada",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-863c63",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Aterrizar propulsores orbitales verticalmente transformó los cohetes de un gasto desechable en flotas reutilizables.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-d196b8",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-582fd7",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Aterrizaje propulsivo guiado por sensores y algoritmos en tiempo real",
+              "Motores de metano líquido que permiten fabricación limpia y reabastecimiento futuro",
+              "Propulsión iónica solar para viajes de alta eficiencia hacia asteroides y planetas exteriores"
+            ],
+            "text": "• Aterrizaje propulsivo guiado por sensores y algoritmos en tiempo real\n• Motores de metano líquido que permiten fabricación limpia y reabastecimiento futuro\n• Propulsión iónica solar para viajes de alta eficiencia hacia asteroides y planetas exteriores",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-7f4b7b",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-5cbaa9",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Recuperar la primera etapa elimina la necesidad de construir un motor nuevo tras cada despegue. — Varios propulsores orbitales han completado más de 20 vuelos exitosos con inspecciones rápidas.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Satélites en Órbita y Vida Cotidiana",
+        "layout": "text-image",
+        "mainContent": "Miles de satélites observan huracanes, monitorean bosques, coordinan rescates y conectan zonas rurales sin fibra óptica.",
+        "bulletPoints": [
+          "Observación terrestre detecta incendios forestales, sequías y deshielo polar al instante",
+          "Constelaciones de órbita baja brindan internet de baja latencia a escuelas remotas",
+          "Agricultura de precisión optimiza riego y fertilizantes desde imágenes espectrales"
+        ],
+        "explanation": "Cuidar el espacio cercano también exige mitigar la basura espacial mediante desorbitado controlado.",
+        "example": "Los satélites meteorológicos duplicaron la antelación de alerta ante ciclones tropicales salvando miles de vidas.",
+        "imageQuery": "Earth observation satellite orbit atmosphere glowing blue horizon",
+        "speakerNotes": "Subraya que la mayoría de los beneficios espaciales actuales miran hacia la Tierra, protegiendo ecosistemas y comunidades.",
+        "slideNumber": 4,
+        "imageCaption": "",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-250055",
+        "elements": [
+          {
+            "id": "line-41e274",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-b4fdea",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "04 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-7d2443",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Satélites En Órbita Y Vida Cotidiana",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-537e1c",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Miles de satélites observan huracanes, monitorean bosques, coordinan rescates y conectan zonas rurales sin fibra óptica.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-183cc4",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-9278ad",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Observación terrestre detecta incendios forestales, sequías y deshielo polar al instante",
+              "Constelaciones de órbita baja brindan internet de baja latencia a escuelas remotas",
+              "Agricultura de precisión optimiza riego y fertilizantes desde imágenes espectrales"
+            ],
+            "text": "• Observación terrestre detecta incendios forestales, sequías y deshielo polar al instante\n• Constelaciones de órbita baja brindan internet de baja latencia a escuelas remotas\n• Agricultura de precisión optimiza riego y fertilizantes desde imágenes espectrales",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-7789f2",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-9e4f60",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Cuidar el espacio cercano también exige mitigar la basura espacial mediante desorbitado controlado. — Los satélites meteorológicos duplicaron la antelación de alerta ante ciclones tropicales salvando miles de vidas.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Rovers Robóticos e Inteligencia Autónoma en Marte",
+        "layout": "text-image",
+        "mainContent": "Dado el retraso de hasta 20 minutos en señales de radio, los rovers marcianos conducen y analizan rocas de forma autónoma.",
+        "bulletPoints": [
+          "Visión artificial evita cráteres, dunas y pendientes peligrosas sin orden terrestre",
+          "Espectrómetros láser identifican minerales que evidencian antiguos lagos líquidos",
+          "El helicóptero Ingenuity demostró el primer vuelo aerodinámico controlado en otro planeta"
+        ],
+        "explanation": "Perseverance recolecta núcleos sellados de roca marciana buscando biofirmas microbianas antiguas.",
+        "example": "Los algoritmos de navegación autónoma permiten recorrer cientos de metros marcianos por jornada.",
+        "imageQuery": "Mars rover surface red planet rocky desert exploration",
+        "speakerNotes": "Explica por qué los robots actúan primero como exploradores avanzados preparando futuras expediciones seguras.",
+        "slideNumber": 5,
+        "imageCaption": "Torre Terminal iluminada en rojo para conmemorar el aterrizaje de Perseveranc en Marte",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Terminal Tower illuminated in red to commemorate the Mars Landing of Perseveranc",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 5636,
+            "height": 3693,
+            "relevanceScore": 45
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00209%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00209%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00209%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00209%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Terminal Tower illuminated in red to commemorate the Mars Landing of Perseveranc",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 2471,
+            "height": 1977,
+            "relevanceScore": 45
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Perseverance_and_Mars_2020_Spacecraft_Components_on_the_Surface_%28annotated%29.png/1280px-Perseverance_and_Mars_2020_Spacecraft_Components_on_the_Surface_%28annotated%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Perseverance_and_Mars_2020_Spacecraft_Components_on_the_Surface_%28annotated%29.png/1280px-Perseverance_and_Mars_2020_Spacecraft_Components_on_the_Surface_%28annotated%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Perseverance and Mars 2020 Spacecraft Components on the Surface (annotated)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1920,
+            "height": 1080,
+            "relevanceScore": 43
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00206%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00206%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00206%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00206%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Terminal Tower illuminated in red to commemorate the Mars Landing of Perseveranc",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 2087,
+            "height": 3142,
+            "relevanceScore": 42
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mars_Perseverance_Rover_Parachute_Deployed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mars_Perseverance_Rover_Parachute_Deployed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "caption": "Mars Perseverance Rover Parachute Deployed",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1280,
+            "height": 1024,
+            "relevanceScore": 33
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/PIA26481-Mars-PerseveranceRover-ObservationRock-20241018.png/1280px-PIA26481-Mars-PerseveranceRover-ObservationRock-20241018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/PIA26481-Mars-PerseveranceRover-ObservationRock-20241018.png/1280px-PIA26481-Mars-PerseveranceRover-ObservationRock-20241018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "PIA26481 Mars PerseveranceRover ObservationRock 20241018",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 7595,
+            "height": 4785,
+            "relevanceScore": 33
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-efaa27",
+        "elements": [
+          {
+            "id": "line-0412ca",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-ae46c6",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "05 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-58f550",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Rovers Robóticos E Inteligencia Autónoma En Marte",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-44aeba",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Dado el retraso de hasta 20 minutos en señales de radio, los rovers marcianos conducen y analizan rocas de forma autónoma.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-a1edd4",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-440a8b",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Visión artificial evita cráteres, dunas y pendientes peligrosas sin orden terrestre",
+              "Espectrómetros láser identifican minerales que evidencian antiguos lagos líquidos",
+              "El helicóptero Ingenuity demostró el primer vuelo aerodinámico controlado en otro planeta"
+            ],
+            "text": "• Visión artificial evita cráteres, dunas y pendientes peligrosas sin orden terrestre\n• Espectrómetros láser identifican minerales que evidencian antiguos lagos líquidos\n• El helicóptero Ingenuity demostró el primer vuelo aerodinámico controlado en otro planeta",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-399d3d",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-ad7557",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Perseverance recolecta núcleos sellados de roca marciana buscando biofirmas microbianas antiguas. — Los algoritmos de navegación autónoma permiten recorrer cientos de metros marcianos por jornada.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-d3465a",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-0e61cd",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg/1280px-Terminal_Tower_illuminated_in_red_to_commemorate_the_Mars_Landing_of_Perseverance_Rover_%28GRC-2021-C-00200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Torre Terminal iluminada en rojo para conmemorar el aterrizaje de Perseveranc en Marte",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-9618d6",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "Torre Terminal iluminada en rojo para conmemorar el aterrizaje de Perseveranc en Marte",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Telescopios Espaciales y Exoplanetas",
+        "layout": "stats",
+        "chartData": {
+          "chartType": "bar",
+          "title": "Exoplanetas Confirmados por Década (Miles)",
+          "categories": [
+            "Hasta 2005",
+            "2006–2015",
+            "2016–2020",
+            "2021–Actualidad"
+          ],
+          "series": [
+            {
+              "name": "Acumulado (cientos)",
+              "values": [
+                2,
+                20,
+                43,
+                57
+              ]
+            }
+          ]
+        },
+        "mainContent": "Instrumentos como James Webb y Euclid estudian cómo nacen las galaxias y si otros mundos contienen agua o metano.",
+        "bulletPoints": [
+          "Más de 5,600 planetas confirmados orbitando otras estrellas de nuestra galaxia",
+          "Espectroscopia de tránsito revela vapor de agua y dióxido de carbono en atmósferas lejanas",
+          "Espejos segmentados de oro capturan luz infrarroja de hace más de 13 mil millones de años"
+        ],
+        "explanation": "Cada nuevo telescopio amplía nuestra comprensión de los orígenes cósmicos y las leyes de la física.",
+        "example": "JWST detectó dióxido de carbono y metano atmosférico en exoplanetas templados a cientos de años luz.",
+        "imageQuery": "Deep space nebula stars infrared space telescope cosmos",
+        "speakerNotes": "Usa el gráfico para mostrar el salto exponencial en el descubrimiento de exoplanetas.",
+        "slideNumber": 6,
+        "imageCaption": "región de la nebulosa en Casiopea",
+        "diagram": null,
+        "tableData": null,
+        "imageUrl": "https://live.staticflickr.com/4107/4947127453_a65210ab64_b.jpg",
+        "originalImageUrl": "https://live.staticflickr.com/4107/4947127453_a65210ab64_b.jpg",
+        "imageSource": "openverse",
+        "imageCredit": "Openverse • write_adam",
+        "imageCandidates": [
+          {
+            "url": "https://live.staticflickr.com/4107/4947127453_a65210ab64_b.jpg",
+            "thumbnail": "https://api.openverse.org/v1/images/64c4fdca-5111-4b3a-9e7a-686591ba47ca/thumb/",
+            "caption": "nebula region in Cassiopeia",
+            "tags": "7635 alpha astronomia astronomie astronomy astrophotography bubble ccd cluster deep filter gas hydrogen longexposure luminance luminous m52 nebula nebulae ngc planetary sh2157 sharpless sky space star stars telescope",
+            "credit": "Openverse • write_adam",
+            "source": "openverse",
+            "width": 1024,
+            "height": 688,
+            "relevanceScore": 66
+          },
+          {
+            "url": "https://live.staticflickr.com/4021/4687578612_b7b71cb7e1_b.jpg",
+            "thumbnail": "https://api.openverse.org/v1/images/4b192542-eda2-4104-a2e1-09e98760d272/thumb/",
+            "caption": "Crescent Nebula and the Soap Bubble",
+            "tags": "alpha astronomia astronomie astronomy astrophotography bubble ccd deep filter gas hydrogen luminance luminous nebula nebulae ngc6888 planetary soap space star stars telescope",
+            "credit": "Openverse • write_adam",
+            "source": "openverse",
+            "width": 1024,
+            "height": 678,
+            "relevanceScore": 66
+          },
+          {
+            "url": "https://live.staticflickr.com/65535/52280719538_2a44cbbac9_b.jpg",
+            "thumbnail": "https://api.openverse.org/v1/images/c24dba40-567f-434c-8a91-1a0757a93bba/thumb/",
+            "caption": "backyard astronomy 56",
+            "tags": "149 150 asi294mc asto astrophotography azeq dark deep gti hai ldn1235 nebel nebula nebulae shark sky space stargazer stars universe vdb weltraum",
+            "credit": "Openverse • planes, space, nature",
+            "source": "openverse",
+            "width": 1024,
+            "height": 682,
+            "relevanceScore": 66
+          },
+          {
+            "url": "https://live.staticflickr.com/4154/4985042969_7931340b85_b.jpg",
+            "thumbnail": "https://api.openverse.org/v1/images/f72982ce-fb90-45a2-b63d-7eb4f726730a/thumb/",
+            "caption": "Ye Olde Heart Nebula",
+            "tags": "alpha astronomia astronomie astronomy astrophotography deep fsq85 hydrogen nebula nebulae nebulosity observatory sky space stars stl11000 telescope",
+            "credit": "Openverse • write_adam",
+            "source": "openverse",
+            "width": 1024,
+            "height": 726,
+            "relevanceScore": 66
+          },
+          {
+            "url": "https://live.staticflickr.com/5092/5419217619_ee76d13360_b.jpg",
+            "thumbnail": "https://api.openverse.org/v1/images/ee4ac2d2-a9d7-44a0-a8a7-1abe7012903b/thumb/",
+            "caption": "Crab nebula",
+            "tags": "alpha astronomia astronomie astronomy astrophotography crab deep fsq85 hydrogen m1 nebula nebulae nebulosity neutron observatory pulsar sky space star stars stl11000 telescope",
+            "credit": "Openverse • write_adam",
+            "source": "openverse",
+            "width": 1024,
+            "height": 673,
+            "relevanceScore": 66
+          },
+          {
+            "url": "https://live.staticflickr.com/4142/4774472286_25499d3c4c_b.jpg",
+            "thumbnail": "https://api.openverse.org/v1/images/09e5cb23-db65-48a0-bb3a-2a6f7e028d84/thumb/",
+            "caption": "Starburst Cluster Shows Celestial Fireworks",
+            "tags": "goddardspaceflightcenter hst hubblespacetelescope nasa nebula space star astrology astronomy bright constellation cosmos deep dust exploration fantasy galaxy huge infinity insubstantial moon nebula planet plasma space stellar supernova",
+            "credit": "Openverse • NASA Goddard Photo and Video",
+            "source": "openverse",
+            "width": 1024,
+            "height": 916,
+            "relevanceScore": 64
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-e517df",
+        "elements": [
+          {
+            "id": "line-c269ef",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-cef72a",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "06 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-6d64c4",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Telescopios Espaciales Y Exoplanetas",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-b0328b",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Instrumentos como James Webb y Euclid estudian cómo nacen las galaxias y si otros mundos contienen agua o metano.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-421467",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-af4995",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "Más de 5,600 planetas confirmados orbitando otras estrellas de nuestra galaxia",
+              "Espectroscopia de tránsito revela vapor de agua y dióxido de carbono en atmósferas lejanas",
+              "Espejos segmentados de oro capturan luz infrarroja de hace más de 13 mil millones de años"
+            ],
+            "text": "• Más de 5,600 planetas confirmados orbitando otras estrellas de nuestra galaxia\n• Espectroscopia de tránsito revela vapor de agua y dióxido de carbono en atmósferas lejanas\n• Espejos segmentados de oro capturan luz infrarroja de hace más de 13 mil millones de años",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-aab0e0",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-1b2d1d",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "JWST detectó dióxido de carbono y metano atmosférico en exoplanetas templados a cientos de años luz.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "cht-cd3639",
+            "type": "chart",
+            "role": "chart",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 4.65,
+            "zIndex": 12,
+            "chartType": "bar",
+            "title": "Exoplanetas Confirmados por Década (Miles)",
+            "categories": [
+              "Hasta 2005",
+              "2006–2015",
+              "2016–2020",
+              "2021–Actualidad"
+            ],
+            "series": [
+              {
+                "name": "Acumulado (cientos)",
+                "values": [
+                  2,
+                  20,
+                  43,
+                  57
+                ]
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Programa Artemis, Hábitats Lunares y Retos Humanos",
+        "layout": "comparison",
+        "mainContent": "Volver al polo sur lunar probará hielo de agua local, energía solar continua y trajes para sobrevivir radiación extrema.",
+        "bulletPoints": [
+          "Hielo en cráteres polares puede transformarse en agua potable, oxígeno y combustible",
+          "Impresión 3D con regolito lunar construirá escudos contra micrometeoritos y radiación",
+          "Cooperación internacional: cápsulas, módulos habitables y naves de alunizaje compartidas"
+        ],
+        "explanation": "La Luna sirve como campo de entrenamiento cercano (3 días de viaje) antes de misiones de meses hacia Marte.",
+        "example": "La misión Chandrayaan-3 confirmó presencia de azufre y datos térmicos clave cerca del polo sur lunar.",
+        "imageQuery": "Astronaut moon surface crater lunar habitat concept art",
+        "speakerNotes": "Resalta los retos fisiológicos: microgravedad, radiación cósmica y autosuficiencia médica lejos de la Tierra.",
+        "slideNumber": 7,
+        "imageCaption": "",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-1d019f",
+        "elements": [
+          {
+            "id": "line-f7c832",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-e23491",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "07 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-6468d1",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Programa Artemis, Hábitats Lunares Y Retos Humanos",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-204006",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Volver al polo sur lunar probará hielo de agua local, energía solar continua y trajes para sobrevivir radiación extrema.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-ef2a8a",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-27fa5a",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Hielo en cráteres polares puede transformarse en agua potable, oxígeno y combustible",
+              "Impresión 3D con regolito lunar construirá escudos contra micrometeoritos y radiación",
+              "Cooperación internacional: cápsulas, módulos habitables y naves de alunizaje compartidas"
+            ],
+            "text": "• Hielo en cráteres polares puede transformarse en agua potable, oxígeno y combustible\n• Impresión 3D con regolito lunar construirá escudos contra micrometeoritos y radiación\n• Cooperación internacional: cápsulas, módulos habitables y naves de alunizaje compartidas",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-3f3b3c",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-4f16eb",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "La Luna sirve como campo de entrenamiento cercano (3 días de viaje) antes de misiones de meses hacia Marte. — La misión Chandrayaan-3 confirmó presencia de azufre y datos térmicos clave cerca del polo sur lunar.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 8,
+        "title": "¡Gracias!",
+        "layout": "thank-you",
+        "mainContent": "Gracias por su tiempo y atención — Preguntas y Debate",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "reusable rocket landing",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Agradezca al público por su atención y abra el espacio para preguntas y comentarios.",
+        "imageCaption": "",
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-652335",
+        "elements": [
+          {
+            "id": "line-4c0b02",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-dd7c08",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "08 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-85348d",
+            "type": "shape",
+            "role": "card",
+            "x": 1.15,
+            "y": 1.25,
+            "w": 11.03,
+            "h": 5.05,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.6,
+              "borderRadius": 0.22,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-ab1dee",
+            "type": "text",
+            "role": "kicker",
+            "x": 1.6,
+            "y": 1.85,
+            "w": 10.13,
+            "h": 0.36,
+            "zIndex": 20,
+            "text": "EXPLORACIÓN ESPACIAL: HISTORIA Y FUTURO",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 11,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-a95009",
+            "type": "text",
+            "role": "title",
+            "x": 1.6,
+            "y": 2.45,
+            "w": 10.13,
+            "h": 1.35,
+            "zIndex": 20,
+            "text": "¡Gracias!",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 48,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-520ba8",
+            "type": "text",
+            "role": "subtitle",
+            "x": 2,
+            "y": 3.95,
+            "w": 9.33,
+            "h": 1.2,
+            "zIndex": 20,
+            "text": "Gracias por su tiempo y atención — Preguntas y Debate",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 18,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "language": "Spanish",
+    "mode": "ai",
+    "isDemo": false,
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "Exploración espacial",
+        "url": "https://es.wikipedia.org/wiki/Exploraci%C3%B3n_espacial",
+        "snippet": "La exploración espacial designa los esfuerzos del ser humano en estudiar el espacio y sus astros desde el punto de vista científico y de su explotación económica. Estos esfuerzos pueden involucrar tanto seres humanos viajando en naves espaciales como satélites con recursos de telemetría o sondas teleguiadas enviadas a otros planetas (orbi",
+        "provider": "Wikipedia Article"
+      }
+    ],
+    "languageAudit": {
+      "valid": true,
+      "targetLanguage": "Spanish",
+      "score": 100,
+      "issues": []
+    },
+    "qualityAudit": {
+      "overallStatus": "PASS_WITH_WARNINGS",
+      "passedCount": 6,
+      "warningCount": 1,
+      "failedCount": 0
+    },
+    "generatedAt": "2026-12-11T15:43:02.212Z",
+    "theme": "editorial",
+    "dimensions": {
+      "width": 13.333,
+      "height": 7.5,
+      "unit": "in"
+    }
+  },
+  "validation": {
+    "overallStatus": "PASS",
+    "passedCount": 7,
+    "warningCount": 0,
+    "failedCount": 0,
+    "repetitionStatus": "PASS",
+    "checks": [
+      {
+        "id": "slide-count",
+        "category": "Slide Count",
+        "status": "PASS",
+        "message": "Slide count matches requirements (8 of 8 slides).",
+        "affectedSlides": []
+      },
+      {
+        "id": "repetition",
+        "category": "Repetition",
+        "status": "PASS",
+        "message": "No repetitive slide content or duplicate titles detected across the deck.",
+        "affectedSlides": []
+      },
+      {
+        "id": "structure",
+        "category": "Structure",
+        "status": "PASS",
+        "message": "Logical progression confirmed from introduction and core concepts to conclusion.",
+        "affectedSlides": []
+      },
+      {
+        "id": "relevance",
+        "category": "Relevance",
+        "status": "PASS",
+        "message": "Content strongly aligns with the presentation topic and objective (82% key-term coverage).",
+        "affectedSlides": []
+      },
+      {
+        "id": "audience",
+        "category": "Audience Suitability",
+        "status": "PASS",
+        "message": "Language, bullet density (10.4 words/bullet avg), and tone match \"Estudiantes Universitarios\".",
+        "affectedSlides": []
+      },
+      {
+        "id": "completeness",
+        "category": "Completeness",
+        "status": "PASS",
+        "message": "All slides include title, core content, structured bullets, explanation, and visual suggestions.",
+        "affectedSlides": []
+      },
+      {
+        "id": "speaker-notes",
+        "category": "Speaker Notes",
+        "status": "PASS",
+        "message": "Speaker notes are available and substantive across all 8 slides.",
+        "affectedSlides": []
+      }
+    ],
+    "suggestedImprovements": [],
+    "validatedAt": "2026-12-11T15:44:43.074Z"
+  },
+  "executedAt": "2026-12-11T15:43:02.215Z"
+}

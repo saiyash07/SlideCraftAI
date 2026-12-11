@@ -1,0 +1,3145 @@
+[
+  {
+    "id": "proj-1797016059766-zlqf",
+    "title": "importance of trees",
+    "requirements": {
+      "theme": "acid-pop",
+      "topic": "importance of trees",
+      "additionalInfo": "",
+      "additionalInstructions": "",
+      "audience": "College Students",
+      "slideCount": 5,
+      "durationMinutes": 15,
+      "depth": "Moderate",
+      "language": "Spanish",
+      "objective": "",
+      "tone": "Educational"
+    },
+    "brief": {
+      "coreObjective": "Presentar de forma clara y estructurada la importancia de los árboles, resaltando sus beneficios ambientales, sociales y económicos, y motivar a los estudiantes universitarios a participar en su conservación.",
+      "keyPillars": [
+        "Definición y características de los árboles",
+        "Rol de los árboles en el clima y la biodiversidad",
+        "Servicios ecosistémicos y beneficios para la sociedad",
+        "Amenazas actuales y pérdida de árboles",
+        "Acciones y estrategias de conservación"
+      ],
+      "recommendedStructure": [
+        "1. ¿Qué es un árbol? – Definición y datos clave",
+        "2. Árboles y clima – Captura de carbono y regulación hídrica",
+        "3. Beneficios sociales – Salud, economía y cultura",
+        "4. Desafíos – Deforestación y pérdida de biodiversidad",
+        "5. Conservación – Qué podemos hacer"
+      ],
+      "pacingNote": "15 minutos totales → 3 minutos por diapositiva. Iniciar con 30 seg de saludo, 2:30 en cada una de las cinco diapositivas y 30 seg para preguntas y cierre.",
+      "researchStatus": "live",
+      "sources": [
+        {
+          "title": "Árbol",
+          "url": "https://es.wikipedia.org/wiki/%C3%81rbol",
+          "snippet": "Un árbol es una planta de tallo leñoso que se ramifica a cierta altura del suelo.​ El término hace referencia habitualmente a aquellas plantas cuya altura supera un determinado límite en la madurez, diferente según las fuentes: dos metros,​ tres metros,​​ cinco metros​ o los seis metros.​ Además, producen ramas secundarias nuevas cada año",
+          "provider": "Wikipedia Article"
+        },
+        {
+          "title": "Trees",
+          "url": "https://es.wikipedia.org/wiki/Trees",
+          "snippet": "Trees fue una banda inglesa de folk rock activa entre 1969 y 1973. Aunque el grupo no tuvo éxito comercial en su época, su reputación ha crecido con los años. Como otras bandas contemporáneas, Trees seguía la estela de Fairport Convention, pero con un sonido propio, más duro y psicodélico. Su repertorio estuvo conformado tanto de cancione",
+          "provider": "Wikipedia Article"
+        }
+      ],
+      "keyFacts": [
+        "Los árboles presentan una mayor longitud que otros tipos de plantas.",
+        "Ciertas especies de vegetales (como las secuoyas) pueden superar los 100 m de altura y llegar a vivir durante miles de años.​ Los árboles han existido desde hace 370 millones de años.",
+        "Se estima que hay poco más de tres billones de árboles maduros en el mundo.​ Un estudio realizado por la Universidad Yale y luego publicado en la revista Nature estima que en la Tierra hay alrededor de tres billones de árboles…",
+        "Un árbol es una planta de tallo leñoso que se ramifica a cierta altura del suelo.",
+        "El término hace referencia habitualmente a aquellas plantas cuya altura supera un determinado límite en la madurez, diferente según las fuentes: dos metros, tres metros, cinco metros o los seis metros.",
+        "Además, producen ramas secundarias nuevas cada año, que parten de un único fuste o tronco, con clara dominancia apical, dando lugar a una nueva copa separada del suelo.",
+        "Algunos autores establecen un mínimo de 10 cm de diámetro en el tronco.",
+        "Las plantas leñosas que no reúnen estas características por tener varios troncos o por ser de pequeño tamaño son consideradas",
+        "Trees fue una banda inglesa de folk rock activa entre 1969 y 1973.",
+        "Aunque el grupo no tuvo éxito comercial en su época, su reputación ha crecido con los años.",
+        "Como otras bandas contemporáneas, Trees seguía la estela de Fairport Convention, pero con un sonido propio, más duro y psicodélico.",
+        "Su repertorio estuvo conformado tanto de canciones tradicionales como de composiciones originales.",
+        "Trees publicó dos álbumes de estudio: The Garden of Jane Delawney de 1970 y On The Shore de 1971.",
+        "La portada de este último fue diseñada por el estudio Hipgnosis.",
+        "El grupo se disolvió tras grabar ambos discos.",
+        "Volvió con una segunda formación activa hasta 1973, la cual dio conciertos pero no registró material.",
+        "Esta alineación estuvo conformada por Celia Humphris, Barry Clarke, David Costa, Barry Lyons (ex-Mr Fox), Alun Eden (también ex-Mr Fox) y Chuck Fleming (ex-JSD Band).",
+        "Se han publicado grabaciones piratas de esta época."
+      ]
+    },
+    "prompts": {
+      "v1": {
+        "version": 1,
+        "stageLabel": "Initial Prompt (V1)",
+        "prompt": "Generate a 5‑slide, 15‑minute presentation in Spanish for college students on the importance of trees. Use moderate depth and intermediate complexity, an educational tone, editorial modern studio style, and an acid‑pop visual theme.",
+        "scores": {
+          "clarity": 28,
+          "specificity": 34,
+          "audienceRelevance": 53,
+          "logicalOrganisation": 22,
+          "contentCompleteness": 32,
+          "repetitionControl": 18,
+          "overall": 31,
+          "wordCount": 33,
+          "isEstimated": true,
+          "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+        },
+        "critique": [
+          "Verify that each slide can be covered within ~3 minutes of speaking time.",
+          "Include data visualizations and vivid images to match the acid‑pop theme.",
+          "Balance textual content with concise bullet points to maintain moderate depth."
+        ]
+      },
+      "v2": {
+        "version": 2,
+        "stageLabel": "Refined Prompt (V2)",
+        "prompt": "Create a 5‑slide, 15‑minute presentation in Spanish for college students on the importance of trees. Use moderate depth and intermediate complexity, an educational tone, editorial modern studio style, and an acid‑pop visual theme. Structure the slides as follows: 1) Introducción y objetivo; 2) Características biológicas de los árboles (incluyendo datos de longitud, edad y definición); 3) Beneficios ecológicos (carbono, biodiversidad, ciclo del agua); 4) Impacto social y económico (servicios ecosistémicos, salud humana, cultura); 5) Conclusión y llamado a la acción. For each slide provide: • 3‑5 bullet points in Spanish; • breve guion del presentador (≈30‑45 s); • sugerencias visuales específicas (paleta de colores neon/púrpura, tipografía sans‑serif, imágenes estilizadas, iconos de ácido‑pop). Incorporate the verified research facts about tree height, longevity, global count, and morphology. Exclude any unrelated information (e.g., the band “Trees”). Ensure the content is accurate, cohesive, and fits the 15‑minute timeframe.",
+        "scores": {
+          "clarity": 55,
+          "specificity": 57,
+          "audienceRelevance": 65,
+          "logicalOrganisation": 34,
+          "contentCompleteness": 44,
+          "repetitionControl": 30,
+          "overall": 48,
+          "wordCount": 144,
+          "isEstimated": true,
+          "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+        },
+        "critique": [
+          "The original prompt mixed unrelated facts about the band “Trees,” which could confuse the content generation.",
+          "No explicit slide structure was provided, making it unclear how to allocate the 15‑minute duration across 5 slides.",
+          "Speaker notes or presenter script were not requested, limiting guidance for a timed presentation.",
+          "Visual style instructions were vague; specific color palettes, typography, and image types were missing.",
+          "The prompt did not specify the need to filter out non‑relevant research facts, risking inclusion of irrelevant data."
+        ]
+      },
+      "v3": {
+        "version": 3,
+        "stageLabel": "Optimised Studio Prompt (V3)",
+        "prompt": "Crea una presentación de 5 diapositivas, duración total 15 minutos, en español, dirigida a estudiantes universitarios, sobre la importancia de los árboles. Mantén una profundidad moderada y complejidad intermedia, tono educativo, estilo editorial modern studio y tema visual acid‑pop (paleta neon/púrpura, tipografía sans‑serif, imágenes estilizadas, iconos vibrantes). Estructura las diapositivas así:\n1. Introducción y objetivo.\n2. Características biológicas de los árboles (longitud, edad, definición).\n3. Beneficios ecológicos (captura de carbono, biodiversidad, ciclo del agua).\n4. Impacto social y económico (servicios ecosistémicos, salud humana, cultura).\n5. Conclusión y llamado a la acción.\nPara cada diapositiva incluye:\n- 3‑5 viñetas en español que integren los hechos de investigación proporcionados (altura máxima >100 m, longevidad de miles de años, ≈3 billones de árboles en el planeta, definición morfológica, etc.).\n- Un guion breve del presentador de 30‑45 s (≈ 70‑90 palabras) que explique los puntos y mantenga el ritmo de 3 min por diapositiva.\n- Sugerencias visuales concretas: colores neon/púrpura, tipografía sans‑serif, imágenes estilizadas de troncos, copas y bosques, iconos acid‑pop para datos, diagramas simples de ciclo del agua y carbono.\nExcluye cualquier referencia a la banda “Trees”. Asegúrate de que el contenido sea preciso, coherente y que el tiempo total no supere los 15 minutos.",
+        "scores": {
+          "clarity": 44,
+          "specificity": 38,
+          "audienceRelevance": 40,
+          "logicalOrganisation": 38,
+          "contentCompleteness": 48,
+          "repetitionControl": 34,
+          "overall": 40,
+          "wordCount": 203,
+          "isEstimated": true,
+          "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+        },
+        "critique": [
+          "El prompt original incluía información irrelevante sobre la banda 'Trees'; la versión refinada la elimina.",
+          "Se especifica la duración por diapositiva (≈3 min) y la longitud del guion (70‑90 palabras) para garantizar el ajuste al tiempo total.",
+          "Se añaden instrucciones claras para integrar los hechos de investigación en las viñetas.",
+          "Se detalla la paleta de colores y los elementos visuales para evitar ambigüedad.",
+          "Se mantiene la estructura de 5 diapositivas y los requisitos de estilo y tono."
+        ]
+      }
+    },
+    "presentation": {
+      "title": "Importancia De Los Árboles",
+      "subtitle": "Por qué los árboles son vitales para nuestro planeta",
+      "slides": [
+        {
+          "slideNumber": 1,
+          "title": "Importancia De Los Árboles",
+          "layout": "cover",
+          "mainContent": "Los árboles producen el 28 % del oxígeno terrestre y albergan a la mayoría de la vida silvestre.",
+          "bulletPoints": [],
+          "explanation": "",
+          "example": "",
+          "imageQuery": "tall forest sunrise neon",
+          "diagram": null,
+          "chartData": null,
+          "tableData": null,
+          "speakerNotes": "Buenos días, estudiantes. Hoy vamos a explorar cómo los árboles sostienen la vida en la Tierra. Desde generar oxígeno hasta servir de refugio para innumerables especies, su papel es esencial. En los próximos quince minutos comprenderemos su biología, los beneficios ecológicos y el impacto social y económico que generan. Espero que al final se sientan motivados a proteger y plantar más árboles.",
+          "imageCaption": "Tilos y el cielo en Planina, Postojna, Eslovenia",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageSource": "wikimedia",
+          "imageCredit": "Wikimedia Commons",
+          "imageCandidates": [
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Linden trees and the sky in Planina, Postojna, Slovenia",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 3670,
+              "height": 3648,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Snowy_trees_on_the_GR-16_between_Membre_and_Vresse-sur-Semois_%28DSCF4800%29.jpg/1280px-Snowy_trees_on_the_GR-16_between_Membre_and_Vresse-sur-Semois_%28DSCF4800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Snowy_trees_on_the_GR-16_between_Membre_and_Vresse-sur-Semois_%28DSCF4800%29.jpg/1280px-Snowy_trees_on_the_GR-16_between_Membre_and_Vresse-sur-Semois_%28DSCF4800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Snowy trees on the GR 16 between Membre and Vresse sur Semois (DSCF4800)",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 4936,
+              "height": 3296,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg/1280px-Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg/1280px-Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Trees in fog on the northern side of Loch Tay, Scottish Highlands, Scotland",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 5447,
+              "height": 2492,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Trees_during_the_sunset_in_Gulf_Islands_National_Park_Reserve%2C_Sidney_Island%2C_BC%2C_Canada.jpg/1280px-Trees_during_the_sunset_in_Gulf_Islands_National_Park_Reserve%2C_Sidney_Island%2C_BC%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Trees_during_the_sunset_in_Gulf_Islands_National_Park_Reserve%2C_Sidney_Island%2C_BC%2C_Canada.jpg/1280px-Trees_during_the_sunset_in_Gulf_Islands_National_Park_Reserve%2C_Sidney_Island%2C_BC%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Trees during the sunset in Gulf Islands National Park Reserve, Sidney Island, BC",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 5471,
+              "height": 3647,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://live.staticflickr.com/7144/6621252273_1e533702bf_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/02dc4ec5-9368-4cbd-b749-7cb83976b7cd/thumb/",
+              "caption": "Trees",
+              "tags": "trees",
+              "credit": "Openverse • @Doug88888",
+              "source": "openverse",
+              "width": 1024,
+              "height": 732,
+              "relevanceScore": 30
+            },
+            {
+              "url": "https://live.staticflickr.com/22/96442418_49a3808229_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/1cc14637-78d3-4442-9335-960bca106195/thumb/",
+              "caption": "Perfect tree",
+              "tags": "bw fog lonetree silhouette tree trees",
+              "credit": "Openverse • Daveybot",
+              "source": "openverse",
+              "width": 1024,
+              "height": 681,
+              "relevanceScore": 30
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-c30b1d",
+          "elements": [
+            {
+              "id": "line-be54c5",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#2563EB",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-67ed02",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "01 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#4B5563",
+                "align": "right"
+              }
+            },
+            {
+              "id": "shp-6028d4",
+              "type": "shape",
+              "role": "image-frame",
+              "x": 7.35,
+              "y": 0.82,
+              "w": 5.35,
+              "h": 5.86,
+              "zIndex": 2,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#D9F99D",
+                "borderWidth": 1.5,
+                "borderRadius": 0.18,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "img-44c9e9",
+              "type": "image",
+              "role": "hero-image",
+              "x": 7.5,
+              "y": 0.97,
+              "w": 5.05,
+              "h": 5.56,
+              "zIndex": 10,
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Tilos y el cielo en Planina, Postojna, Eslovenia",
+              "imageSource": "wikimedia",
+              "style": {
+                "borderRadius": 0.14,
+                "fit": "cover",
+                "opacity": 1
+              },
+              "crop": {
+                "zoom": 1,
+                "offsetX": 0,
+                "offsetY": 0
+              }
+            },
+            {
+              "id": "txt-18dc5c",
+              "type": "text",
+              "role": "kicker",
+              "x": 0.65,
+              "y": 1.15,
+              "w": 6.25,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "ESTUDIO DE PRESENTACIÓN",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10.5,
+                "fontWeight": "bold",
+                "color": "#2563EB",
+                "align": "left"
+              }
+            },
+            {
+              "id": "txt-8cb329",
+              "type": "text",
+              "role": "title",
+              "x": 0.65,
+              "y": 1.58,
+              "w": 6.25,
+              "h": 2,
+              "zIndex": 20,
+              "text": "Importancia De Los Árboles",
+              "style": {
+                "fontFamily": "Syne",
+                "fontSize": 44,
+                "fontWeight": "bold",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-a7727d",
+              "type": "shape",
+              "role": "callout-bg",
+              "x": 0.65,
+              "y": 3.85,
+              "w": 6.25,
+              "h": 2.15,
+              "zIndex": 4,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#2563EB",
+                "borderWidth": 1.4,
+                "borderRadius": 0.16,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-bec428",
+              "type": "text",
+              "role": "subtitle",
+              "x": 0.92,
+              "y": 4.08,
+              "w": 5.71,
+              "h": 1.7,
+              "zIndex": 20,
+              "text": "Los árboles producen el 28 % del oxígeno terrestre y albergan a la mayoría de la vida silvestre.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 16.5,
+                "fontWeight": "normal",
+                "color": "#111827",
+                "align": "left"
+              }
+            }
+          ]
+        },
+        {
+          "slideNumber": 2,
+          "title": "Razones Clave De Su Importancia",
+          "layout": "text-image",
+          "mainContent": "Los árboles son esenciales para la vida humana y del planeta.",
+          "bulletPoints": [
+            "Regulan la temperatura y reducen el efecto de isla de calor urbano.",
+            "Filtran contaminantes atmosféricos, mejorando la calidad del aire.",
+            "Previenen la erosión del suelo y retienen la humedad.",
+            "Proveen hábitat a más del 80 % de las especies terrestres.",
+            "Constituyen recursos renovables: madera, frutos y medicinas."
+          ],
+          "explanation": "Estos beneficios se combinan para crear entornos más saludables y resilientes.",
+          "example": "Un bosque urbano de 10 ha en Medellín redujo la temperatura local en 2 °C durante el verano.",
+          "imageQuery": "urban forest cooling neon",
+          "diagram": null,
+          "chartData": null,
+          "tableData": null,
+          "speakerNotes": "Los árboles actúan como los pulmones de nuestras ciudades, absorbiendo gases nocivos y enfriando el ambiente. Además, su raíz estabiliza el suelo, evitando deslizamientos y pérdidas de nutrientes. Al ofrecer refugio a una gran diversidad de organismos, mantienen la biodiversidad que sustenta los ecosistemas. Finalmente, su madera y frutos son fuentes de ingresos y alimentación para muchas comunidades.",
+          "imageCaption": "Razones Clave De Su Importancia",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg/1280px-Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg/1280px-Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageSource": "wikipedia",
+          "imageCredit": "Wikipedia",
+          "imageCandidates": [
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg/1280px-Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg/1280px-Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "caption": "Walthamstow",
+              "credit": "Wikipedia",
+              "source": "wikipedia",
+              "width": 1000,
+              "height": 562,
+              "relevanceScore": 19
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-2f0c71",
+          "elements": [
+            {
+              "id": "line-9e8525",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#2563EB",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-61730c",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "02 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#4B5563",
+                "align": "right"
+              }
+            },
+            {
+              "id": "txt-77384b",
+              "type": "text",
+              "role": "title",
+              "x": 0.65,
+              "y": 0.56,
+              "w": 11.6,
+              "h": 0.92,
+              "zIndex": 20,
+              "text": "Razones Clave De Su Importancia",
+              "style": {
+                "fontFamily": "Syne",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "txt-71ed14",
+              "type": "text",
+              "role": "subtitle",
+              "x": 0.65,
+              "y": 1.52,
+              "w": 12,
+              "h": 0.65,
+              "zIndex": 20,
+              "text": "Los árboles son esenciales para la vida humana y del planeta.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 14.5,
+                "fontWeight": "normal",
+                "color": "#4B5563",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-8979be",
+              "type": "shape",
+              "role": "card",
+              "x": 0.65,
+              "y": 2.25,
+              "w": 6.55,
+              "h": 3.18,
+              "zIndex": 3,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#D9F99D",
+                "borderWidth": 1,
+                "borderRadius": 0.14,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-bc8d63",
+              "type": "text",
+              "role": "bullets",
+              "x": 0.9,
+              "y": 2.43,
+              "w": 6.05,
+              "h": 2.82,
+              "zIndex": 20,
+              "items": [
+                "Regulan la temperatura y reducen el efecto de isla de calor urbano.",
+                "Filtran contaminantes atmosféricos, mejorando la calidad del aire.",
+                "Previenen la erosión del suelo y retienen la humedad.",
+                "Proveen hábitat a más del 80 % de las especies terrestres.",
+                "Constituyen recursos renovables: madera, frutos y medicinas."
+              ],
+              "text": "• Regulan la temperatura y reducen el efecto de isla de calor urbano.\n• Filtran contaminantes atmosféricos, mejorando la calidad del aire.\n• Previenen la erosión del suelo y retienen la humedad.\n• Proveen hábitat a más del 80 % de las especies terrestres.\n• Constituyen recursos renovables: madera, frutos y medicinas.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 14,
+                "fontWeight": "normal",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-567d97",
+              "type": "shape",
+              "role": "callout-bg",
+              "x": 0.65,
+              "y": 5.6,
+              "w": 6.55,
+              "h": 1.3,
+              "zIndex": 4,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#2563EB",
+                "borderWidth": 1.25,
+                "borderRadius": 0.12,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-e2f35a",
+              "type": "text",
+              "role": "callout",
+              "x": 0.9,
+              "y": 5.74,
+              "w": 6.05,
+              "h": 1.02,
+              "zIndex": 20,
+              "text": "Estos beneficios se combinan para crear entornos más saludables y resilientes. — Un bosque urbano de 10 ha en Medellín redujo la temperatura local en 2 °C durante el verano.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 12,
+                "fontWeight": "normal",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-a1c221",
+              "type": "shape",
+              "role": "image-frame",
+              "x": 7.45,
+              "y": 2.25,
+              "w": 5.23,
+              "h": 4.65,
+              "zIndex": 2,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#D9F99D",
+                "borderWidth": 1,
+                "borderRadius": 0.16,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "img-05f1c3",
+              "type": "image",
+              "role": "hero-image",
+              "x": 7.6,
+              "y": 2.4,
+              "w": 4.93,
+              "h": 4,
+              "zIndex": 10,
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg/1280px-Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg/1280px-Waltham_Forest_Town_Hall_%281%29_-_2022-10-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "caption": "Razones Clave De Su Importancia",
+              "imageSource": "wikipedia",
+              "style": {
+                "borderRadius": 0.12,
+                "fit": "cover",
+                "opacity": 1
+              },
+              "crop": {
+                "zoom": 1,
+                "offsetX": 0,
+                "offsetY": 0
+              }
+            },
+            {
+              "id": "txt-837d5a",
+              "type": "text",
+              "role": "caption",
+              "x": 7.6,
+              "y": 6.48,
+              "w": 4.93,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "Razones Clave De Su Importancia",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 9.5,
+                "fontWeight": "normal",
+                "color": "#4B5563",
+                "align": "left"
+              }
+            }
+          ]
+        },
+        {
+          "slideNumber": 3,
+          "title": "Características Biológicas De Los Árboles",
+          "layout": "diagram",
+          "mainContent": "Los árboles combinan altura, longevidad y estructura leñosa única.",
+          "bulletPoints": [
+            "Altura máxima supera los 100 m, como la secuoya gigante.",
+            "Longevidad de miles de años; algunas secuoyas viven más de 3 000 años.",
+            "Más de 3 billones de árboles maduros existen en la Tierra.",
+            "Definición morfológica: tronco único, copa elevada y ramas secundarias anuales.",
+            "Diámetro mínimo típico de 10 cm para ser considerado árbol."
+          ],
+          "explanation": "Estas características permiten a los árboles desempeñar sus funciones ecológicas a gran escala.",
+          "example": "El árbol más alto registrado, Hyperion, mide 115,7 m.",
+          "imageQuery": "giant sequoia silhouette neon",
+          "diagram": {
+            "diagramType": "timeline",
+            "title": "Etapas de desarrollo de un árbol",
+            "nodes": [
+              {
+                "label": "Semilla",
+                "detail": "Germinación y establecimiento"
+              },
+              {
+                "label": "Juventud",
+                "detail": "Crecimiento rápido"
+              },
+              {
+                "label": "Madurez",
+                "detail": "Reproducción y captura de carbono"
+              },
+              {
+                "label": "Senescencia",
+                "detail": "Descomposición y reciclaje"
+              }
+            ]
+          },
+          "chartData": null,
+          "tableData": null,
+          "speakerNotes": "Los árboles pueden alcanzar alturas impresionantes, superando los 100 metros, y vivir durante milenios, lo que les permite almacenar carbono durante períodos extensos. Con más de tres billones de individuos en el planeta, su presencia es casi omnipresente. La morfología típica incluye un tronco dominante y una copa que se eleva por encima del suelo, facilitando la fotosíntesis y la dispersión de semillas. Cada año, generan nuevas ramas que forman copas distintas, renovando su estructura.",
+          "imageCaption": "Árboles",
+          "imageUrl": "https://live.staticflickr.com/7144/6621252273_1e533702bf_b.jpg",
+          "originalImageUrl": "https://live.staticflickr.com/7144/6621252273_1e533702bf_b.jpg",
+          "imageSource": "openverse",
+          "imageCredit": "Openverse • @Doug88888",
+          "imageCandidates": [
+            {
+              "url": "https://live.staticflickr.com/7144/6621252273_1e533702bf_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/02dc4ec5-9368-4cbd-b749-7cb83976b7cd/thumb/",
+              "caption": "Trees",
+              "tags": "trees",
+              "credit": "Openverse • @Doug88888",
+              "source": "openverse",
+              "width": 1024,
+              "height": 732,
+              "relevanceScore": 18
+            },
+            {
+              "url": "https://live.staticflickr.com/3778/8839115226_4d112f9ebf_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/14b0368a-d5ec-4dc9-90b2-6d04de80bc7c/thumb/",
+              "caption": "Tree",
+              "tags": "trees",
+              "credit": "Openverse • -epsilon-",
+              "source": "openverse",
+              "width": 768,
+              "height": 1024,
+              "relevanceScore": 15
+            },
+            {
+              "url": "https://live.staticflickr.com/5452/8839033556_794140663e_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/e769c3ec-ec68-4f31-a5ca-125a9132a98a/thumb/",
+              "caption": "Tree",
+              "tags": "trees",
+              "credit": "Openverse • -epsilon-",
+              "source": "openverse",
+              "width": 768,
+              "height": 1024,
+              "relevanceScore": 15
+            },
+            {
+              "url": "https://live.staticflickr.com/5336/8838398871_5c942214e6_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/61c67ec2-aa1e-49a2-bcb1-9920b2155dbd/thumb/",
+              "caption": "Tree",
+              "tags": "trees",
+              "credit": "Openverse • -epsilon-",
+              "source": "openverse",
+              "width": 768,
+              "height": 1024,
+              "relevanceScore": 15
+            },
+            {
+              "url": "https://live.staticflickr.com/7440/8838399307_9e9e9668f6_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/34999f29-a652-45d2-8f0b-4eaa3b9f4c0c/thumb/",
+              "caption": "Tree",
+              "tags": "trees",
+              "credit": "Openverse • -epsilon-",
+              "source": "openverse",
+              "width": 768,
+              "height": 1024,
+              "relevanceScore": 15
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-4fdd17",
+          "elements": [
+            {
+              "id": "line-2b2d02",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#2563EB",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-77745f",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "03 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#4B5563",
+                "align": "right"
+              }
+            },
+            {
+              "id": "txt-dc2196",
+              "type": "text",
+              "role": "title",
+              "x": 0.65,
+              "y": 0.56,
+              "w": 11.6,
+              "h": 0.92,
+              "zIndex": 20,
+              "text": "Características Biológicas De Los Árboles",
+              "style": {
+                "fontFamily": "Syne",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "txt-41f2e2",
+              "type": "text",
+              "role": "subtitle",
+              "x": 0.65,
+              "y": 1.52,
+              "w": 12,
+              "h": 0.65,
+              "zIndex": 20,
+              "text": "Los árboles combinan altura, longevidad y estructura leñosa única.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 14.5,
+                "fontWeight": "normal",
+                "color": "#4B5563",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-30c4f5",
+              "type": "shape",
+              "role": "card",
+              "x": 0.65,
+              "y": 2.25,
+              "w": 5.45,
+              "h": 3.15,
+              "zIndex": 3,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#D9F99D",
+                "borderWidth": 1,
+                "borderRadius": 0.14,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-e11e89",
+              "type": "text",
+              "role": "bullets",
+              "x": 0.88,
+              "y": 2.43,
+              "w": 5,
+              "h": 2.8,
+              "zIndex": 20,
+              "items": [
+                "Altura máxima supera los 100 m, como la secuoya gigante.",
+                "Longevidad de miles de años; algunas secuoyas viven más de 3 000 años.",
+                "Más de 3 billones de árboles maduros existen en la Tierra.",
+                "Definición morfológica: tronco único, copa elevada y ramas secundarias anuales.",
+                "Diámetro mínimo típico de 10 cm para ser considerado árbol."
+              ],
+              "text": "• Altura máxima supera los 100 m, como la secuoya gigante.\n• Longevidad de miles de años; algunas secuoyas viven más de 3 000 años.\n• Más de 3 billones de árboles maduros existen en la Tierra.\n• Definición morfológica: tronco único, copa elevada y ramas secundarias anuales.\n• Diámetro mínimo típico de 10 cm para ser considerado árbol.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 13.5,
+                "fontWeight": "normal",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-097b8b",
+              "type": "shape",
+              "role": "callout-bg",
+              "x": 0.65,
+              "y": 5.58,
+              "w": 5.45,
+              "h": 1.32,
+              "zIndex": 4,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#2563EB",
+                "borderWidth": 1.25,
+                "borderRadius": 0.12,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-262ff4",
+              "type": "text",
+              "role": "callout",
+              "x": 0.88,
+              "y": 5.72,
+              "w": 5,
+              "h": 1.05,
+              "zIndex": 20,
+              "text": "El árbol más alto registrado, Hyperion, mide 115,7 m.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 12,
+                "fontWeight": "normal",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "dgm-e9404e",
+              "type": "diagram",
+              "role": "diagram",
+              "x": 6.35,
+              "y": 2.25,
+              "w": 6.33,
+              "h": 3.05,
+              "zIndex": 12,
+              "diagramType": "timeline",
+              "title": "Etapas de desarrollo de un árbol",
+              "nodes": [
+                {
+                  "label": "Semilla",
+                  "detail": "Germinación y establecimiento"
+                },
+                {
+                  "label": "Juventud",
+                  "detail": "Crecimiento rápido"
+                },
+                {
+                  "label": "Madurez",
+                  "detail": "Reproducción y captura de carbono"
+                },
+                {
+                  "label": "Senescencia",
+                  "detail": "Descomposición y reciclaje"
+                }
+              ],
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#D9F99D",
+                "borderRadius": 0.14,
+                "color": "#111827",
+                "accent": "#2563EB"
+              }
+            },
+            {
+              "id": "img-eb898c",
+              "type": "image",
+              "role": "visual",
+              "x": 6.35,
+              "y": 5.48,
+              "w": 6.33,
+              "h": 1.42,
+              "zIndex": 10,
+              "src": "https://live.staticflickr.com/7144/6621252273_1e533702bf_b.jpg",
+              "originalSrc": "https://live.staticflickr.com/7144/6621252273_1e533702bf_b.jpg",
+              "caption": "Árboles",
+              "imageSource": "openverse",
+              "style": {
+                "borderRadius": 0.12,
+                "fit": "cover",
+                "opacity": 1
+              },
+              "crop": {
+                "zoom": 1,
+                "offsetX": 0,
+                "offsetY": 0
+              }
+            }
+          ]
+        },
+        {
+          "title": "Reforestación y gestión respaldadas por la ciencia",
+          "layout": "comparison",
+          "mainContent": "La restauración efectiva combina una estricta protección forestal con plantaciones de especies múltiples nativas y derechos de las comunidades locales.",
+          "bulletPoints": [
+            "Priorizar primero la protección de los bosques primarios intactos: la conservación vence al reemplazo",
+            "Plante diversas mezclas de especies nativas adaptadas a las precipitaciones locales, la altitud y los hongos del suelo.",
+            "Ampliar la agrosilvicultura para que los agricultores combinen cultivos alimentarios con árboles de sombra que fijan nitrógeno",
+            "Empoderar a los administradores de tierras indígenas cuyos territorios muestran consistentemente la deforestación más baja."
+          ],
+          "explanation": "Los satélites y los drones ahora mapean las tasas de supervivencia de los bosques en tiempo real, por lo que las subvenciones para la restauración recompensan el dosel vivo después de más de cinco años.",
+          "example": "El legado verde de Etiopía y la Gran Muralla Verde de África demuestran una restauración a gran escala liderada por la comunidad en tierras secas degradadas.",
+          "imageQuery": "Volunteers planting young tree saplings reforestation soil",
+          "speakerNotes": "Explique por qué hacer coincidir el árbol nativo correcto con el bioma ecológico correcto determina la supervivencia del retoño a largo plazo.",
+          "slideNumber": 4,
+          "imageCaption": "Las celebraciones de TU B'Shvat, incluida la tradicional plantación de árboles por parte de jóvenes y",
+          "diagram": null,
+          "chartData": null,
+          "tableData": null,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageSource": "wikimedia",
+          "imageCredit": "Wikimedia Commons",
+          "imageCandidates": [
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "The TU B'Shvat celebrations including the traditional tree planting by young and",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 2240,
+              "height": 3416,
+              "relevanceScore": 42
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558057%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558057%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "The TU B'Shvat celebrations including the traditional tree planting by young and",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 2240,
+              "height": 3423,
+              "relevanceScore": 42
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558067%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558067%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "The TU B'Shvat celebrations including the traditional tree planting by young and",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 2240,
+              "height": 3415,
+              "relevanceScore": 42
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558085%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558085%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "The TU B'Shvat celebrations including the traditional tree planting by young and",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 2256,
+              "height": 3416,
+              "relevanceScore": 42
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558102%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558102%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "The TU B'Shvat celebrations including the traditional tree planting by young and",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 2256,
+              "height": 3415,
+              "relevanceScore": 42
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558107%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558107%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL62558107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "The TU B'Shvat celebrations including the traditional tree planting by young and",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 2256,
+              "height": 3423,
+              "relevanceScore": 42
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-9e7baf",
+          "elements": [
+            {
+              "id": "line-4b81ab",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#2563EB",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-35b3eb",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "04 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#4B5563",
+                "align": "right"
+              }
+            },
+            {
+              "id": "txt-536e7e",
+              "type": "text",
+              "role": "title",
+              "x": 0.65,
+              "y": 0.56,
+              "w": 11.6,
+              "h": 0.92,
+              "zIndex": 20,
+              "text": "Reforestación Y Gestión Respaldadas Por La Ciencia",
+              "style": {
+                "fontFamily": "Syne",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "txt-02da3b",
+              "type": "text",
+              "role": "subtitle",
+              "x": 0.65,
+              "y": 1.52,
+              "w": 12,
+              "h": 0.65,
+              "zIndex": 20,
+              "text": "La restauración efectiva combina una estricta protección forestal con plantaciones de especies múltiples nativas y derechos de las comunidades locales.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 14.5,
+                "fontWeight": "normal",
+                "color": "#4B5563",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-ecf89a",
+              "type": "shape",
+              "role": "card",
+              "x": 0.65,
+              "y": 2.25,
+              "w": 6.55,
+              "h": 3.18,
+              "zIndex": 3,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#D9F99D",
+                "borderWidth": 1,
+                "borderRadius": 0.14,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-21c183",
+              "type": "text",
+              "role": "bullets",
+              "x": 0.9,
+              "y": 2.43,
+              "w": 6.05,
+              "h": 2.82,
+              "zIndex": 20,
+              "items": [
+                "Priorizar primero la protección de los bosques primarios intactos: la conservación vence al reemplazo",
+                "Plante diversas mezclas de especies nativas adaptadas a las precipitaciones locales, la altitud y los hongos del suelo.",
+                "Ampliar la agrosilvicultura para que los agricultores combinen cultivos alimentarios con árboles de sombra que fijan nitrógeno",
+                "Empoderar a los administradores de tierras indígenas cuyos territorios muestran consistentemente la deforestación más baja."
+              ],
+              "text": "• Priorizar primero la protección de los bosques primarios intactos: la conservación vence al reemplazo\n• Plante diversas mezclas de especies nativas adaptadas a las precipitaciones locales, la altitud y los hongos del suelo.\n• Ampliar la agrosilvicultura para que los agricultores combinen cultivos alimentarios con árboles de sombra que fijan nitrógeno\n• Empoderar a los administradores de tierras indígenas cuyos territorios muestran consistentemente la deforestación más baja.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 13,
+                "fontWeight": "normal",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-e8034d",
+              "type": "shape",
+              "role": "callout-bg",
+              "x": 0.65,
+              "y": 5.6,
+              "w": 6.55,
+              "h": 1.3,
+              "zIndex": 4,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#2563EB",
+                "borderWidth": 1.25,
+                "borderRadius": 0.12,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-b25f87",
+              "type": "text",
+              "role": "callout",
+              "x": 0.9,
+              "y": 5.74,
+              "w": 6.05,
+              "h": 1.02,
+              "zIndex": 20,
+              "text": "Los satélites y los drones ahora mapean las tasas de supervivencia de los bosques en tiempo real, por lo que las subvenciones para la restauración recompensan el dosel vivo después de más de cinco años. — El legado verde de Etiopía y la Gran Muralla Verde de África demuestran una restauración a gran escala liderada por la comunidad en tierras secas degradadas.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "normal",
+                "color": "#111827",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-76736e",
+              "type": "shape",
+              "role": "image-frame",
+              "x": 7.45,
+              "y": 2.25,
+              "w": 5.23,
+              "h": 4.65,
+              "zIndex": 2,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#D9F99D",
+                "borderWidth": 1,
+                "borderRadius": 0.16,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "img-8ac7b8",
+              "type": "image",
+              "role": "hero-image",
+              "x": 7.6,
+              "y": 2.4,
+              "w": 4.93,
+              "h": 4,
+              "zIndex": 10,
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg/1280px-The_TU_B%27Shvat_celebrations_including_the_traditional_tree_planting_by_young_and_old_Israelis_%28FL45823709%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Las celebraciones de TU B'Shvat, incluida la tradicional plantación de árboles por parte de jóvenes y",
+              "imageSource": "wikimedia",
+              "style": {
+                "borderRadius": 0.12,
+                "fit": "cover",
+                "opacity": 1
+              },
+              "crop": {
+                "zoom": 1,
+                "offsetX": 0,
+                "offsetY": 0
+              }
+            },
+            {
+              "id": "txt-92ac66",
+              "type": "text",
+              "role": "caption",
+              "x": 7.6,
+              "y": 6.48,
+              "w": 4.93,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "Las celebraciones de TU B'Shvat, incluida la tradicional plantación de árboles por parte de jóvenes y",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 9.5,
+                "fontWeight": "normal",
+                "color": "#4B5563",
+                "align": "left"
+              }
+            }
+          ]
+        },
+        {
+          "slideNumber": 5,
+          "title": "¡Gracias!",
+          "layout": "thank-you",
+          "mainContent": "Gracias por su tiempo y atención — Preguntas y Debate",
+          "bulletPoints": [],
+          "explanation": "",
+          "example": "",
+          "imageQuery": "rainforest canopy neon",
+          "diagram": null,
+          "chartData": null,
+          "tableData": null,
+          "speakerNotes": "Agradezca al público por su atención y abra el espacio para preguntas y comentarios.",
+          "imageCaption": "Árbol",
+          "imageUrl": "https://live.staticflickr.com/3778/8839115226_4d112f9ebf_b.jpg",
+          "originalImageUrl": "https://live.staticflickr.com/3778/8839115226_4d112f9ebf_b.jpg",
+          "imageSource": "openverse",
+          "imageCredit": "Openverse • -epsilon-",
+          "imageCandidates": [
+            {
+              "url": "https://live.staticflickr.com/7144/6621252273_1e533702bf_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/02dc4ec5-9368-4cbd-b749-7cb83976b7cd/thumb/",
+              "caption": "Trees",
+              "tags": "trees",
+              "credit": "Openverse • @Doug88888",
+              "source": "openverse",
+              "width": 1024,
+              "height": 732,
+              "relevanceScore": 18
+            },
+            {
+              "url": "https://live.staticflickr.com/3778/8839115226_4d112f9ebf_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/14b0368a-d5ec-4dc9-90b2-6d04de80bc7c/thumb/",
+              "caption": "Tree",
+              "tags": "trees",
+              "credit": "Openverse • -epsilon-",
+              "source": "openverse",
+              "width": 768,
+              "height": 1024,
+              "relevanceScore": 15
+            },
+            {
+              "url": "https://live.staticflickr.com/5452/8839033556_794140663e_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/e769c3ec-ec68-4f31-a5ca-125a9132a98a/thumb/",
+              "caption": "Tree",
+              "tags": "trees",
+              "credit": "Openverse • -epsilon-",
+              "source": "openverse",
+              "width": 768,
+              "height": 1024,
+              "relevanceScore": 15
+            },
+            {
+              "url": "https://live.staticflickr.com/5336/8838398871_5c942214e6_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/61c67ec2-aa1e-49a2-bcb1-9920b2155dbd/thumb/",
+              "caption": "Tree",
+              "tags": "trees",
+              "credit": "Openverse • -epsilon-",
+              "source": "openverse",
+              "width": 768,
+              "height": 1024,
+              "relevanceScore": 15
+            },
+            {
+              "url": "https://live.staticflickr.com/7440/8838399307_9e9e9668f6_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/34999f29-a652-45d2-8f0b-4eaa3b9f4c0c/thumb/",
+              "caption": "Tree",
+              "tags": "trees",
+              "credit": "Openverse • -epsilon-",
+              "source": "openverse",
+              "width": 768,
+              "height": 1024,
+              "relevanceScore": 15
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-abf771",
+          "elements": [
+            {
+              "id": "line-126a6d",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#2563EB",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-d8d3b1",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "05 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#4B5563",
+                "align": "right"
+              }
+            },
+            {
+              "id": "shp-f9a702",
+              "type": "shape",
+              "role": "card",
+              "x": 1.15,
+              "y": 1.25,
+              "w": 11.03,
+              "h": 5.05,
+              "zIndex": 3,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#2563EB",
+                "borderWidth": 1.6,
+                "borderRadius": 0.22,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-4195f0",
+              "type": "text",
+              "role": "kicker",
+              "x": 1.6,
+              "y": 1.85,
+              "w": 10.13,
+              "h": 0.36,
+              "zIndex": 20,
+              "text": "IMPORTANCIA DE LOS ÁRBOLES",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 11,
+                "fontWeight": "bold",
+                "color": "#2563EB",
+                "align": "center"
+              }
+            },
+            {
+              "id": "txt-cffc47",
+              "type": "text",
+              "role": "title",
+              "x": 1.6,
+              "y": 2.45,
+              "w": 10.13,
+              "h": 1.35,
+              "zIndex": 20,
+              "text": "¡Gracias!",
+              "style": {
+                "fontFamily": "Syne",
+                "fontSize": 48,
+                "fontWeight": "bold",
+                "color": "#111827",
+                "align": "center"
+              }
+            },
+            {
+              "id": "txt-1115a7",
+              "type": "text",
+              "role": "subtitle",
+              "x": 2,
+              "y": 3.95,
+              "w": 9.33,
+              "h": 1.2,
+              "zIndex": 20,
+              "text": "Gracias por su tiempo y atención — Preguntas y Debate",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 18,
+                "fontWeight": "normal",
+                "color": "#4B5563",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "Spanish",
+      "depth": "Moderate",
+      "mode": "ai",
+      "isDemo": false,
+      "researchStatus": "live",
+      "sources": [
+        {
+          "title": "Árbol",
+          "url": "https://es.wikipedia.org/wiki/%C3%81rbol",
+          "snippet": "Un árbol es una planta de tallo leñoso que se ramifica a cierta altura del suelo.​ El término hace referencia habitualmente a aquellas plantas cuya altura supera un determinado límite en la madurez, diferente según las fuentes: dos metros,​ tres metros,​​ cinco metros​ o los seis metros.​ Además, producen ramas secundarias nuevas cada año",
+          "provider": "Wikipedia Article"
+        },
+        {
+          "title": "Trees",
+          "url": "https://es.wikipedia.org/wiki/Trees",
+          "snippet": "Trees fue una banda inglesa de folk rock activa entre 1969 y 1973. Aunque el grupo no tuvo éxito comercial en su época, su reputación ha crecido con los años. Como otras bandas contemporáneas, Trees seguía la estela de Fairport Convention, pero con un sonido propio, más duro y psicodélico. Su repertorio estuvo conformado tanto de cancione",
+          "provider": "Wikipedia Article"
+        }
+      ],
+      "languageAudit": {
+        "valid": true,
+        "targetLanguage": "Spanish",
+        "score": 100,
+        "issues": []
+      },
+      "qualityAudit": {
+        "overallStatus": "FAIL",
+        "passedCount": 5,
+        "warningCount": 1,
+        "failedCount": 1
+      },
+      "generatedAt": "2026-12-11T19:08:03.161Z",
+      "theme": "acid-pop",
+      "dimensions": {
+        "width": 13.333,
+        "height": 7.5,
+        "unit": "in"
+      }
+    },
+    "validation": {
+      "overallStatus": "FAIL",
+      "passedCount": 5,
+      "warningCount": 1,
+      "failedCount": 1,
+      "repetitionStatus": "PASS",
+      "checks": [
+        {
+          "id": "slide-count",
+          "category": "Slide Count",
+          "status": "PASS",
+          "message": "Slide count matches requirements (5 of 5 slides).",
+          "affectedSlides": []
+        },
+        {
+          "id": "repetition",
+          "category": "Repetition",
+          "status": "PASS",
+          "message": "No repetitive slide content or duplicate titles detected across the deck.",
+          "affectedSlides": []
+        },
+        {
+          "id": "structure",
+          "category": "Structure",
+          "status": "WARNING",
+          "message": "Presentation structure could be strengthened by adding an explicit introduction/context slide near the start.",
+          "affectedSlides": []
+        },
+        {
+          "id": "relevance",
+          "category": "Relevance",
+          "status": "FAIL",
+          "message": "Low relevance to stated topic and objective (0% key-term coverage).",
+          "affectedSlides": []
+        },
+        {
+          "id": "audience",
+          "category": "Audience Suitability",
+          "status": "PASS",
+          "message": "Language, bullet density (11.8 words/bullet avg), and tone match \"College Students\".",
+          "affectedSlides": []
+        },
+        {
+          "id": "completeness",
+          "category": "Completeness",
+          "status": "PASS",
+          "message": "All slides include title, core content, structured bullets, explanation, and visual suggestions.",
+          "affectedSlides": []
+        },
+        {
+          "id": "speaker-notes",
+          "category": "Speaker Notes",
+          "status": "PASS",
+          "message": "Speaker notes are available and substantive across all 5 slides.",
+          "affectedSlides": []
+        }
+      ],
+      "suggestedImprovements": [
+        "Ensure the deck opens with clear context and closes with a dedicated, specific conclusion.",
+        "Regenerate slides to directly address the stated topic and objective."
+      ],
+      "validatedAt": "2026-12-11T19:08:03.163Z"
+    },
+    "approved": true,
+    "approvedAt": "2026-12-11T19:07:39.766Z",
+    "status": "Ready",
+    "createdAt": "2026-12-11T19:07:39.766Z",
+    "updatedAt": "2026-12-11T19:08:03.181Z",
+    "ownerId": "usr-bd6d69deb835"
+  },
+  {
+    "id": "proj-1797015687909-chva",
+    "title": "Importance of water",
+    "requirements": {
+      "theme": "infographic",
+      "topic": "Importance of water",
+      "additionalInfo": "Importance of water for humans \nsea life and plants",
+      "additionalInstructions": "Importance of water for humans \nsea life and plants",
+      "audience": "Schools Students",
+      "slideCount": 5,
+      "durationMinutes": 15,
+      "depth": "Moderate",
+      "language": "English",
+      "objective": "",
+      "tone": "Educational"
+    },
+    "brief": {
+      "coreObjective": "Explain why water is essential for humans, marine life, and plants, fostering appreciation and responsible water use among school students.",
+      "keyPillars": [
+        "Human Health and Hydration",
+        "Marine Life Dependence",
+        "Plant Growth and Agriculture",
+        "Water Cycle and Environmental Impact",
+        "Student Action and Conservation"
+      ],
+      "recommendedStructure": [
+        "Introduction – importance of water (overview)",
+        "Human health: hydration, bodily functions, water as universal solvent",
+        "Marine ecosystems: oceans, sea life, water’s role in habitats",
+        "Plants and agriculture: photosynthesis, irrigation, ecosystem services",
+        "Conservation and action: simple steps for students, water‑saving tips, summary"
+      ],
+      "pacingNote": "Allocate ~3 minutes per slide (total 15 min). Begin with a 30‑second hook, spend 2½ min presenting each slide, and reserve the final 30 seconds of the last slide for a quick Q&A or reflection.",
+      "researchStatus": "live",
+      "sources": [
+        {
+          "title": "Water",
+          "url": "https://en.wikipedia.org/wiki/Water",
+          "snippet": "Water is an inorganic compound with the chemical formula H2O. It is a transparent, tasteless, odorless, and nearly colorless chemical substance. It is the main constituent of Earth's streams, lakes, and oceans. Water is also the fluid of all known living organisms, in which it acts as a solvent. Water, being a polar molecule, undergoes st",
+          "provider": "Wikipedia Article"
+        }
+      ],
+      "keyFacts": [
+        "Water is an inorganic compound with the chemical formula H2O.",
+        "It is a transparent, tasteless, odorless, and nearly colorless chemical substance.",
+        "It is the main constituent of Earth's streams, lakes, and oceans.",
+        "Water is also the fluid of all known living organisms, in which it acts as a solvent.",
+        "Water, being a polar molecule, undergoes strong intermolecular hydrogen bonding which is a large contributor to its physical and chemical properties.",
+        "It is vital for all known forms of life, despite not providing food energy or being an organic micronutrient.",
+        "Due to its presence in all organisms, its chemical stability, its worldwide abundance, and its strong polarity relative to its small molecular size, water is often referred to as the \"universal solvent\".",
+        "Because Earth's surface temperature and pressure is relatively close to water's triple point, water exists on Earth as a solid, a liquid, and a gas.",
+        "It forms precipitation in the form of rain and aerosols in the form of fog.",
+        "Clouds consist of suspended droplets of water and ice, its solid state.",
+        "When finely divided, crystalline ice may precipitate in the form of snow.",
+        "The gaseous state of water is steam or water vapor."
+      ]
+    },
+    "prompts": {
+      "v1": {
+        "version": 1,
+        "stageLabel": "Initial Prompt (V1)",
+        "prompt": "Create a 5‑slide, 15‑minute presentation for school students on the importance of water, covering its role for humans, sea life, and plants. Use moderate depth, intermediate complexity, an educational tone, editorial modern studio style, and an infographic theme in English.",
+        "scores": {
+          "clarity": 43,
+          "specificity": 34,
+          "audienceRelevance": 39,
+          "logicalOrganisation": 22,
+          "contentCompleteness": 32,
+          "repetitionControl": 18,
+          "overall": 31,
+          "wordCount": 40,
+          "isEstimated": true,
+          "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+        },
+        "critique": [
+          "Add a brief interactive activity or question to engage students",
+          "Include key statistics or visual data points for impact",
+          "Balance text with visuals to maintain attention",
+          "Use age‑appropriate language and examples",
+          "End with a clear call‑to‑action or takeaway"
+        ]
+      },
+      "v2": {
+        "version": 2,
+        "stageLabel": "Refined Prompt (V2)",
+        "prompt": "Create a 5‑slide, 15‑minute presentation for school students (approximately ages 10‑13) on the importance of water. The presentation must cover: 1) Water for humans – health, hydration, daily uses; 2) Water for sea life – habitats, ecosystems, food chain; 3) Water for plants – photosynthesis, growth, agriculture. Use moderate depth and intermediate complexity, an educational tone, editorial modern studio style, and an infographic visual theme. For each slide provide: • Title • 3‑4 concise bullet points • One suggested infographic element (e.g., chart, diagram, icon set) • Approximate speaking time (≈3 minutes) • Brief speaker‑note paragraph. Output all content in English.",
+        "scores": {
+          "clarity": 35,
+          "specificity": 64,
+          "audienceRelevance": 46,
+          "logicalOrganisation": 29,
+          "contentCompleteness": 39,
+          "repetitionControl": 40,
+          "overall": 42,
+          "wordCount": 101,
+          "isEstimated": true,
+          "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+        },
+        "critique": [
+          "The original prompt did not specify the age range of the school students, which affects language complexity.",
+          "It lacked a clear slide‑by‑slide structure, making it hard to ensure balanced coverage across the three topics.",
+          "No guidance was given for visual elements beyond a generic \"infographic theme,\" missing concrete suggestions for each slide.",
+          "Speaker notes were not requested, limiting the presenter’s ability to elaborate on the bullet points.",
+          "Timing per slide was not broken down, which could lead to uneven pacing within the 15‑minute limit."
+        ]
+      },
+      "v3": {
+        "version": 3,
+        "stageLabel": "Optimised Studio Prompt (V3)",
+        "prompt": "Create a 5‑slide, 15‑minute presentation for school students (ages 10‑13) on the importance of water. The presentation must cover: 1) Water for humans – health, hydration, daily uses; 2) Water for sea life – habitats, ecosystems, food chain; 3) Water for plants – photosynthesis, growth, agriculture. Refine the original brief to Stage 3 by adding: • Clear learning objectives for each slide; • One interactive element per slide (e.g., quick poll, think‑pair‑share, or short quiz); • Accessibility notes (e.g., high‑contrast colors, alt‑text suggestions); • A concluding slide with 2‑3 actionable take‑aways and a brief reflection prompt for students. Maintain moderate depth, intermediate complexity, an educational tone, editorial modern studio style, and an infographic visual theme. For each slide provide: – Title – 3‑4 concise bullet points – One suggested infographic element (chart, diagram, icon set, etc.) – Approximate speaking time (≈3 minutes) – Brief speaker‑note paragraph (including a relatable anecdote) – Learning objective (single sentence) – Interactive activity description – Accessibility tip. Output all content in English.",
+        "scores": {
+          "clarity": 58,
+          "specificity": 72,
+          "audienceRelevance": 54,
+          "logicalOrganisation": 37,
+          "contentCompleteness": 47,
+          "repetitionControl": 48,
+          "overall": 53,
+          "wordCount": 167,
+          "isEstimated": true,
+          "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+        },
+        "critique": [
+          "The original prompt lacked explicit learning objectives, which are essential for measuring student understanding.",
+          "No interactive or engagement strategies were specified, limiting classroom participation.",
+          "Accessibility considerations were missing, which are important for inclusive education.",
+          "A concluding slide with actionable take‑aways and reflection was not included, reducing the presentation’s impact."
+        ]
+      }
+    },
+    "presentation": {
+      "title": "Importance of Water",
+      "subtitle": "Why Every Drop Matters for Humans, Sea Life, and Plants",
+      "slides": [
+        {
+          "slideNumber": 1,
+          "title": "Importance of Water",
+          "layout": "cover",
+          "mainContent": "More than 70% of Earth’s surface is covered by water, yet billions still lack safe drinking water.",
+          "bulletPoints": [],
+          "explanation": "",
+          "example": "",
+          "imageQuery": "deep blue ocean waves sunlight",
+          "diagram": null,
+          "chartData": null,
+          "tableData": null,
+          "speakerNotes": "Welcome the class and share a quick story about a rainy day that filled a local pond, showing how water touches all our lives.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museum_on_Water%2C_Ohrid.JPG/1280px-Museum_on_Water%2C_Ohrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museum_on_Water%2C_Ohrid.JPG/1280px-Museum_on_Water%2C_Ohrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageCaption": "Museum on Water, Ohrid",
+          "imageSource": "wikimedia",
+          "imageCredit": "Wikimedia Commons",
+          "imageCandidates": [
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museum_on_Water%2C_Ohrid.JPG/1280px-Museum_on_Water%2C_Ohrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museum_on_Water%2C_Ohrid.JPG/1280px-Museum_on_Water%2C_Ohrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Museum on Water, Ohrid",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 4512,
+              "height": 1548,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Fountain_water_droplets.jpg/1280px-Fountain_water_droplets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Fountain_water_droplets.jpg/1280px-Fountain_water_droplets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Fountain water droplets",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 3380,
+              "height": 2997,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Diamonds_Thudufushi_Beach_and_Water_Villas%2C_May_2017_-04.jpg/1280px-Diamonds_Thudufushi_Beach_and_Water_Villas%2C_May_2017_-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Diamonds_Thudufushi_Beach_and_Water_Villas%2C_May_2017_-04.jpg/1280px-Diamonds_Thudufushi_Beach_and_Water_Villas%2C_May_2017_-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Diamonds Thudufushi Beach and Water Villas, May 2017  04",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 5823,
+              "height": 3119,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Three_buffaloes_heads_above_water_in_Si_Phan_Don.jpg/1280px-Three_buffaloes_heads_above_water_in_Si_Phan_Don.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Three_buffaloes_heads_above_water_in_Si_Phan_Don.jpg/1280px-Three_buffaloes_heads_above_water_in_Si_Phan_Don.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Three buffaloes heads above water in Si Phan Don",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 5176,
+              "height": 3451,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mirror_reflection_of_a_water_buffalo_bathing_in_a_pond_in_Laos.jpg/1280px-Mirror_reflection_of_a_water_buffalo_bathing_in_a_pond_in_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mirror_reflection_of_a_water_buffalo_bathing_in_a_pond_in_Laos.jpg/1280px-Mirror_reflection_of_a_water_buffalo_bathing_in_a_pond_in_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Mirror reflection of a water buffalo bathing in a pond in Laos",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 5996,
+              "height": 3373,
+              "relevanceScore": 31
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg/1280px-Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg/1280px-Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Water reflection of Kinkaku ji Temple a sunny day, Kyoto, Japan",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 5928,
+              "height": 3335,
+              "relevanceScore": 31
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-8343cf",
+          "elements": [
+            {
+              "id": "line-222ae7",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#0EA5E9",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-fc0ac3",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "01 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#475569",
+                "align": "right"
+              }
+            },
+            {
+              "id": "shp-28e23e",
+              "type": "shape",
+              "role": "image-frame",
+              "x": 7.35,
+              "y": 0.82,
+              "w": 5.35,
+              "h": 5.86,
+              "zIndex": 2,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#BAE6FD",
+                "borderWidth": 1.5,
+                "borderRadius": 0.18,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "img-8a4422",
+              "type": "image",
+              "role": "hero-image",
+              "x": 7.5,
+              "y": 0.97,
+              "w": 5.05,
+              "h": 5.56,
+              "zIndex": 10,
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museum_on_Water%2C_Ohrid.JPG/1280px-Museum_on_Water%2C_Ohrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museum_on_Water%2C_Ohrid.JPG/1280px-Museum_on_Water%2C_Ohrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Museum on Water, Ohrid",
+              "imageSource": "wikimedia",
+              "style": {
+                "borderRadius": 0.14,
+                "fit": "cover",
+                "opacity": 1
+              },
+              "crop": {
+                "zoom": 1,
+                "offsetX": 0,
+                "offsetY": 0
+              }
+            },
+            {
+              "id": "txt-b87edc",
+              "type": "text",
+              "role": "kicker",
+              "x": 0.65,
+              "y": 1.15,
+              "w": 6.25,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "PRESENTATION STUDIO",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10.5,
+                "fontWeight": "bold",
+                "color": "#0EA5E9",
+                "align": "left"
+              }
+            },
+            {
+              "id": "txt-24d4f2",
+              "type": "text",
+              "role": "title",
+              "x": 0.65,
+              "y": 1.58,
+              "w": 6.25,
+              "h": 2,
+              "zIndex": 20,
+              "text": "Importance of Water",
+              "style": {
+                "fontFamily": "Plus Jakarta Sans",
+                "fontSize": 44,
+                "fontWeight": "bold",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-3c5782",
+              "type": "shape",
+              "role": "callout-bg",
+              "x": 0.65,
+              "y": 3.85,
+              "w": 6.25,
+              "h": 2.15,
+              "zIndex": 4,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#0EA5E9",
+                "borderWidth": 1.4,
+                "borderRadius": 0.16,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-6f3a0c",
+              "type": "text",
+              "role": "subtitle",
+              "x": 0.92,
+              "y": 4.08,
+              "w": 5.71,
+              "h": 1.7,
+              "zIndex": 20,
+              "text": "More than 70% of Earth’s surface is covered by water, yet billions still lack safe drinking water.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 16.5,
+                "fontWeight": "normal",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            }
+          ]
+        },
+        {
+          "slideNumber": 2,
+          "title": "Water for Humansssss",
+          "layout": "text-image",
+          "mainContent": "Water is essential for health, daily activities, and community life.",
+          "bulletPoints": [
+            "Keeps our bodies hydrated and supports organ function",
+            "Used for cooking, cleaning, and hygiene",
+            "Provides a medium for transporting nutrients and waste",
+            "Drinking enough water improves concentration and mood"
+          ],
+          "explanation": "Human bodies are about 60% water, and every cell relies on it to work properly. From the moment we wake up to bedtime, water is involved in every task.",
+          "example": "A 12‑year‑old needs roughly 2 liters of water a day to stay alert during school lessons.",
+          "imageQuery": "child drinking water glass",
+          "diagram": null,
+          "chartData": {
+            "chartType": "bar",
+            "title": "Recommended Daily Water Intake by Age (Liters)",
+            "categories": [
+              "4‑8 years",
+              "9‑13 years",
+              "14‑18 years"
+            ],
+            "series": [
+              {
+                "name": "Liters per Day",
+                "values": [
+                  1.7,
+                  2.1,
+                  2.5
+                ]
+              }
+            ]
+          },
+          "tableData": null,
+          "speakerNotes": "Tell a relatable anecdote about forgetting to drink water before a soccer game and feeling sluggish, then how a water break helped the team perform better.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Child_drinks_water_from_a_glass_held_by_an_adult.jpg/1280px-Child_drinks_water_from_a_glass_held_by_an_adult.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Child_drinks_water_from_a_glass_held_by_an_adult.jpg/1280px-Child_drinks_water_from_a_glass_held_by_an_adult.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageCaption": "Child drinks water from a glass held by an adult",
+          "imageSource": "wikimedia",
+          "imageCredit": "Wikimedia Commons",
+          "imageCandidates": [
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Child_drinks_water_from_a_glass_held_by_an_adult.jpg/1280px-Child_drinks_water_from_a_glass_held_by_an_adult.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Child_drinks_water_from_a_glass_held_by_an_adult.jpg/1280px-Child_drinks_water_from_a_glass_held_by_an_adult.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Child drinks water from a glass held by an adult",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 6048,
+              "height": 4032,
+              "relevanceScore": 55
+            },
+            {
+              "url": "https://live.staticflickr.com/8108/8486293831_3f0b0b0195_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/63c9657f-d46e-4c31-b222-3e405cecc46f/thumb/",
+              "caption": "Can you see like a child? Can you see what I want? I wanna run through your wick",
+              "tags": "6096 canyouseelikeachildcanyouseewhatiwantiwannarunthroughyourwickedgarden causeimalivesoalivenow dalechihulyglassandgarden display garden glass heardthatstheplacetofindya iknowthedarknessblindsyou outdoors outside raining reflection seattlecenter usa washingtonstate wet dug-out pool landscape outdoors park travel tree water",
+              "credit": "Openverse • Wonderlane",
+              "source": "openverse",
+              "width": 1024,
+              "height": 698,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://live.staticflickr.com/6090/6049813863_13ceecd740_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/bef61123-5297-45d8-ac7d-7f6409ec9462/thumb/",
+              "caption": "Ravenna   July 2006   Wife Gasping for a Drink",
+              "tags": "beautiful canong3 eoshe fountain glasses handbag hot italy mature people portrait posing ravenna seated sit sitting strawhat tanned thirsty tongue water wife woman adult child city girl one people portrait step stone street wear woman",
+              "credit": "Openverse • Gareth1953 All Right Now",
+              "source": "openverse",
+              "width": 1024,
+              "height": 771,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://live.staticflickr.com/2836/12355200343_7f5b5872f4_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/0b080c74-59f8-474c-963c-47197a1af52e/thumb/",
+              "caption": "Lost focus",
+              "tags": "drink glass kid thirst water child drink enjoyment fun girl indoors one people portrait woman",
+              "credit": "Openverse • mtl_moe",
+              "source": "openverse",
+              "width": 1024,
+              "height": 683,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://live.staticflickr.com/3140/2546606795_61ebecd3f4_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/db15f588-c627-428c-aa62-7f225f263970/thumb/",
+              "caption": "khan el khalili bazaar, cairo",
+              "tags": "bazaar cairo child drink egypt father glass khanelkhalili kid thirst water",
+              "credit": "Openverse • energeticspell",
+              "source": "openverse",
+              "width": 1024,
+              "height": 683,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://live.staticflickr.com/1499/24441485444_e35e8c7601_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/4aa5a287-e420-4c41-b2d5-0b5d6a26c544/thumb/",
+              "caption": "Child with a glass of water isolated on white",
+              "tags": "5years child drink face female girl glass happiness isolated kid little lookingatcamera one only person portrait shoulders smiling studioshot water white whitebackground young",
+              "credit": "Openverse • aqua.mech",
+              "source": "openverse",
+              "width": 753,
+              "height": 1024,
+              "relevanceScore": 51
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-bafe48",
+          "elements": [
+            {
+              "id": "line-5931b5",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#0EA5E9",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-e78f22",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "02 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#475569",
+                "align": "right"
+              }
+            },
+            {
+              "id": "txt-9ff5e7",
+              "type": "text",
+              "role": "title",
+              "x": 0.65,
+              "y": 0.56,
+              "w": 11.6,
+              "h": 0.92,
+              "zIndex": 20,
+              "text": "Water for Humansssss",
+              "style": {
+                "fontFamily": "Plus Jakarta Sans",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "txt-30ea29",
+              "type": "text",
+              "role": "subtitle",
+              "x": 0.65,
+              "y": 1.52,
+              "w": 12,
+              "h": 0.65,
+              "zIndex": 20,
+              "text": "Water is essential for health, daily activities, and community life.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 14.5,
+                "fontWeight": "normal",
+                "color": "#475569",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-b5d90e",
+              "type": "shape",
+              "role": "card",
+              "x": 0.65,
+              "y": 2.25,
+              "w": 5.45,
+              "h": 3.15,
+              "zIndex": 3,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#BAE6FD",
+                "borderWidth": 1,
+                "borderRadius": 0.14,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-ef2330",
+              "type": "text",
+              "role": "bullets",
+              "x": 0.88,
+              "y": 2.43,
+              "w": 5,
+              "h": 2.8,
+              "zIndex": 20,
+              "items": [
+                "Keeps our bodies hydrated and supports organ function",
+                "Used for cooking, cleaning, and hygiene",
+                "Provides a medium for transporting nutrients and waste",
+                "Drinking enough water improves concentration and mood"
+              ],
+              "text": "• Keeps our bodies hydrated and supports organ function\n• Used for cooking, cleaning, and hygiene\n• Provides a medium for transporting nutrients and waste\n• Drinking enough water improves concentration and mood",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 13.5,
+                "fontWeight": "normal",
+                "color": "#0F172A",
+                "align": "left"
+              },
+              "animation": {
+                "effect": "fade",
+                "delayMs": 0,
+                "durationMs": 400
+              }
+            },
+            {
+              "id": "shp-586936",
+              "type": "shape",
+              "role": "callout-bg",
+              "x": 0.65,
+              "y": 5.58,
+              "w": 5.45,
+              "h": 1.32,
+              "zIndex": 4,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#0EA5E9",
+                "borderWidth": 1.25,
+                "borderRadius": 0.12,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-0b04f9",
+              "type": "text",
+              "role": "callout",
+              "x": 0.88,
+              "y": 5.72,
+              "w": 5,
+              "h": 1.05,
+              "zIndex": 20,
+              "text": "A 12‑year‑old needs roughly 2 liters of water a day to stay alert during school lessons.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 12,
+                "fontWeight": "normal",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "cht-1d7529",
+              "type": "chart",
+              "role": "chart",
+              "x": 6.35,
+              "y": 2.25,
+              "w": 6.33,
+              "h": 4.65,
+              "zIndex": 12,
+              "chartType": "bar",
+              "title": "Recommended Daily Water Intake by Age (Liters)",
+              "categories": [
+                "4‑8 years",
+                "9‑13 years",
+                "14‑18 years"
+              ],
+              "series": [
+                {
+                  "name": "Liters per Day",
+                  "values": [
+                    1.7,
+                    2.1,
+                    2.5
+                  ]
+                }
+              ],
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#BAE6FD",
+                "borderRadius": 0.14,
+                "color": "#0F172A",
+                "accent": "#0EA5E9"
+              }
+            }
+          ]
+        },
+        {
+          "slideNumber": 3,
+          "title": "Water for Sea Life",
+          "layout": "diagram",
+          "mainContent": "Marine ecosystems depend on water to create vibrant food webs.",
+          "bulletPoints": [
+            "Provides habitat for millions of species",
+            "Supports photosynthesis of phytoplankton, the ocean’s base of food",
+            "Carries nutrients and oxygen through currents",
+            "Maintains temperature balance for coral reefs"
+          ],
+          "explanation": "In the ocean, water acts as both home and highway, moving energy from tiny plants to the largest whales.",
+          "example": "A single drop of seawater can contain thousands of microscopic phytoplankton that feed zooplankton, which in turn feed fish and marine mammals.",
+          "imageQuery": "coral reef fish",
+          "diagram": {
+            "diagramType": "cycle",
+            "title": "Marine Food Chain Cycle",
+            "nodes": [
+              {
+                "label": "Phytoplankton",
+                "detail": "Microscopic plants that photosynthesize"
+              },
+              {
+                "label": "Zooplankton",
+                "detail": "Tiny animals that eat phytoplankton"
+              },
+              {
+                "label": "Small Fish",
+                "detail": "Consume zooplankton"
+              },
+              {
+                "label": "Larger Fish",
+                "detail": "Eat smaller fish"
+              },
+              {
+                "label": "Marine Mammals",
+                "detail": "Top predators like dolphins"
+              }
+            ]
+          },
+          "chartData": null,
+          "tableData": null,
+          "speakerNotes": "Share a story of snorkeling and seeing a school of fish that rely on the invisible plankton below, illustrating the hidden connections.",
+          "imageUrl": "https://live.staticflickr.com/141/325604668_e5740d7b68_b.jpg",
+          "originalImageUrl": "https://live.staticflickr.com/141/325604668_e5740d7b68_b.jpg",
+          "imageCaption": "Coral Reef Fish",
+          "imageSource": "openverse",
+          "imageCredit": "Openverse • kahunapulej",
+          "imageCandidates": [
+            {
+              "url": "https://live.staticflickr.com/141/325604668_e5740d7b68_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/e33ef25c-d17c-4f12-9779-7f55cf0f18c0/thumb/",
+              "caption": "Coral Reef Fish",
+              "tags": "animal animals coral fish kahunapule kahunapulej ocean reef underwater vosplusbellesphotos",
+              "credit": "Openverse • kahunapulej",
+              "source": "openverse",
+              "width": 1024,
+              "height": 768,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://live.staticflickr.com/85/240067128_b05c392f16_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/58733241-5659-4a12-99dc-39192cef14bf/thumb/",
+              "caption": "Coral Reef fish",
+              "tags": "aquarium coney coral island nyc reef aquarium aquatic coral deep diving exotic fish invertebrate marine ocean reef scuba sea snorkeling swimming tropical underwater water wildlife",
+              "credit": "Openverse • designatednaphour",
+              "source": "openverse",
+              "width": 1024,
+              "height": 723,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://live.staticflickr.com/4581/23918235347_0dfc74d735_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/4a8a99c2-0015-4dbd-8008-24dbd1271bce/thumb/",
+              "caption": "Coral reef fish DSC00423",
+              "tags": "arturrydzewski blue cora coralreeffish dive fish naturephotography naturephotos podwodą podwodu0105 redsea reef ryba underwater wallpaper water",
+              "credit": "Openverse • Artur Rydzewski",
+              "source": "openverse",
+              "width": 1024,
+              "height": 577,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://live.staticflickr.com/8051/8397745363_9954bcccd9_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/c6a88156-dfaf-4f63-995e-637c85ed075b/thumb/",
+              "caption": "Coral reef fish",
+              "tags": "acanthurusolivaceus acanthuruspyroferus água apogonleptacanthus aquário aquarium aquau0301rio au0301gua chrysipteraparasema coral coralreef ctenochaetustruncatus fauna fish peixe pomacentrusmoluccensis porto portugal sealifeporto water",
+              "credit": "Openverse • nmmacedo",
+              "source": "openverse",
+              "width": 1024,
+              "height": 683,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/A_FEW_OF_THE_MANY_SPECIES_OF_CORAL_AND_MARINE_LIFE_AT_JOHN_PENNEKAMP_CORAL_REEF_STATE_PARK_NEAR_KEY_LARGO._THE_FISH..._-_NARA_-_548718.jpg/1280px-A_FEW_OF_THE_MANY_SPECIES_OF_CORAL_AND_MARINE_LIFE_AT_JOHN_PENNEKAMP_CORAL_REEF_STATE_PARK_NEAR_KEY_LARGO._THE_FISH..._-_NARA_-_548718.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/A_FEW_OF_THE_MANY_SPECIES_OF_CORAL_AND_MARINE_LIFE_AT_JOHN_PENNEKAMP_CORAL_REEF_STATE_PARK_NEAR_KEY_LARGO._THE_FISH..._-_NARA_-_548718.jpg/1280px-A_FEW_OF_THE_MANY_SPECIES_OF_CORAL_AND_MARINE_LIFE_AT_JOHN_PENNEKAMP_CORAL_REEF_STATE_PARK_NEAR_KEY_LARGO._THE_FISH..._-_NARA_-_548718.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "A FEW OF THE MANY SPECIES OF CORAL AND MARINE LIFE AT JOHN PENNEKAMP CORAL REEF ",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 3000,
+              "height": 2019,
+              "relevanceScore": 45
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Clown_fish_in_the_Andaman_Coral_Reef.jpg/1280px-Clown_fish_in_the_Andaman_Coral_Reef.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Clown_fish_in_the_Andaman_Coral_Reef.jpg/1280px-Clown_fish_in_the_Andaman_Coral_Reef.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Clown fish in the Andaman Coral Reef",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 3884,
+              "height": 2600,
+              "relevanceScore": 45
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-9d4e4a",
+          "elements": [
+            {
+              "id": "line-815584",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#0EA5E9",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-3cd7ad",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "03 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#475569",
+                "align": "right"
+              }
+            },
+            {
+              "id": "txt-f75aca",
+              "type": "text",
+              "role": "title",
+              "x": 0.65,
+              "y": 0.56,
+              "w": 11.6,
+              "h": 0.92,
+              "zIndex": 20,
+              "text": "Water for Sea Life",
+              "style": {
+                "fontFamily": "Plus Jakarta Sans",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "txt-23c00f",
+              "type": "text",
+              "role": "subtitle",
+              "x": 0.65,
+              "y": 1.52,
+              "w": 12,
+              "h": 0.65,
+              "zIndex": 20,
+              "text": "Marine ecosystems depend on water to create vibrant food webs.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 14.5,
+                "fontWeight": "normal",
+                "color": "#475569",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-1dccda",
+              "type": "shape",
+              "role": "card",
+              "x": 0.65,
+              "y": 2.25,
+              "w": 5.45,
+              "h": 3.15,
+              "zIndex": 3,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#BAE6FD",
+                "borderWidth": 1,
+                "borderRadius": 0.14,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-c14f8a",
+              "type": "text",
+              "role": "bullets",
+              "x": 0.88,
+              "y": 2.43,
+              "w": 5,
+              "h": 2.8,
+              "zIndex": 20,
+              "items": [
+                "Provides habitat for millions of species",
+                "Supports photosynthesis of phytoplankton, the ocean’s base of food",
+                "Carries nutrients and oxygen through currents",
+                "Maintains temperature balance for coral reefs"
+              ],
+              "text": "• Provides habitat for millions of species\n• Supports photosynthesis of phytoplankton, the ocean’s base of food\n• Carries nutrients and oxygen through currents\n• Maintains temperature balance for coral reefs",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 13.5,
+                "fontWeight": "normal",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-331cf9",
+              "type": "shape",
+              "role": "callout-bg",
+              "x": 0.65,
+              "y": 5.58,
+              "w": 5.45,
+              "h": 1.32,
+              "zIndex": 4,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#0EA5E9",
+                "borderWidth": 1.25,
+                "borderRadius": 0.12,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-2e812d",
+              "type": "text",
+              "role": "callout",
+              "x": 0.88,
+              "y": 5.72,
+              "w": 5,
+              "h": 1.05,
+              "zIndex": 20,
+              "text": "A single drop of seawater can contain thousands of microscopic phytoplankton that feed zooplankton, which in turn feed fish and marine mammals.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 12,
+                "fontWeight": "normal",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "dgm-7769f2",
+              "type": "diagram",
+              "role": "diagram",
+              "x": 6.35,
+              "y": 2.25,
+              "w": 6.33,
+              "h": 3.05,
+              "zIndex": 12,
+              "diagramType": "cycle",
+              "title": "Marine Food Chain Cycle",
+              "nodes": [
+                {
+                  "label": "Phytoplankton",
+                  "detail": "Microscopic plants that photosynthesize"
+                },
+                {
+                  "label": "Zooplankton",
+                  "detail": "Tiny animals that eat phytoplankton"
+                },
+                {
+                  "label": "Small Fish",
+                  "detail": "Consume zooplankton"
+                },
+                {
+                  "label": "Larger Fish",
+                  "detail": "Eat smaller fish"
+                },
+                {
+                  "label": "Marine Mammals",
+                  "detail": "Top predators like dolphins"
+                }
+              ],
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#BAE6FD",
+                "borderRadius": 0.14,
+                "color": "#0F172A",
+                "accent": "#0EA5E9"
+              }
+            },
+            {
+              "id": "img-e2b7f1",
+              "type": "image",
+              "role": "visual",
+              "x": 6.35,
+              "y": 5.48,
+              "w": 6.33,
+              "h": 1.42,
+              "zIndex": 10,
+              "src": "https://live.staticflickr.com/141/325604668_e5740d7b68_b.jpg",
+              "originalSrc": "https://live.staticflickr.com/141/325604668_e5740d7b68_b.jpg",
+              "caption": "Coral Reef Fish",
+              "imageSource": "openverse",
+              "style": {
+                "borderRadius": 0.12,
+                "fit": "cover",
+                "opacity": 1
+              },
+              "crop": {
+                "zoom": 1,
+                "offsetX": 0,
+                "offsetY": 0
+              }
+            }
+          ]
+        },
+        {
+          "slideNumber": 4,
+          "title": "Water for Plants",
+          "layout": "stats",
+          "mainContent": "Plants use water to grow, produce food, and sustain ecosystems.",
+          "bulletPoints": [
+            "Water is the medium for photosynthesis, turning light into sugar",
+            "Roots absorb water and nutrients from soil",
+            "Irrigation boosts crop yields and food security",
+            "Too little water causes wilting and reduced harvests"
+          ],
+          "explanation": "Through photosynthesis, water combines with carbon dioxide to create the energy plants need, while also releasing oxygen back to the atmosphere.",
+          "example": "Wheat fields with full irrigation can produce up to 5.5 tonnes per hectare, compared to just 2 tonnes without irrigation.",
+          "imageQuery": "irrigated agricultural field",
+          "diagram": null,
+          "chartData": {
+            "chartType": "line",
+            "title": "Wheat Yield vs. Irrigation Level",
+            "categories": [
+              "0%",
+              "25%",
+              "50%",
+              "75%",
+              "100%"
+            ],
+            "series": [
+              {
+                "name": "Yield (tonnes/ha)",
+                "values": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  5.5
+                ]
+              }
+            ]
+          },
+          "tableData": null,
+          "speakerNotes": "Recall a school garden project where adding a simple drip system doubled the lettuce harvest, showing water’s power.",
+          "imageUrl": "https://live.staticflickr.com/7129/7826358052_b716d3e972_b.jpg",
+          "originalImageUrl": "https://live.staticflickr.com/7129/7826358052_b716d3e972_b.jpg",
+          "imageCaption": "The sun sets on irrigated fields",
+          "imageSource": "openverse",
+          "imageCredit": "Openverse • World Bank Photo Collection",
+          "imageCandidates": [
+            {
+              "url": "https://live.staticflickr.com/7129/7826358052_b716d3e972_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/8c5b13cf-a7f2-49fb-9848-02e2a2629417/thumb/",
+              "caption": "The sun sets on irrigated fields",
+              "tags": "africa agriculture development drainage field fishingandforestry healthandpopulation irrigation malaria nigeria worldbank dawn lake landscape light marsh nature reflection river sky sunset tree water winter",
+              "credit": "Openverse • World Bank Photo Collection",
+              "source": "openverse",
+              "width": 1024,
+              "height": 669,
+              "relevanceScore": 42
+            },
+            {
+              "url": "https://live.staticflickr.com/8446/7826355896_ef857d0ec2_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/25edb9cb-09ef-4dd0-9c95-56c54645b773/thumb/",
+              "caption": "Irrigated fields",
+              "tags": "africa agriculture development drainage field fishingandforestry healthandpopulation irrigation malaria nigeria worldbank",
+              "credit": "Openverse • World Bank Photo Collection",
+              "source": "openverse",
+              "width": 1024,
+              "height": 685,
+              "relevanceScore": 32
+            },
+            {
+              "url": "https://live.staticflickr.com/7267/7826330250_987feaa2f9_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/259212eb-1203-4739-922c-408a26280c99/thumb/",
+              "caption": "Irrigated fields",
+              "tags": "africa agriculture crops development drainage field fishingandforestry healthandpopulation irrigation malaria nigeria rice worldbank",
+              "credit": "Openverse • World Bank Photo Collection",
+              "source": "openverse",
+              "width": 1024,
+              "height": 685,
+              "relevanceScore": 32
+            },
+            {
+              "url": "https://live.staticflickr.com/5496/14322585526_8d324f7b3d_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/829adf2a-7b3c-4528-815a-918f9f88a019/thumb/",
+              "caption": "pivot irrigation agriculture",
+              "tags": "agriculture delaware fields irrigation water agriculture calamity climate change cropland daylight energy environment farm fence field flood industry irrigation landscape light outdoors rain sprinkler water",
+              "credit": "Openverse • UDel Carvel REC",
+              "source": "openverse",
+              "width": 1024,
+              "height": 679,
+              "relevanceScore": 30
+            },
+            {
+              "url": "https://live.staticflickr.com/1086/1126899521_515bd3775a_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/8fce06bb-60a1-4cf9-b60d-1794398cbdaa/thumb/",
+              "caption": "soccer field sprinkler",
+              "tags": "creativecommons field grass irrigation lawn sprinklers agriculture environment farm field grass irrigation landscape mist outdoors rain spray sprinkler summer water",
+              "credit": "Openverse • bethcoll",
+              "source": "openverse",
+              "width": 1024,
+              "height": 768,
+              "relevanceScore": 30
+            },
+            {
+              "url": "https://live.staticflickr.com/197/460142568_8c71ae818b_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/2cd0a362-a675-43c0-a865-8a5a5e759378/thumb/",
+              "caption": "Libyan pivot irrigation",
+              "tags": "aerial africa agriculture alkufrah arid circle circles circular desert environment farming fields futureatlascom irrigation libya libyan maghreb middleeast middleeastern northafrica pivotirrigation sahara water abstract bubble color desktop pattern reflection texture water",
+              "credit": "Openverse • futureatlas.com",
+              "source": "openverse",
+              "width": 1024,
+              "height": 768,
+              "relevanceScore": 30
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-0af052",
+          "elements": [
+            {
+              "id": "line-1fd164",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#0EA5E9",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-49054b",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "04 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#475569",
+                "align": "right"
+              }
+            },
+            {
+              "id": "txt-bb68d1",
+              "type": "text",
+              "role": "title",
+              "x": 0.65,
+              "y": 0.56,
+              "w": 11.6,
+              "h": 0.92,
+              "zIndex": 20,
+              "text": "Water for Plants",
+              "style": {
+                "fontFamily": "Plus Jakarta Sans",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "txt-40fc95",
+              "type": "text",
+              "role": "subtitle",
+              "x": 0.65,
+              "y": 1.52,
+              "w": 12,
+              "h": 0.65,
+              "zIndex": 20,
+              "text": "Plants use water to grow, produce food, and sustain ecosystems.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 14.5,
+                "fontWeight": "normal",
+                "color": "#475569",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-d93ec6",
+              "type": "shape",
+              "role": "card",
+              "x": 0.65,
+              "y": 2.25,
+              "w": 5.45,
+              "h": 3.15,
+              "zIndex": 3,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#BAE6FD",
+                "borderWidth": 1,
+                "borderRadius": 0.14,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-10fe40",
+              "type": "text",
+              "role": "bullets",
+              "x": 0.88,
+              "y": 2.43,
+              "w": 5,
+              "h": 2.8,
+              "zIndex": 20,
+              "items": [
+                "Water is the medium for photosynthesis, turning light into sugar",
+                "Roots absorb water and nutrients from soil",
+                "Irrigation boosts crop yields and food security",
+                "Too little water causes wilting and reduced harvests"
+              ],
+              "text": "• Water is the medium for photosynthesis, turning light into sugar\n• Roots absorb water and nutrients from soil\n• Irrigation boosts crop yields and food security\n• Too little water causes wilting and reduced harvests",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 13.5,
+                "fontWeight": "normal",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "shp-e47e4b",
+              "type": "shape",
+              "role": "callout-bg",
+              "x": 0.65,
+              "y": 5.58,
+              "w": 5.45,
+              "h": 1.32,
+              "zIndex": 4,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#0EA5E9",
+                "borderWidth": 1.25,
+                "borderRadius": 0.12,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-c5f2c3",
+              "type": "text",
+              "role": "callout",
+              "x": 0.88,
+              "y": 5.72,
+              "w": 5,
+              "h": 1.05,
+              "zIndex": 20,
+              "text": "Wheat fields with full irrigation can produce up to 5.5 tonnes per hectare, compared to just 2 tonnes without irrigation.",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 12,
+                "fontWeight": "normal",
+                "color": "#0F172A",
+                "align": "left"
+              }
+            },
+            {
+              "id": "cht-d96c8f",
+              "type": "chart",
+              "role": "chart",
+              "x": 6.35,
+              "y": 2.25,
+              "w": 6.33,
+              "h": 4.65,
+              "zIndex": 12,
+              "chartType": "line",
+              "title": "Wheat Yield vs. Irrigation Level",
+              "categories": [
+                "0%",
+                "25%",
+                "50%",
+                "75%",
+                "100%"
+              ],
+              "series": [
+                {
+                  "name": "Yield (tonnes/ha)",
+                  "values": [
+                    2,
+                    3,
+                    4,
+                    5,
+                    5.5
+                  ]
+                }
+              ],
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#BAE6FD",
+                "borderRadius": 0.14,
+                "color": "#0F172A",
+                "accent": "#0EA5E9"
+              }
+            }
+          ]
+        },
+        {
+          "slideNumber": 5,
+          "title": "Thank You!",
+          "layout": "thank-you",
+          "mainContent": "Thank you for your time and attention — Questions & Discussion",
+          "bulletPoints": [],
+          "explanation": "",
+          "example": "",
+          "imageQuery": "water droplet hand",
+          "diagram": null,
+          "chartData": null,
+          "tableData": null,
+          "speakerNotes": "Thank the audience for their attention and open the floor for questions and discussion.",
+          "imageUrl": "https://live.staticflickr.com/77/201180786_a2b138e533_b.jpg",
+          "originalImageUrl": "https://live.staticflickr.com/77/201180786_a2b138e533_b.jpg",
+          "imageCaption": "washing hands",
+          "imageSource": "openverse",
+          "imageCredit": "Openverse • invisible monsters",
+          "imageCandidates": [
+            {
+              "url": "https://live.staticflickr.com/77/201180786_a2b138e533_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/8206b49d-c4f7-45e1-8b18-b63afadc026e/thumb/",
+              "caption": "washing hands",
+              "tags": "droplets hands splash washing water",
+              "credit": "Openverse • invisible monsters",
+              "source": "openverse",
+              "width": 1024,
+              "height": 860,
+              "relevanceScore": 54
+            },
+            {
+              "url": "https://live.staticflickr.com/8162/7174403872_032ee5121e_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/8e2ef4dd-bbf5-46b9-a5b0-d8b76b4651c6/thumb/",
+              "caption": "Fist on Black",
+              "tags": "2012 50mmf18 7d aquarium art black blue canon droplet explosion fist flash freeze hand hitting interesting launch niftyfifty opticalillusion power powerful punch radiopopper rf603 screensaver slomo slowmotion speedlite splash squarecrop stopaction strobist surface wallart wallofwater wallpaper water yn560 yongnuo",
+              "credit": "Openverse • w4nd3rl0st (InspiredinDesMoines)",
+              "source": "openverse",
+              "width": 938,
+              "height": 1024,
+              "relevanceScore": 51
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/CSIRO_ScienceImage_11489_Water_droplets_on_QuickDry_merino_wollen_fabric.jpg/1280px-CSIRO_ScienceImage_11489_Water_droplets_on_QuickDry_merino_wollen_fabric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/CSIRO_ScienceImage_11489_Water_droplets_on_QuickDry_merino_wollen_fabric.jpg/1280px-CSIRO_ScienceImage_11489_Water_droplets_on_QuickDry_merino_wollen_fabric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "CSIRO ScienceImage 11489 Water droplets on QuickDry merino wollen fabric",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 2657,
+              "height": 1968,
+              "relevanceScore": 43
+            },
+            {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Morning_Glory_Vine_with_water_droplet_%281396583169%29.jpg/1280px-Morning_Glory_Vine_with_water_droplet_%281396583169%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Morning_Glory_Vine_with_water_droplet_%281396583169%29.jpg/1280px-Morning_Glory_Vine_with_water_droplet_%281396583169%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "caption": "Morning Glory Vine with water droplet (1396583169)",
+              "credit": "Wikimedia Commons",
+              "source": "wikimedia",
+              "width": 2560,
+              "height": 1920,
+              "relevanceScore": 43
+            },
+            {
+              "url": "https://live.staticflickr.com/2903/33177359694_4a958a8fae_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/bb4a5b8a-34ca-4134-af1c-7de61aa72ac1/thumb/",
+              "caption": "Water Droplet Macro Biltmore Conservatory",
+              "tags": "105mmprimelens 105sigmaprimelens asheville ashevillenc ashevillenorthcarolina avl biltmore biltmoreconservatory biltmoreestate biltmoreestategardens biltmoregarden biltmoregardens buncombecounty buncombecountync buncombecountynorthcarolina carolinas conservatory depthoffield dof droplet flower flowerportrait foliage geotagged green greenhouse macro nature nc nikonsigma northcarolina plant rosebankpark sigma sigma105mmmacrolens thebiltmoreestate thebiltmoreestategardens unitedstates usa waterdroplet westernnc westernnorthcarolina whiteflower wnc",
+              "credit": "Openverse • @CarShowShooter",
+              "source": "openverse",
+              "width": 1024,
+              "height": 683,
+              "relevanceScore": 42
+            },
+            {
+              "url": "https://live.staticflickr.com/3952/15026442883_280741cc38_b.jpg",
+              "thumbnail": "https://api.openverse.org/v1/images/6aa04aaa-9501-4b02-97ae-e9c3d93cdce7/thumb/",
+              "caption": "Wishing well?",
+              "tags": "2014 canada child confederationpark costume daydreaming droplets fairy fall fountain fuji fujifilm halloween kid ontario ottawa water wings xt1",
+              "credit": "Openverse • Jamie McCaffrey",
+              "source": "openverse",
+              "width": 1024,
+              "height": 683,
+              "relevanceScore": 42
+            }
+          ],
+          "imageStatus": "resolved",
+          "id": "slide-40fcc8",
+          "elements": [
+            {
+              "id": "line-81db61",
+              "type": "line",
+              "role": "accent-bar",
+              "x": 0.65,
+              "y": 0.34,
+              "w": 0.95,
+              "h": 0.25,
+              "zIndex": 5,
+              "orientation": "horizontal",
+              "style": {
+                "fill": "#0EA5E9",
+                "borderRadius": 0.03,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-e7573a",
+              "type": "text",
+              "role": "slide-number",
+              "x": 11.4,
+              "y": 0.32,
+              "w": 1.3,
+              "h": 0.34,
+              "zIndex": 20,
+              "text": "05 / 05",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 10,
+                "fontWeight": "bold",
+                "color": "#475569",
+                "align": "right"
+              }
+            },
+            {
+              "id": "shp-42a032",
+              "type": "shape",
+              "role": "card",
+              "x": 1.15,
+              "y": 1.25,
+              "w": 11.03,
+              "h": 5.05,
+              "zIndex": 3,
+              "shapeType": "roundRect",
+              "style": {
+                "fill": "#FFFFFF",
+                "borderColor": "#0EA5E9",
+                "borderWidth": 1.6,
+                "borderRadius": 0.22,
+                "opacity": 1
+              }
+            },
+            {
+              "id": "txt-cc17d3",
+              "type": "text",
+              "role": "kicker",
+              "x": 1.6,
+              "y": 1.85,
+              "w": 10.13,
+              "h": 0.36,
+              "zIndex": 20,
+              "text": "IMPORTANCE OF WATER",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 11,
+                "fontWeight": "bold",
+                "color": "#0EA5E9",
+                "align": "center"
+              }
+            },
+            {
+              "id": "txt-cbfb5c",
+              "type": "text",
+              "role": "title",
+              "x": 1.6,
+              "y": 2.45,
+              "w": 10.13,
+              "h": 1.35,
+              "zIndex": 20,
+              "text": "Thank You!",
+              "style": {
+                "fontFamily": "Plus Jakarta Sans",
+                "fontSize": 48,
+                "fontWeight": "bold",
+                "color": "#0F172A",
+                "align": "center"
+              }
+            },
+            {
+              "id": "txt-6f6ad1",
+              "type": "text",
+              "role": "subtitle",
+              "x": 2,
+              "y": 3.95,
+              "w": 9.33,
+              "h": 1.2,
+              "zIndex": 20,
+              "text": "Thank you for your time and attention — Questions & Discussion",
+              "style": {
+                "fontFamily": "DM Sans",
+                "fontSize": 18,
+                "fontWeight": "normal",
+                "color": "#475569",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "English",
+      "depth": "Moderate",
+      "mode": "ai",
+      "isDemo": false,
+      "researchStatus": "live",
+      "sources": [
+        {
+          "title": "Water",
+          "url": "https://en.wikipedia.org/wiki/Water",
+          "snippet": "Water is an inorganic compound with the chemical formula H2O. It is a transparent, tasteless, odorless, and nearly colorless chemical substance. It is the main constituent of Earth's streams, lakes, and oceans. Water is also the fluid of all known living organisms, in which it acts as a solvent. Water, being a polar molecule, undergoes st",
+          "provider": "Wikipedia Article"
+        }
+      ],
+      "languageAudit": {
+        "valid": true,
+        "targetLanguage": "English",
+        "score": 100,
+        "issues": []
+      },
+      "qualityAudit": {
+        "overallStatus": "PASS_WITH_WARNINGS",
+        "passedCount": 5,
+        "warningCount": 2,
+        "failedCount": 0
+      },
+      "generatedAt": "2026-12-11T19:01:46.398Z",
+      "theme": "infographic",
+      "dimensions": {
+        "width": 13.333,
+        "height": 7.5,
+        "unit": "in"
+      }
+    },
+    "validation": {
+      "overallStatus": "PASS_WITH_WARNINGS",
+      "passedCount": 5,
+      "warningCount": 2,
+      "failedCount": 0,
+      "repetitionStatus": "PASS",
+      "checks": [
+        {
+          "id": "slide-count",
+          "category": "Slide Count",
+          "status": "PASS",
+          "message": "Slide count matches requirements (5 of 5 slides).",
+          "affectedSlides": []
+        },
+        {
+          "id": "repetition",
+          "category": "Repetition",
+          "status": "PASS",
+          "message": "No repetitive slide content or duplicate titles detected across the deck.",
+          "affectedSlides": []
+        },
+        {
+          "id": "structure",
+          "category": "Structure",
+          "status": "WARNING",
+          "message": "Presentation structure could be strengthened by adding an explicit introduction/context slide near the start.",
+          "affectedSlides": []
+        },
+        {
+          "id": "relevance",
+          "category": "Relevance",
+          "status": "WARNING",
+          "message": "Partial alignment with topic/objective (50% key-term coverage). Consider tying later slides more directly to \"Deliver a moderate presentation on Importance of water for Schools Students, covering: Importance of water for humans \nsea life and plants\".",
+          "affectedSlides": []
+        },
+        {
+          "id": "audience",
+          "category": "Audience Suitability",
+          "status": "PASS",
+          "message": "Language, bullet density (7.3 words/bullet avg), and tone match \"Schools Students\".",
+          "affectedSlides": []
+        },
+        {
+          "id": "completeness",
+          "category": "Completeness",
+          "status": "PASS",
+          "message": "All slides include title, core content, structured bullets, explanation, and visual suggestions.",
+          "affectedSlides": []
+        },
+        {
+          "id": "speaker-notes",
+          "category": "Speaker Notes",
+          "status": "PASS",
+          "message": "Speaker notes are available and substantive across all 5 slides.",
+          "affectedSlides": []
+        }
+      ],
+      "suggestedImprovements": [
+        "Ensure the deck opens with clear context and closes with a dedicated, specific conclusion.",
+        "Tie core discussion slides more explicitly back to the primary presentation objective."
+      ],
+      "validatedAt": "2026-12-11T19:01:46.402Z"
+    },
+    "approved": true,
+    "approvedAt": "2026-12-11T19:01:27.909Z",
+    "status": "Ready",
+    "createdAt": "2026-12-11T19:01:27.909Z",
+    "updatedAt": "2026-12-11T19:03:40.224Z",
+    "ownerId": "usr-bd6d69deb835"
+  }
+]

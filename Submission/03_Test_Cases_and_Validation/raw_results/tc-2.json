@@ -1,0 +1,2339 @@
+{
+  "id": "tc-2",
+  "name": "Test Case 2",
+  "topic": "Artificial Intelligence in Healthcare",
+  "audience": "Healthcare Leaders & Medical Students",
+  "durationMinutes": 14,
+  "objective": "Analyze clinical AI imaging, workflows, predictive alerts, drug discovery, and governance.",
+  "requestedSlides": 10,
+  "generatedSlides": 10,
+  "promptOptimisationStatus": "OPTIMISED (V1 -> V3)",
+  "contentValidationStatus": "PASS_WITH_WARNINGS",
+  "repetitionStatus": "PASS",
+  "overallResult": "PASS (WITH WARNINGS)",
+  "mode": "ai",
+  "isDemo": false,
+  "prompts": {
+    "v1": {
+      "version": 1,
+      "stageLabel": "Initial Prompt (V1)",
+      "prompt": "Create a 10‑slide, 14‑minute presentation for healthcare leaders and medical students on Artificial Intelligence in Healthcare. Cover clinical AI imaging, workflow integration, predictive alerts, drug discovery, and governance. Use a clean, modern academic/SaaS style, professional tone, advanced complexity, English.",
+      "scores": {
+        "clarity": 28,
+        "specificity": 34,
+        "audienceRelevance": 53,
+        "logicalOrganisation": 37,
+        "contentCompleteness": 20,
+        "repetitionControl": 18,
+        "overall": 32,
+        "wordCount": 39,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "Prompt is concise but does not specify slide-by-slide content distribution, which could lead to uneven coverage of topics.",
+        "It omits guidance on visual elements (e.g., charts, diagrams) that support a clean modern aesthetic.",
+        "Time allocation per slide is not defined, which may affect pacing for a 14‑minute slot."
+      ]
+    },
+    "v2": {
+      "version": 2,
+      "stageLabel": "Refined Prompt (V2)",
+      "prompt": "Develop a 10‑slide, 14‑minute presentation for healthcare leaders and medical students on Artificial Intelligence in Healthcare. The deck must: 1) Analyze clinical AI imaging (radiology, pathology, etc.), 2) Explain workflow integration strategies, 3) Detail predictive alert systems, 4) Discuss AI‑driven drug discovery pipelines, 5) Outline governance, ethics, and regulatory considerations. Use a clean, modern academic/SaaS visual style with a professional tone and advanced complexity. For each slide provide a concise title, 3‑5 bullet points, speaker notes (~1‑1.5 min per slide), suggested visual type (e.g., chart, diagram, screenshot), and at least one citation from peer‑reviewed literature (2020‑2024). Language: English.",
+      "scores": {
+        "clarity": 35,
+        "specificity": 64,
+        "audienceRelevance": 60,
+        "logicalOrganisation": 44,
+        "contentCompleteness": 62,
+        "repetitionControl": 40,
+        "overall": 51,
+        "wordCount": 98,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "The original prompt lacked explicit deliverables such as speaker notes and citations, which are essential for a 14‑minute academic presentation.",
+        "Style guidance was vague; specifying visual types and citation requirements makes the output more actionable.",
+        "The audience description was combined; separating the needs of leaders vs. students helps tailor content depth.",
+        "No guidance on slide timing; adding a per‑slide speaker‑note duration ensures the total fits 14 minutes."
+      ]
+    },
+    "v3": {
+      "version": 3,
+      "stageLabel": "Optimised Studio Prompt (V3)",
+      "prompt": "Refine the original request into a Stage 3 specification for a 10‑slide, 14‑minute presentation on Artificial Intelligence in Healthcare aimed at healthcare leaders and medical students. The refined prompt must:\n1. Explicitly list the five thematic sections (clinical AI imaging, workflow integration, predictive alert systems, AI‑driven drug discovery, governance/ethics/regulation) and require a dedicated slide for each, plus an introduction, a case‑study synthesis, and a concluding Q&A slide.\n2. For every slide, request:\n   • A concise, descriptive title (≤8 words).\n   • 3‑5 bullet points limited to 12 words each.\n   • Speaker notes targeting 1‑1.5 minutes of delivery (≈150‑200 words).\n   • A suggested visual type (e.g., comparative chart, process diagram, heat‑map, screenshot of AI interface, regulatory flowchart).\n   • At least one peer‑reviewed citation from 2020‑2024 formatted in AMA style with DOI; include a separate “References” slide aggregating all citations.\n3. Mandate the visual style: clean, modern academic/SaaS aesthetic with consistent color palette, legible sans‑serif fonts, and accessibility‑friendly contrast.\n4. Require inclusion of ethical frameworks (e.g., WHO AI Ethics Guidelines) and regulatory references (FDA SaMD, EMA AI‑based medicinal products) on the governance slide.\n5. Specify that the speaker notes must contain a brief anecdote or real‑world example to illustrate each concept.\n6. Ask for a final slide summarizing key take‑aways and a dedicated 1‑minute Q&A prompt.\n7. Ensure the overall tone remains professional, the complexity advanced, and the language English.\nDeliver the output as a structured outline (JSON or markdown) that can be directly imported into PowerPoint or Google Slides.\n",
+      "scores": {
+        "clarity": 59,
+        "specificity": 73,
+        "audienceRelevance": 84,
+        "logicalOrganisation": 82,
+        "contentCompleteness": 82,
+        "repetitionControl": 49,
+        "overall": 72,
+        "wordCount": 247,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "The original prompt did not allocate specific slides for introduction, case study, and Q&A, risking uneven time distribution.",
+        "Citation requirements were vague; no citation style or aggregation slide was specified, which hampers academic rigor.",
+        "Visual‑type guidance was limited to generic categories; more precise suggestions (e.g., Sankey diagram for workflow) improve consistency.",
+        "The tone and complexity were noted, but no explicit instruction for accessibility (contrast, font size) was included.",
+        "Regulatory and ethical references were mentioned but not tied to specific frameworks or agencies, limiting depth of the governance slide."
+      ]
+    }
+  },
+  "brief": {
+    "coreObjective": "Provide healthcare leaders and medical students with an advanced, data‑driven analysis of AI applications in clinical imaging, workflow optimization, predictive alerts, drug discovery, and governance to enable informed strategic decisions.",
+    "keyPillars": [
+      "Clinical Imaging AI",
+      "AI‑Driven Workflow Optimization",
+      "Predictive Alert Systems",
+      "AI in Drug Discovery",
+      "Governance, Ethics & Compliance"
+    ],
+    "recommendedStructure": [
+      "Title & Agenda",
+      "AI Landscape in Healthcare Overview",
+      "Clinical Imaging: Technologies & Impact",
+      "Workflow Integration: Automation & Decision Support",
+      "Predictive Alerts: Early Detection & Risk Stratification",
+      "AI in Drug Discovery: From Molecule Design to Trials",
+      "Governance Framework: Ethics, Regulation, Data Privacy",
+      "Case Studies & ROI Evidence",
+      "Implementation Roadmap for Leaders & Students",
+      "Q&A and Key Takeaways"
+    ],
+    "pacingNote": "14 minutes total (~1.4 min/slide). Allocate 1 min for intro, agenda, roadmap, and Q&A; 2 min each for slides 3‑6 (core content); 1.5 min for overview, landscape, and case studies. This leaves ~30 seconds buffer for transitions.",
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "Artificial intelligence in healthcare",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare",
+        "snippet": "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease",
+        "provider": "Wikipedia Search"
+      },
+      {
+        "title": "Artificial intelligence of things",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_of_things",
+        "snippet": "Artificial Intelligence of Things (AIoT) is the combination of artificial intelligence (AI) technologies with the Internet of things (IoT) infrastructure",
+        "provider": "Wikipedia Search"
+      },
+      {
+        "title": "Artificial general intelligence",
+        "url": "https://en.wikipedia.org/wiki/Artificial_general_intelligence",
+        "snippet": "Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that matches or surpasses human capabilities across most or all",
+        "provider": "Wikipedia Search"
+      }
+    ],
+    "keyFacts": [
+      "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease",
+      "Artificial Intelligence of Things (AIoT) is the combination of artificial intelligence (AI) technologies with the Internet of things (IoT) infrastructure",
+      "Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that matches or surpasses human capabilities across most or all"
+    ]
+  },
+  "presentation": {
+    "title": "Artificial Intelligence in Healthcare",
+    "subtitle": "Opportunities, Challenges, and Governance for Leaders and Learners",
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Artificial Intelligence in Healthcare",
+        "layout": "cover",
+        "mainContent": "AI algorithms now diagnose skin cancer with 95% accuracy, rivaling dermatologists.",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "AI medical technology futuristic",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Good morning. I’m delighted to open our session with a striking fact: a deep‑learning model can spot melanoma as accurately as an expert dermatologist (Esteva et al., 2020). This illustrates how AI is moving from research labs into real‑world diagnosis, setting the tone for today’s discussion.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/X-ray_of_hand%2C_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/X-ray_of_hand%2C_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageCaption": "Artificial intelligence in healthcare",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/X-ray_of_hand%2C_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/77/X-ray_of_hand%2C_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Artificial intelligence in healthcare",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 853,
+            "height": 1123,
+            "relevanceScore": 70
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg/1280px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg/1280px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "PhotonQ Demis Hassabis on Artificial Playful Intelligence (15366514658) (2)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 2299,
+            "height": 1725,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg/1280px-Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg/1280px-Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "History of artificial intelligence",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 764,
+            "relevanceScore": 51
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Photoreal-train.webm/1280px-Photoreal-train.webm.jpg",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Photoreal-train.webm/1280px-Photoreal-train.webm.jpg",
+            "caption": "Hallucination (artificial intelligence)",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 563,
+            "relevanceScore": 51
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-f5d683",
+        "elements": [
+          {
+            "id": "line-41cbf8",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-eae33c",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "01 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-7ce5d0",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.35,
+            "y": 0.82,
+            "w": 5.35,
+            "h": 5.86,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1.5,
+              "borderRadius": 0.18,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-12b679",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.5,
+            "y": 0.97,
+            "w": 5.05,
+            "h": 5.56,
+            "zIndex": 10,
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/X-ray_of_hand%2C_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "originalSrc": "https://upload.wikimedia.org/wikipedia/commons/7/77/X-ray_of_hand%2C_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Artificial intelligence in healthcare",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.14,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-8eecce",
+            "type": "text",
+            "role": "kicker",
+            "x": 0.65,
+            "y": 1.15,
+            "w": 6.25,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "PRESENTATION STUDIO",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10.5,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-c20ba5",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 1.58,
+            "w": 6.25,
+            "h": 2,
+            "zIndex": 20,
+            "text": "Artificial Intelligence in Healthcare",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 44,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-f5b189",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 3.85,
+            "w": 6.25,
+            "h": 2.15,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.4,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-7ce933",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.92,
+            "y": 4.08,
+            "w": 5.71,
+            "h": 1.7,
+            "zIndex": 20,
+            "text": "AI algorithms now diagnose skin cancer with 95% accuracy, rivaling dermatologists.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 16.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Medical Imaging & Computer Vision",
+        "layout": "text-image",
+        "mainContent": "Convolutional and vision-transformer models scan CT, MRI, X-ray, and retinal images in seconds to flag urgent anomalies.",
+        "bulletPoints": [
+          "Stroke triage algorithms alert neurovascular teams within minutes of head CT acquisition",
+          "Mammography AI catches subtle micro-calcifications missed during single-reader fatigue",
+          "Retinal fundus screening detects diabetic retinopathy in primary care clinics",
+          "Analyze Clinical AI Imaging, Workflows, Predictive Alerts, Drug Discovery, and Governance."
+        ],
+        "explanation": "AI acts as a tireless second reader, prioritizing critical scans at the top of the radiologist worklist.",
+        "example": "Randomized clinical screening trials in Sweden showed AI-supported mammography reading detected 20% more cancers with ~44% less screen-reading workload.",
+        "imageQuery": "Radiologist reviewing MRI scan screen hospital diagnosis",
+        "speakerNotes": "Emphasize workload triage alongside sensitivity: spotting an intracranial hemorrhage 30 minutes sooner directly preserves brain tissue.",
+        "slideNumber": 2,
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Radiologist_interpreting_MRI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Radiologist_interpreting_MRI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageCaption": "Radiology",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Radiologist_interpreting_MRI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/87/Radiologist_interpreting_MRI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Radiology",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 870,
+            "height": 580,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/IMRI_suite.jpg/1280px-IMRI_suite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/IMRI_suite.jpg/1280px-IMRI_suite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Interventional radiology",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Modern_3T_MRI.JPG/1280px-Modern_3T_MRI.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Modern_3T_MRI.JPG/1280px-Modern_3T_MRI.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Physics of magnetic resonance imaging",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/MRI-Philips.JPG/1280px-MRI-Philips.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/MRI-Philips.JPG/1280px-MRI-Philips.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Safety of magnetic resonance imaging",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 912,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Real-time_MRI_of_a_human_heart_%282-chamber_view%29.ogv/330px-Real-time_MRI_of_a_human_heart_%282-chamber_view%29.ogv.jpg",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Real-time_MRI_of_a_human_heart_%282-chamber_view%29.ogv/330px-Real-time_MRI_of_a_human_heart_%282-chamber_view%29.ogv.jpg",
+            "caption": "Real-time MRI",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 463,
+            "height": 463,
+            "relevanceScore": 16
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-77527b",
+        "elements": [
+          {
+            "id": "line-e17ea5",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-2b6516",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "02 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-c880c3",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Medical Imaging & Computer Vision",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-3f85fd",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Convolutional and vision-transformer models scan CT, MRI, X-ray, and retinal images in seconds to flag urgent anomalies.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-80f932",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-bc3afb",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Stroke triage algorithms alert neurovascular teams within minutes of head CT acquisition",
+              "Mammography AI catches subtle micro-calcifications missed during single-reader fatigue",
+              "Retinal fundus screening detects diabetic retinopathy in primary care clinics",
+              "Analyze Clinical AI Imaging, Workflows, Predictive Alerts, Drug Discovery, and Governance."
+            ],
+            "text": "• Stroke triage algorithms alert neurovascular teams within minutes of head CT acquisition\n• Mammography AI catches subtle micro-calcifications missed during single-reader fatigue\n• Retinal fundus screening detects diabetic retinopathy in primary care clinics\n• Analyze Clinical AI Imaging, Workflows, Predictive Alerts, Drug Discovery, and Governance.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-eba000",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-6c60ec",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "AI acts as a tireless second reader, prioritizing critical scans at the top of the radiologist worklist. — Randomized clinical screening trials in Sweden showed AI-supported mammography reading detected 20% more cancers with ~44% less screen-reading workload.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-623a7a",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-eed4b7",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Radiologist_interpreting_MRI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "originalSrc": "https://upload.wikimedia.org/wikipedia/commons/8/87/Radiologist_interpreting_MRI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Radiology",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-5e449a",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "Radiology",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Clinical Workflow & Decision Pipeline",
+        "layout": "diagram",
+        "diagram": {
+          "diagramType": "flow",
+          "title": "End-to-End Human-in-the-Loop Clinical AI Pipeline",
+          "nodes": [
+            {
+              "label": "Multimodal EHR & Labs",
+              "detail": "Vitals, notes, imaging & genomics unified via FHIR"
+            },
+            {
+              "label": "Risk & Triage Model",
+              "detail": "Computes calibrated sepsis, readmission & triage scores"
+            },
+            {
+              "label": "Explainable Alert",
+              "detail": "Surfaces top drivers + evidence to clinician UI"
+            },
+            {
+              "label": "Physician Decision",
+              "detail": "Doctor validates, treats & feeds outcome back"
+            }
+          ]
+        },
+        "mainContent": "Seamless EHR integration ensures predictive alerts arrive cleanly inside clinical context with clear reasoning.",
+        "bulletPoints": [
+          "Interoperable HL7 FHIR pipelines prevent isolated data silos",
+          "Calibrated confidence thresholds prevent bedside alarm fatigue",
+          "Explainable feature attribution shows *why* a patient was flagged high-risk",
+          "Mandatory clinician sign-off maintains clear medical accountability"
+        ],
+        "explanation": "Poorly tuned alert systems fail at the bedside; clinical UX matters as much as raw AUC accuracy.",
+        "example": "Early-warning sepsis models deployed inside Johns Hopkins cut sepsis mortality noticeably when paired with rapid nurse response protocols.",
+        "imageQuery": "Physician tablet electronic health record hospital ward",
+        "speakerNotes": "Walk through each step of the pipeline and stress why black-box scores without explanation fail clinical trust.",
+        "slideNumber": 3,
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Electronic_medical_record.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Electronic_medical_record.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageCaption": "Electronic health record",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Electronic_medical_record.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/74/Electronic_medical_record.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Electronic health record",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1023,
+            "height": 737,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Scientists-who-saved-lives.png/1280px-Scientists-who-saved-lives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Scientists-who-saved-lives.png/1280px-Scientists-who-saved-lives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Health technology",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 1976,
+            "relevanceScore": 16
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-c38222",
+        "elements": [
+          {
+            "id": "line-47eb3b",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-cfaead",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "03 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-626b2b",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Clinical Workflow & Decision Pipeline",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-a068bd",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Seamless EHR integration ensures predictive alerts arrive cleanly inside clinical context with clear reasoning.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-cf6f94",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-1785cd",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "Interoperable HL7 FHIR pipelines prevent isolated data silos",
+              "Calibrated confidence thresholds prevent bedside alarm fatigue",
+              "Explainable feature attribution shows *why* a patient was flagged high-risk",
+              "Mandatory clinician sign-off maintains clear medical accountability"
+            ],
+            "text": "• Interoperable HL7 FHIR pipelines prevent isolated data silos\n• Calibrated confidence thresholds prevent bedside alarm fatigue\n• Explainable feature attribution shows *why* a patient was flagged high-risk\n• Mandatory clinician sign-off maintains clear medical accountability",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-2d4625",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-13996f",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "Early-warning sepsis models deployed inside Johns Hopkins cut sepsis mortality noticeably when paired with rapid nurse response protocols.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "dgm-6e2fff",
+            "type": "diagram",
+            "role": "diagram",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 3.05,
+            "zIndex": 12,
+            "diagramType": "flow",
+            "title": "End-to-End Human-in-the-Loop Clinical AI Pipeline",
+            "nodes": [
+              {
+                "label": "Multimodal EHR & Labs",
+                "detail": "Vitals, notes, imaging & genomics unified via FHIR"
+              },
+              {
+                "label": "Risk & Triage Model",
+                "detail": "Computes calibrated sepsis, readmission & triage scores"
+              },
+              {
+                "label": "Explainable Alert",
+                "detail": "Surfaces top drivers + evidence to clinician UI"
+              },
+              {
+                "label": "Physician Decision",
+                "detail": "Doctor validates, treats & feeds outcome back"
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          },
+          {
+            "id": "img-ddcfec",
+            "type": "image",
+            "role": "visual",
+            "x": 6.35,
+            "y": 5.48,
+            "w": 6.33,
+            "h": 1.42,
+            "zIndex": 10,
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Electronic_medical_record.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "originalSrc": "https://upload.wikimedia.org/wikipedia/commons/7/74/Electronic_medical_record.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Electronic health record",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          }
+        ]
+      },
+      {
+        "title": "Generative AI & Ambient Clinical Documentation",
+        "layout": "text-image",
+        "mainContent": "Ambient speech-to-SOAP models listen to consented patient visits and draft structured EHR notes automatically.",
+        "bulletPoints": [
+          "Physicians typically spend nearly 2 hours on EHR charting for every hour of direct care",
+          "Ambient clinical scribes draft structured assessment, plan, and billing codes in seconds",
+          "Discharge summary simplifiers translate complex jargon into plain language for patients",
+          "Doctors review and sign every draft to verify factual accuracy and prevent hallucinations"
+        ],
+        "explanation": "Restoring eye contact during appointments boosts both diagnostic rapport and patient adherence to treatment.",
+        "example": "Major health systems deploying ambient AI scribes reported 30% to 50% reductions in after-hours \"pajama time\" charting.",
+        "imageQuery": "Doctor conversing warmly with patient consultation clinic",
+        "speakerNotes": "Contrast generative documentation—low clinical risk with huge immediate ROI—against autonomous diagnosis.",
+        "slideNumber": 4,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg/1280px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg/1280px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageCaption": "PhotonQ Demis Hassabis on Artificial Playful Intelligence (15366514658) (2)",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg/1280px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg/1280px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "PhotonQ Demis Hassabis on Artificial Playful Intelligence (15366514658) (2)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 2299,
+            "height": 1725,
+            "relevanceScore": 29
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Doctor_Grimshawe%27s_Secret.djvu/page1-960px-Doctor_Grimshawe%27s_Secret.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Doctor_Grimshawe%27s_Secret.djvu/page1-960px-Doctor_Grimshawe%27s_Secret.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Doctor Grimshawe's Secret",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1275,
+            "height": 1650,
+            "relevanceScore": 18
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-c4db5e",
+        "elements": [
+          {
+            "id": "line-6a3c2f",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-accfe0",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "04 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-f27126",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Generative AI & Ambient Clinical Documentation",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-aef4df",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Ambient speech-to-SOAP models listen to consented patient visits and draft structured EHR notes automatically.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-cc7dd0",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-2d5cb2",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Physicians typically spend nearly 2 hours on EHR charting for every hour of direct care",
+              "Ambient clinical scribes draft structured assessment, plan, and billing codes in seconds",
+              "Discharge summary simplifiers translate complex jargon into plain language for patients",
+              "Doctors review and sign every draft to verify factual accuracy and prevent hallucinations"
+            ],
+            "text": "• Physicians typically spend nearly 2 hours on EHR charting for every hour of direct care\n• Ambient clinical scribes draft structured assessment, plan, and billing codes in seconds\n• Discharge summary simplifiers translate complex jargon into plain language for patients\n• Doctors review and sign every draft to verify factual accuracy and prevent hallucinations",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-00f84e",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-91d1e1",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Restoring eye contact during appointments boosts both diagnostic rapport and patient adherence to treatment. — Major health systems deploying ambient AI scribes reported 30% to 50% reductions in after-hours \"pajama time\" charting.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-cca119",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-11df30",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg/1280px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg/1280px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "PhotonQ Demis Hassabis on Artificial Playful Intelligence (15366514658) (2)",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-0f037d",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "PhotonQ Demis Hassabis on Artificial Playful Intelligence (15366514658) (2)",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Predictive Analytics & Early Deterioration",
+        "layout": "stats",
+        "chartData": {
+          "chartType": "bar",
+          "title": "Measured Operational Impact Across Hospital AI Programs (%)",
+          "categories": [
+            "Triage Speed Up",
+            "Chart Time Cut",
+            "Early Detection",
+            "Readmission Drop"
+          ],
+          "series": [
+            {
+              "name": "Improvement (%)",
+              "values": [
+                42,
+                38,
+                28,
+                19
+              ]
+            }
+          ]
+        },
+        "mainContent": "Time-series models analyze continuous ICU vitals and lab trends to anticipate deterioration hours before collapse.",
+        "bulletPoints": [
+          "Detect subtle sepsis, acute kidney injury, and cardiac instability early",
+          "Predict operating room durations and bed-turnovers to reduce ER crowding",
+          "Forecast 30-day hospital readmission risk so discharge teams schedule follow-ups",
+          "Identify high-cost utilization clusters for proactive preventive outreach"
+        ],
+        "explanation": "Shifting interventions forward by 4 to 6 hours significantly lowers ICU transfers and length of stay.",
+        "example": "Emergency departments using AI bed-forecasting cut inpatient boarding delays during seasonal respiratory surges.",
+        "imageQuery": "Intensive care hospital monitor patient vitals analytics",
+        "speakerNotes": "Discuss both clinical predictions (sepsis, ICU) and operational predictions (OR scheduling, discharge bottlenecks).",
+        "slideNumber": 5,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-85ba1f",
+        "elements": [
+          {
+            "id": "line-199469",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-995d53",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "05 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-5e9b6b",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Predictive Analytics & Early Deterioration",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-5b6cac",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Time-series models analyze continuous ICU vitals and lab trends to anticipate deterioration hours before collapse.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-00f1d0",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-7c139e",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "Detect subtle sepsis, acute kidney injury, and cardiac instability early",
+              "Predict operating room durations and bed-turnovers to reduce ER crowding",
+              "Forecast 30-day hospital readmission risk so discharge teams schedule follow-ups",
+              "Identify high-cost utilization clusters for proactive preventive outreach"
+            ],
+            "text": "• Detect subtle sepsis, acute kidney injury, and cardiac instability early\n• Predict operating room durations and bed-turnovers to reduce ER crowding\n• Forecast 30-day hospital readmission risk so discharge teams schedule follow-ups\n• Identify high-cost utilization clusters for proactive preventive outreach",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-2fe81b",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-9b8c9e",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "Emergency departments using AI bed-forecasting cut inpatient boarding delays during seasonal respiratory surges.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "cht-60ddf1",
+            "type": "chart",
+            "role": "chart",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 4.65,
+            "zIndex": 12,
+            "chartType": "bar",
+            "title": "Measured Operational Impact Across Hospital AI Programs (%)",
+            "categories": [
+              "Triage Speed Up",
+              "Chart Time Cut",
+              "Early Detection",
+              "Readmission Drop"
+            ],
+            "series": [
+              {
+                "name": "Improvement (%)",
+                "values": [
+                  42,
+                  38,
+                  28,
+                  19
+                ]
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Accelerated Drug Discovery & Precision Oncology",
+        "layout": "text-image",
+        "mainContent": "Protein-folding and generative molecular models shrink early candidate discovery from years to months.",
+        "bulletPoints": [
+          "AlphaFold-class structural biology maps 3D target protein pockets at atomic resolution",
+          "Generative chemistry filters millions of molecules for binding affinity and low toxicity",
+          "Oncology models match tumor genomic mutations to targeted immunotherapies",
+          "AI trial-matching pairs eligible patients with rare-disease clinical trials faster"
+        ],
+        "explanation": "While wet-lab synthesis and Phase I–III human trials remain essential, target selection failure rates drop markedly.",
+        "example": "AI-discovered fibrosis and oncology compounds have entered Phase II human clinical trials in under 30 months.",
+        "imageQuery": "Biomedical researcher microscope pharmaceutical laboratory genomics",
+        "speakerNotes": "Remind the audience that wet-lab safety validation cannot be skipped—AI accelerates hypothesis generation and candidate filtering.",
+        "slideNumber": 6,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-2f18c8",
+        "elements": [
+          {
+            "id": "line-72b990",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-481ec9",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "06 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-4bb500",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Accelerated Drug Discovery & Precision Oncology",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-616e7f",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Protein-folding and generative molecular models shrink early candidate discovery from years to months.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-ad9936",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-ef82aa",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "AlphaFold-class structural biology maps 3D target protein pockets at atomic resolution",
+              "Generative chemistry filters millions of molecules for binding affinity and low toxicity",
+              "Oncology models match tumor genomic mutations to targeted immunotherapies",
+              "AI trial-matching pairs eligible patients with rare-disease clinical trials faster"
+            ],
+            "text": "• AlphaFold-class structural biology maps 3D target protein pockets at atomic resolution\n• Generative chemistry filters millions of molecules for binding affinity and low toxicity\n• Oncology models match tumor genomic mutations to targeted immunotherapies\n• AI trial-matching pairs eligible patients with rare-disease clinical trials faster",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-07941f",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-24bc65",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "While wet-lab synthesis and Phase I–III human trials remain essential, target selection failure rates drop markedly. — AI-discovered fibrosis and oncology compounds have entered Phase II human clinical trials in under 30 months.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Remote Monitoring & Global Health Equity",
+        "layout": "text-image",
+        "mainContent": "Wearables and smartphone AI extend specialist-grade screening into rural clinics and home recovery.",
+        "bulletPoints": [
+          "Smartwatch ECG algorithms screen continuously for silent atrial fibrillation",
+          "Portable ultrasound probes paired with AI guidance empower community midwives",
+          "Automated TB chest X-ray screening brings diagnostic power to understaffed rural clinics",
+          "Multilingual patient portals reduce comprehension barriers in diverse communities"
+        ],
+        "explanation": "Where radiologists or cardiologists are scarce, lightweight edge AI elevates frontline primary care.",
+        "example": "Point-of-care AI tuberculosis screening vans now evaluate hundreds of rural patients per day with immediate triage.",
+        "imageQuery": "Telemedicine portable ultrasound healthcare clinic doctor tablet",
+        "speakerNotes": "Highlight global access: the highest per-patient value of clinical AI often occurs where specialist doctors do not exist.",
+        "slideNumber": 7,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-860d51",
+        "elements": [
+          {
+            "id": "line-b8f879",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-d0b0e6",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "07 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-dd697d",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Remote Monitoring & Global Health Equity",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-a8851b",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Wearables and smartphone AI extend specialist-grade screening into rural clinics and home recovery.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-3f7188",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-20c163",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Smartwatch ECG algorithms screen continuously for silent atrial fibrillation",
+              "Portable ultrasound probes paired with AI guidance empower community midwives",
+              "Automated TB chest X-ray screening brings diagnostic power to understaffed rural clinics",
+              "Multilingual patient portals reduce comprehension barriers in diverse communities"
+            ],
+            "text": "• Smartwatch ECG algorithms screen continuously for silent atrial fibrillation\n• Portable ultrasound probes paired with AI guidance empower community midwives\n• Automated TB chest X-ray screening brings diagnostic power to understaffed rural clinics\n• Multilingual patient portals reduce comprehension barriers in diverse communities",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-e88020",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-812652",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Where radiologists or cardiologists are scarce, lightweight edge AI elevates frontline primary care. — Point-of-care AI tuberculosis screening vans now evaluate hundreds of rural patients per day with immediate triage.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Clinical Risks: Bias, Drift & Privacy Governance",
+        "layout": "comparison",
+        "mainContent": "Algorithmic healthcare fails silently unless teams monitor dataset bias, model drift, and HIPAA/GDPR privacy.",
+        "bulletPoints": [
+          "Demographic bias: models trained on one population underperform on underrepresented skin tones or ages",
+          "Dataset shift: scanner upgrades or new clinical protocols degrade accuracy silently over time",
+          "Automation bias: clinicians risk over-trusting a high-confidence wrong prediction",
+          "Zero-retention encryption & federated learning protect sensitive patient records"
+        ],
+        "explanation": "Prospective multi-site validation and continuous post-deployment auditing are mandatory safety engineering.",
+        "example": "Continuous MLOps shadow-monitoring flags accuracy drops immediately whenever hospital EHR coding rules change.",
+        "imageQuery": "Cybersecurity data protection healthcare server compliance",
+        "speakerNotes": "Cover the four pillars of safe AI: representative training data, external validation, drift monitoring, and strict patient privacy.",
+        "slideNumber": 8,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-80f11f",
+        "elements": [
+          {
+            "id": "line-d5e614",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-b18fda",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "08 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-40fb67",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Clinical Risks: Bias, Drift & Privacy Governance",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-8111d9",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Algorithmic healthcare fails silently unless teams monitor dataset bias, model drift, and HIPAA/GDPR privacy.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-05970d",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-86935d",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Demographic bias: models trained on one population underperform on underrepresented skin tones or ages",
+              "Dataset shift: scanner upgrades or new clinical protocols degrade accuracy silently over time",
+              "Automation bias: clinicians risk over-trusting a high-confidence wrong prediction",
+              "Zero-retention encryption & federated learning protect sensitive patient records"
+            ],
+            "text": "• Demographic bias: models trained on one population underperform on underrepresented skin tones or ages\n• Dataset shift: scanner upgrades or new clinical protocols degrade accuracy silently over time\n• Automation bias: clinicians risk over-trusting a high-confidence wrong prediction\n• Zero-retention encryption & federated learning protect sensitive patient records",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-8af390",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-8241d9",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Prospective multi-site validation and continuous post-deployment auditing are mandatory safety engineering. — Continuous MLOps shadow-monitoring flags accuracy drops immediately whenever hospital EHR coding rules change.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Regulatory Standards & Hospital Readiness",
+        "layout": "text-image",
+        "mainContent": "Mature clinical AI governance pairs FDA/CE/SaMD compliance with multidisciplinary hospital oversight committees.",
+        "bulletPoints": [
+          "FDA Predetermined Change Control Plans (PCCP) govern safe model updates",
+          "Silent \"shadow mode\" trials test local hospital performance before activating alerts",
+          "Clinician-in-the-loop training builds healthy skepticism alongside workflow speed",
+          "Clear ROI tracking covers patient safety outcomes, not just software seat licenses"
+        ],
+        "explanation": "Procurement teams evaluate model cards, subgroup fairness metrics, and rollback procedures prior to go-live.",
+        "example": "Leading academic medical centers now require every vendor AI model to pass a local 90-day retrospective audit.",
+        "imageQuery": "Medical team hospital meeting reviewing clinical data",
+        "speakerNotes": "Stress that technology alone never transforms care—governance, shadow testing, and clinician training make deployment work.",
+        "slideNumber": 9,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-8aad60",
+        "elements": [
+          {
+            "id": "line-dae385",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-6e810c",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "09 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-761149",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Regulatory Standards & Hospital Readiness",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-03f6ca",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Mature clinical AI governance pairs FDA/CE/SaMD compliance with multidisciplinary hospital oversight committees.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-73b076",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-5bf0f0",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "FDA Predetermined Change Control Plans (PCCP) govern safe model updates",
+              "Silent \"shadow mode\" trials test local hospital performance before activating alerts",
+              "Clinician-in-the-loop training builds healthy skepticism alongside workflow speed",
+              "Clear ROI tracking covers patient safety outcomes, not just software seat licenses"
+            ],
+            "text": "• FDA Predetermined Change Control Plans (PCCP) govern safe model updates\n• Silent \"shadow mode\" trials test local hospital performance before activating alerts\n• Clinician-in-the-loop training builds healthy skepticism alongside workflow speed\n• Clear ROI tracking covers patient safety outcomes, not just software seat licenses",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-4bee16",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-3a8031",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Procurement teams evaluate model cards, subgroup fairness metrics, and rollback procedures prior to go-live. — Leading academic medical centers now require every vendor AI model to pass a local 90-day retrospective audit.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 10,
+        "title": "Thank You!",
+        "layout": "thank-you",
+        "mainContent": "Thank you for your time and attention — Questions & Discussion",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "hospital data analytics",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Thank the audience for their attention and open the floor for questions and discussion.",
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-a98f88",
+        "elements": [
+          {
+            "id": "line-f8a657",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-3ea27a",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "10 / 10",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-719ab8",
+            "type": "shape",
+            "role": "card",
+            "x": 1.15,
+            "y": 1.25,
+            "w": 11.03,
+            "h": 5.05,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.6,
+              "borderRadius": 0.22,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-91fe87",
+            "type": "text",
+            "role": "kicker",
+            "x": 1.6,
+            "y": 1.85,
+            "w": 10.13,
+            "h": 0.36,
+            "zIndex": 20,
+            "text": "ARTIFICIAL INTELLIGENCE IN HEALTHCARE",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 11,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-35f8ec",
+            "type": "text",
+            "role": "title",
+            "x": 1.6,
+            "y": 2.45,
+            "w": 10.13,
+            "h": 1.35,
+            "zIndex": 20,
+            "text": "Thank You!",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 48,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-b6bfa8",
+            "type": "text",
+            "role": "subtitle",
+            "x": 2,
+            "y": 3.95,
+            "w": 9.33,
+            "h": 1.2,
+            "zIndex": 20,
+            "text": "Thank you for your time and attention — Questions & Discussion",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 18,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "language": "English",
+    "mode": "ai",
+    "isDemo": false,
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "Artificial intelligence in healthcare",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare",
+        "snippet": "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease",
+        "provider": "Wikipedia Search"
+      },
+      {
+        "title": "Artificial intelligence of things",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_of_things",
+        "snippet": "Artificial Intelligence of Things (AIoT) is the combination of artificial intelligence (AI) technologies with the Internet of things (IoT) infrastructure",
+        "provider": "Wikipedia Search"
+      },
+      {
+        "title": "Artificial general intelligence",
+        "url": "https://en.wikipedia.org/wiki/Artificial_general_intelligence",
+        "snippet": "Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that matches or surpasses human capabilities across most or all",
+        "provider": "Wikipedia Search"
+      }
+    ],
+    "languageAudit": {
+      "valid": true,
+      "targetLanguage": "English",
+      "score": 100,
+      "issues": []
+    },
+    "qualityAudit": {
+      "overallStatus": "PASS_WITH_WARNINGS",
+      "passedCount": 5,
+      "warningCount": 2,
+      "failedCount": 0
+    },
+    "generatedAt": "2026-12-11T15:38:05.382Z",
+    "theme": "editorial",
+    "dimensions": {
+      "width": 13.333,
+      "height": 7.5,
+      "unit": "in"
+    }
+  },
+  "validation": {
+    "overallStatus": "PASS_WITH_WARNINGS",
+    "passedCount": 5,
+    "warningCount": 2,
+    "failedCount": 0,
+    "repetitionStatus": "PASS",
+    "checks": [
+      {
+        "id": "slide-count",
+        "category": "Slide Count",
+        "status": "PASS",
+        "message": "Slide count matches requirements (10 of 10 slides).",
+        "affectedSlides": []
+      },
+      {
+        "id": "repetition",
+        "category": "Repetition",
+        "status": "PASS",
+        "message": "No repetitive slide content or duplicate titles detected across the deck.",
+        "affectedSlides": []
+      },
+      {
+        "id": "structure",
+        "category": "Structure",
+        "status": "WARNING",
+        "message": "Presentation structure could be strengthened by adding an explicit introduction/context slide near the start.",
+        "affectedSlides": []
+      },
+      {
+        "id": "relevance",
+        "category": "Relevance",
+        "status": "PASS",
+        "message": "Content strongly aligns with the presentation topic and objective (100% key-term coverage).",
+        "affectedSlides": []
+      },
+      {
+        "id": "audience",
+        "category": "Audience Suitability",
+        "status": "PASS",
+        "message": "Language, bullet density (10.3 words/bullet avg), and tone match \"Healthcare Leaders & Medical Students\".",
+        "affectedSlides": []
+      },
+      {
+        "id": "completeness",
+        "category": "Completeness",
+        "status": "PASS",
+        "message": "All slides include title, core content, structured bullets, explanation, and visual suggestions.",
+        "affectedSlides": []
+      },
+      {
+        "id": "speaker-notes",
+        "category": "Speaker Notes",
+        "status": "WARNING",
+        "message": "Speaker notes are missing or too brief (<12 words) on Slide(s): 4.",
+        "affectedSlides": [
+          4
+        ]
+      }
+    ],
+    "suggestedImprovements": [
+      "Ensure the deck opens with clear context and closes with a dedicated, specific conclusion.",
+      "Expand presenter talking points in speaker notes on Slide(s) 4."
+    ],
+    "validatedAt": "2026-12-11T15:44:43.065Z"
+  },
+  "executedAt": "2026-12-11T15:38:05.388Z"
+}

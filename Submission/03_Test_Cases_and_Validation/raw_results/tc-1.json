@@ -1,0 +1,2093 @@
+{
+  "id": "tc-1",
+  "name": "Test Case 1",
+  "topic": "Importance of Trees",
+  "audience": "College Students",
+  "durationMinutes": 10,
+  "objective": "Present the ecological, climatic, soil/water, and urban importance of trees with solutions.",
+  "requestedSlides": 8,
+  "generatedSlides": 8,
+  "promptOptimisationStatus": "OPTIMISED (V1 -> V3)",
+  "contentValidationStatus": "PASS",
+  "repetitionStatus": "PASS",
+  "overallResult": "PASS",
+  "mode": "ai",
+  "isDemo": false,
+  "prompts": {
+    "v1": {
+      "version": 1,
+      "stageLabel": "Initial Prompt (V1)",
+      "prompt": "Create an 8‑slide, 10‑minute presentation for college students on the importance of trees. Cover ecological, climatic, soil/water, and urban benefits, and propose actionable solutions. Use an educational tone, intermediate complexity, clean modern academic/SaaS style, in English.",
+      "scores": {
+        "clarity": 28,
+        "specificity": 34,
+        "audienceRelevance": 53,
+        "logicalOrganisation": 37,
+        "contentCompleteness": 20,
+        "repetitionControl": 18,
+        "overall": 32,
+        "wordCount": 36,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "Consider adding specific visual themes (e.g., icons, color palette) to guide the design",
+        "Provide preferred data sources or statistics for credibility",
+        "Mention any interactive elements or audience engagement techniques you want included"
+      ]
+    },
+    "v2": {
+      "version": 2,
+      "stageLabel": "Refined Prompt (V2)",
+      "prompt": "Develop an 8‑slide, 10‑minute presentation for college students on the importance of trees. Each slide must include a concise title, 3‑4 bullet points, and a visual suggestion (photo, diagram, or icon). Structure the slides as follows: 1) Tree biology basics, 2) Ecological benefits (biodiversity, habitat), 3) Climate regulation (carbon sequestration, temperature moderation), 4) Soil and water benefits (erosion control, water filtration, nutrient cycling), 5) Urban advantages (air quality, heat‑island mitigation, mental health), 6) Current threats (deforestation, climate change), 7) Actionable solutions for individuals and campuses, 8) Summary & call to action. Use an educational tone, intermediate complexity, clean modern academic/SaaS visual style, English. Provide speaker notes with key talking points (~1 minute per slide) and cite at least two credible sources for data points.",
+      "scores": {
+        "clarity": 53,
+        "specificity": 78,
+        "audienceRelevance": 63,
+        "logicalOrganisation": 61,
+        "contentCompleteness": 65,
+        "repetitionControl": 43,
+        "overall": 61,
+        "wordCount": 124,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "Ensure each slide’s bullet count stays within 3‑4 to keep the presentation concise and within the 10‑minute limit.",
+        "Allocate roughly 1 minute per slide in speaker notes; adjust content density if some topics require more time.",
+        "Include specific data (e.g., amount of carbon sequestered per hectare) to strengthen ecological and climatic sections.",
+        "Add an interactive element or quick poll in the solutions slide to engage the college audience.",
+        "Provide citation format (APA or MLA) for the two required sources to maintain academic credibility."
+      ]
+    },
+    "v3": {
+      "version": 3,
+      "stageLabel": "Optimised Studio Prompt (V3)",
+      "prompt": "Develop an 8‑slide, 10‑minute presentation for college students on the importance of trees. Each slide must include: a concise title, 3‑4 bullet points, a visual suggestion (photo, diagram, or icon), speaker notes (~1 minute of key talking points), and citations for at least two credible sources for any data‑driven bullet. Follow the exact slide order: 1) Tree biology basics, 2) Ecological benefits (biodiversity, habitat), 3) Climate regulation (carbon sequestration, temperature moderation), 4) Soil and water benefits (erosion control, water filtration, nutrient cycling), 5) Urban advantages (air quality, heat‑island mitigation, mental health), 6) Current threats (deforestation, climate change), 7) Actionable solutions for individuals and campuses, 8) Summary & call to action. Use an educational tone, intermediate complexity, clean modern academic/SaaS visual style, English. Output the presentation as JSON with a top‑level \"slides\" array; each slide object should contain \"title\", \"bullets\" (array of strings), \"visual\" (string), \"notes\" (string), and \"citations\" (array of strings).",
+      "scores": {
+        "clarity": 56,
+        "specificity": 81,
+        "audienceRelevance": 66,
+        "logicalOrganisation": 64,
+        "contentCompleteness": 68,
+        "repetitionControl": 46,
+        "overall": 64,
+        "wordCount": 151,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "The original prompt did not require speaker notes, which are essential for a timed 10‑minute delivery.",
+        "Citation requirements were vague; the refined prompt now mandates at least two credible sources per data‑driven slide and a clear citation field.",
+        "The output format was unspecified; the critique adds a structured JSON schema to ensure consistency.",
+        "Bullet count (3‑4) was mentioned but not enforced; the refined prompt reiterates this constraint for each slide.",
+        "Visual style details (clean modern academic/SaaS) were present but could be interpreted variably; the critique suggests providing example visual descriptors if needed."
+      ]
+    }
+  },
+  "brief": {
+    "coreObjective": "Educate college students on the ecological, climatic, soil‑water, and urban importance of trees while presenting actionable solutions for tree stewardship.",
+    "keyPillars": [
+      "Ecological Benefits",
+      "Climate Regulation",
+      "Soil & Water Conservation",
+      "Urban Benefits",
+      "Practical Solutions"
+    ],
+    "recommendedStructure": [
+      "Title & Objectives",
+      "Trees in Nature: Overview",
+      "Ecological Importance",
+      "Climate Regulation",
+      "Soil & Water Conservation",
+      "Urban Landscape Benefits",
+      "Solutions & Student Actions",
+      "Key Takeaways & Call to Action"
+    ],
+    "pacingNote": "Allocate ~1 min for the title slide, ~1 min for the overview, ~1.5 min each for the three core benefit slides (Ecology, Climate, Soil/Water), ~1 min for Urban Benefits, ~1 min for Solutions, and ~0.5 min for the final takeaway—totaling ~10 minutes.",
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "Tree",
+        "url": "https://en.wikipedia.org/wiki/Tree",
+        "snippet": "In botany, a tree is a perennial plant with an elongated stem, or trunk, usually supporting branches and leaves. In some usages, the definition of a tree may be narrower, e.g., including only woody plants with secondary growth, only plants that are usable for timber, or only plants above a specified height. Wider definitions include talle",
+        "provider": "Wikipedia Article"
+      }
+    ],
+    "keyFacts": [
+      "In botany, a tree is a perennial plant with an elongated stem, or trunk, usually supporting branches and leaves.",
+      "In some usages, the definition of a tree may be narrower, e.g., including only woody plants with secondary growth, only plants that are usable for timber, or only plants above a specified height.",
+      "Wider definitions include taller palms, tree ferns, bananas, and bamboos.",
+      "Trees are not a monophyletic taxonomic group but consist of a wide variety of plant species that have independently evolved a trunk and branches as a way to tower above other plants to compete for sunlight.",
+      "The majority of tree species are angiosperms or hardwoods; of the rest, many are gymnosperms or softwoods.",
+      "Trees tend to be long-lived, some trees reaching several thousand years old.",
+      "The earliest trees evolved around 400 million years ago, and it is estimated that there are around three trillion mature trees in the world currently.",
+      "A tree typically has many secondary branches supported clear of the ground by the trunk, which typically contains woody tissue for strength, and vascular tissue to carry materials from one part of the tree to another.",
+      "For most trees the trunk is surrounded by a layer of bark..."
+    ]
+  },
+  "presentation": {
+    "title": "The Importance of Trees",
+    "subtitle": "Why Trees Matter for People and the Planet",
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Importance of Trees",
+        "layout": "cover",
+        "mainContent": "A single mature tree can absorb up to 22 kg of CO₂ per year.",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "towering forest canopy sunrise",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Welcome the audience and highlight the powerful impact a single tree can have on carbon capture, setting the stage for why trees matter.",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageCaption": "Linden trees and the sky in Planina, Postojna, Slovenia",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Linden trees and the sky in Planina, Postojna, Slovenia",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3670,
+            "height": 3648,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Snowy_trees_on_the_GR-16_between_Membre_and_Vresse-sur-Semois_%28DSCF4800%29.jpg/1280px-Snowy_trees_on_the_GR-16_between_Membre_and_Vresse-sur-Semois_%28DSCF4800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Snowy_trees_on_the_GR-16_between_Membre_and_Vresse-sur-Semois_%28DSCF4800%29.jpg/1280px-Snowy_trees_on_the_GR-16_between_Membre_and_Vresse-sur-Semois_%28DSCF4800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Snowy trees on the GR 16 between Membre and Vresse sur Semois (DSCF4800)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 4936,
+            "height": 3296,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg/1280px-Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg/1280px-Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Trees in fog on the northern side of Loch Tay, Scottish Highlands, Scotland",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 5447,
+            "height": 2492,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Trees_during_the_sunset_in_Gulf_Islands_National_Park_Reserve%2C_Sidney_Island%2C_BC%2C_Canada.jpg/1280px-Trees_during_the_sunset_in_Gulf_Islands_National_Park_Reserve%2C_Sidney_Island%2C_BC%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Trees_during_the_sunset_in_Gulf_Islands_National_Park_Reserve%2C_Sidney_Island%2C_BC%2C_Canada.jpg/1280px-Trees_during_the_sunset_in_Gulf_Islands_National_Park_Reserve%2C_Sidney_Island%2C_BC%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Trees during the sunset in Gulf Islands National Park Reserve, Sidney Island, BC",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 5471,
+            "height": 3647,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Screaming_Trees_%281980s_SST_promo_photo%29.jpg/1280px-Screaming_Trees_%281980s_SST_promo_photo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Screaming_Trees_%281980s_SST_promo_photo%29.jpg/1280px-Screaming_Trees_%281980s_SST_promo_photo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Screaming Trees",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 607,
+            "relevanceScore": 29
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Wunderbaum.jpg/1280px-Wunderbaum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Wunderbaum.jpg/1280px-Wunderbaum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Little Trees",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 29
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-372089",
+        "elements": [
+          {
+            "id": "line-785309",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-c452d4",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "01 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-8ba51b",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.35,
+            "y": 0.82,
+            "w": 5.35,
+            "h": 5.86,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1.5,
+              "borderRadius": 0.18,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-57f723",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.5,
+            "y": 0.97,
+            "w": 5.05,
+            "h": 5.56,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg/1280px-Linden_trees_and_the_sky_in_Planina%2C_Postojna%2C_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Linden trees and the sky in Planina, Postojna, Slovenia",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.14,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-c9359a",
+            "type": "text",
+            "role": "kicker",
+            "x": 0.65,
+            "y": 1.15,
+            "w": 6.25,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "PRESENTATION STUDIO",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10.5,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-3efc9c",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 1.58,
+            "w": 6.25,
+            "h": 2,
+            "zIndex": 20,
+            "text": "Importance of Trees",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 44,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-b35cd7",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 3.85,
+            "w": 6.25,
+            "h": 2.15,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.4,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-b62068",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.92,
+            "y": 4.08,
+            "w": 5.71,
+            "h": 1.7,
+            "zIndex": 20,
+            "text": "A single mature tree can absorb up to 22 kg of CO₂ per year.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 16.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 2,
+        "title": "Tree Biology Basics",
+        "layout": "text-image",
+        "mainContent": "Trees are long‑lived woody plants with a trunk, branches, and leaves that transport water and nutrients.",
+        "bulletPoints": [
+          "Perennial organisms with secondary growth",
+          "Vascular system (xylem and phloem) moves water upward",
+          "Leaves perform photosynthesis converting CO₂ to oxygen",
+          "Typical lifespan ranges from decades to millennia"
+        ],
+        "explanation": "Understanding the structure helps explain how trees provide ecosystem services.",
+        "example": "The bristlecone pine lives over 5,000 years, illustrating extreme longevity.",
+        "imageQuery": "close‑up tree trunk rings",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Explain the basic anatomy and physiology of trees, emphasizing how these features enable the benefits we’ll discuss later.",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg/1280px-The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg/1280px-The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageCaption": "The tree book   A popular guide to a knowledge of the trees of North America and",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg/1280px-The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg/1280px-The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "The tree book   A popular guide to a knowledge of the trees of North America and",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 2800,
+            "height": 3770,
+            "relevanceScore": 28
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Tree.ring.arp.jpg/1280px-Tree.ring.arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Tree.ring.arp.jpg/1280px-Tree.ring.arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Dendrochronology",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 748,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tree_stump1_30u06.JPG/1280px-Tree_stump1_30u06.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tree_stump1_30u06.JPG/1280px-Tree_stump1_30u06.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Tree stump",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tom_Nan_Croiche_or_the_Hill_of_the_Gallows%2C_Dalmally%2C_Argyll_%26_Bute.jpg/1280px-Tom_Nan_Croiche_or_the_Hill_of_the_Gallows%2C_Dalmally%2C_Argyll_%26_Bute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tom_Nan_Croiche_or_the_Hill_of_the_Gallows%2C_Dalmally%2C_Argyll_%26_Bute.jpg/1280px-Tom_Nan_Croiche_or_the_Hill_of_the_Gallows%2C_Dalmally%2C_Argyll_%26_Bute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Dule tree",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 654,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Olive_tree_of_Vouves.jpg/1280px-Olive_tree_of_Vouves.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Olive_tree_of_Vouves.jpg/1280px-Olive_tree_of_Vouves.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Olive tree of Vouves",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 762,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Climatic_Cycles_and_Tree-Growth_-_1919.djvu/page1-1280px-Climatic_Cycles_and_Tree-Growth_-_1919.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Climatic_Cycles_and_Tree-Growth_-_1919.djvu/page1-1280px-Climatic_Cycles_and_Tree-Growth_-_1919.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Climatic Cycles and Tree Growth   1919",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1838,
+            "height": 2898,
+            "relevanceScore": 18
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-d6a1c3",
+        "elements": [
+          {
+            "id": "line-f2899a",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-d7ed38",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "02 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-c599a5",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Tree Biology Basics",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-6b9abf",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Trees are long‑lived woody plants with a trunk, branches, and leaves that transport water and nutrients.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-fb3a4f",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-28413c",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Perennial organisms with secondary growth",
+              "Vascular system (xylem and phloem) moves water upward",
+              "Leaves perform photosynthesis converting CO₂ to oxygen",
+              "Typical lifespan ranges from decades to millennia"
+            ],
+            "text": "• Perennial organisms with secondary growth\n• Vascular system (xylem and phloem) moves water upward\n• Leaves perform photosynthesis converting CO₂ to oxygen\n• Typical lifespan ranges from decades to millennia",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-4ee058",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-0926c2",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Understanding the structure helps explain how trees provide ecosystem services. — The bristlecone pine lives over 5,000 years, illustrating extreme longevity.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-2ed684",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-25ca83",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg/1280px-The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg/1280px-The_tree_book_-_A_popular_guide_to_a_knowledge_of_the_trees_of_North_America_and_to_their_uses_and_cultivation_%281920%29_%2814596311058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "The tree book   A popular guide to a knowledge of the trees of North America and",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-1cd1b3",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "The tree book   A popular guide to a knowledge of the trees of North America and",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 3,
+        "title": "Ecological Benefits",
+        "layout": "diagram",
+        "mainContent": "Trees create habitats that support diverse species across trophic levels.",
+        "bulletPoints": [
+          "Provide nesting sites for birds and mammals",
+          "Support epiphytic plants and fungi",
+          "Offer food resources (fruits, nuts, insects)",
+          "Maintain microclimates for understory organisms"
+        ],
+        "explanation": "A single tree can host hundreds of species, forming a mini‑ecosystem.",
+        "example": "Oak trees in temperate forests host over 400 insect species.",
+        "imageQuery": "oak tree wildlife",
+        "diagram": {
+          "diagramType": "cycle",
+          "title": "Tree‑Based Habitat Cycle",
+          "nodes": [
+            {
+              "label": "Leaves",
+              "detail": "Photosynthesis produces organic matter"
+            },
+            {
+              "label": "Litter",
+              "detail": "Fallen leaves feed soil microbes"
+            },
+            {
+              "label": "Soil",
+              "detail": "Nutrients support plant roots"
+            },
+            {
+              "label": "Animals",
+              "detail": "Herbivores feed on foliage"
+            }
+          ]
+        },
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Describe how trees act as keystone structures, linking primary production to higher trophic levels.",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg/1280px-Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg/1280px-Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageCaption": "Quercus garryana",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg/1280px-Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg/1280px-Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Quercus garryana",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 666,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cork_oak_%2828864190188%29.jpg/1280px-Cork_oak_%2828864190188%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cork_oak_%2828864190188%29.jpg/1280px-Cork_oak_%2828864190188%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Quercus suber",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 667,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Big_Tree_with_spring_picnic.jpg/1280px-Big_Tree_with_spring_picnic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Big_Tree_with_spring_picnic.jpg/1280px-Big_Tree_with_spring_picnic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Quercus macrocarpa",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 707,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Oak_Mountain_State_Park_Lake_Copy_of_IMG_8856.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/be/Oak_Mountain_State_Park_Lake_Copy_of_IMG_8856.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Oak Mountain State Park",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1200,
+            "height": 1600,
+            "relevanceScore": 16
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/David_Oakes_in_Richmond_Park_in_2020_%28cropped-J1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ef/David_Oakes_in_Richmond_Park_in_2020_%28cropped-J1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "David Oakes",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1254,
+            "height": 1554,
+            "relevanceScore": 16
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2013-05-04_17_18_04_Stunted_white_oak_saplings_beneath_the_large_white_oak_near_the_tributary_to_the_West_Branch_Shabakunk_Creek_between_Walton_and_Farrell_Avenues.jpg/1280px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2013-05-04_17_18_04_Stunted_white_oak_saplings_beneath_the_large_white_oak_near_the_tributary_to_the_West_Branch_Shabakunk_Creek_between_Walton_and_Farrell_Avenues.jpg/1280px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Oak forest",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 1333,
+            "relevanceScore": 16
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-ad52d2",
+        "elements": [
+          {
+            "id": "line-66980c",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-3d5621",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "03 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-6d80c3",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Ecological Benefits",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-657460",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Trees create habitats that support diverse species across trophic levels.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-028abb",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-2673de",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "Provide nesting sites for birds and mammals",
+              "Support epiphytic plants and fungi",
+              "Offer food resources (fruits, nuts, insects)",
+              "Maintain microclimates for understory organisms"
+            ],
+            "text": "• Provide nesting sites for birds and mammals\n• Support epiphytic plants and fungi\n• Offer food resources (fruits, nuts, insects)\n• Maintain microclimates for understory organisms",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-f47f45",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-4d1909",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "Oak trees in temperate forests host over 400 insect species.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "dgm-0ec1d1",
+            "type": "diagram",
+            "role": "diagram",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 3.05,
+            "zIndex": 12,
+            "diagramType": "cycle",
+            "title": "Tree‑Based Habitat Cycle",
+            "nodes": [
+              {
+                "label": "Leaves",
+                "detail": "Photosynthesis produces organic matter"
+              },
+              {
+                "label": "Litter",
+                "detail": "Fallen leaves feed soil microbes"
+              },
+              {
+                "label": "Soil",
+                "detail": "Nutrients support plant roots"
+              },
+              {
+                "label": "Animals",
+                "detail": "Herbivores feed on foliage"
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          },
+          {
+            "id": "img-49ccab",
+            "type": "image",
+            "role": "visual",
+            "x": 6.35,
+            "y": 5.48,
+            "w": 6.33,
+            "h": 1.42,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg/1280px-Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg/1280px-Oregon_white_oak_imported_from_iNaturalist_photo_44825543_on_5_February_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Quercus garryana",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          }
+        ]
+      },
+      {
+        "title": "Soil Protection & Water Regulation",
+        "layout": "text-image",
+        "mainContent": "Root networks bind hillsides together while canopy leaves break heavy rainfall impact before droplets hit the ground.",
+        "bulletPoints": [
+          "Forested watersheds cut topsoil erosion by up to 90% compared to bare cleared land",
+          "Humus-rich woodland floors act like sponges, recharging underground aquifers steadily",
+          "Riparian tree buffers filter agricultural nitrogen and sediment out of drinking rivers",
+          "Deep roots anchor steep mountain slopes against catastrophic monsoon landslides"
+        ],
+        "explanation": "Without tree roots to slow surface runoff, heavy storms wash fertile topsoil downstream and trigger flash floods.",
+        "example": "New York City invested in Catskill watershed forest conservation instead of spending $8B+ on filtration plants.",
+        "imageQuery": "Clear forest stream waterfall moss roots trees",
+        "speakerNotes": "Connect trees directly to clean tap water and flood prevention—often an overlooked economic benefit for cities downstream.",
+        "slideNumber": 4,
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Clear_Creek_Bankhead_NF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Clear_Creek_Bankhead_NF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageCaption": "William B. Bankhead National Forest",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Clear_Creek_Bankhead_NF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Clear_Creek_Bankhead_NF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "William B. Bankhead National Forest",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1024,
+            "height": 683,
+            "relevanceScore": 31
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-28fffd",
+        "elements": [
+          {
+            "id": "line-1bf864",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-9f5d83",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "04 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-67b029",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Soil Protection & Water Regulation",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-49d61e",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Root networks bind hillsides together while canopy leaves break heavy rainfall impact before droplets hit the ground.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-b89eac",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-d71a11",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Forested watersheds cut topsoil erosion by up to 90% compared to bare cleared land",
+              "Humus-rich woodland floors act like sponges, recharging underground aquifers steadily",
+              "Riparian tree buffers filter agricultural nitrogen and sediment out of drinking rivers",
+              "Deep roots anchor steep mountain slopes against catastrophic monsoon landslides"
+            ],
+            "text": "• Forested watersheds cut topsoil erosion by up to 90% compared to bare cleared land\n• Humus-rich woodland floors act like sponges, recharging underground aquifers steadily\n• Riparian tree buffers filter agricultural nitrogen and sediment out of drinking rivers\n• Deep roots anchor steep mountain slopes against catastrophic monsoon landslides",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-d62ab8",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-cebd2e",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Without tree roots to slow surface runoff, heavy storms wash fertile topsoil downstream and trigger flash floods. — New York City invested in Catskill watershed forest conservation instead of spending $8B+ on filtration plants.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-c49c94",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-a10916",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Clear_Creek_Bankhead_NF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "originalSrc": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Clear_Creek_Bankhead_NF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "William B. Bankhead National Forest",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-2cc766",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "William B. Bankhead National Forest",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Urban Forests & Human Wellbeing",
+        "layout": "stats",
+        "chartData": {
+          "chartType": "bar",
+          "title": "Measured Benefits of 30% Urban Tree Canopy",
+          "categories": [
+            "Cooling (°C x10)",
+            "PM2.5 Removal (%)",
+            "Stormwater Cut (%)",
+            "Energy Saved (%)"
+          ],
+          "series": [
+            {
+              "name": "Impact",
+              "values": [
+                35,
+                24,
+                40,
+                25
+              ]
+            }
+          ]
+        },
+        "mainContent": "Strategic urban tree canopies lower heat-related mortality, trap airborne particulates, and measurably reduce stress.",
+        "bulletPoints": [
+          "Street trees intercept fine PM2.5 pollution and nitrogen dioxide along busy roadways",
+          "Cities following the 3-30-300 rule see measurably lower cortisol and improved mental health",
+          "Permeable tree pits capture stormwater runoff before aging city drains overflow",
+          "Shaded asphalt lasts up to 2–3x longer by avoiding extreme thermal cracking"
+        ],
+        "explanation": "Every neighbourhood deserves equitable canopy coverage; low-canopy districts suffer up to 6°C hotter summer heatwaves.",
+        "example": "Medellín’s 30 \"Green Corridors\" planted native trees along streets and cut urban surface temperatures by 2°C.",
+        "imageQuery": "Green tree lined city street urban forest park",
+        "speakerNotes": "Point to the chart metrics showing why mayors treat urban forestry as cost-effective heatwave and public-health infrastructure.",
+        "slideNumber": 5,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-d014f2",
+        "elements": [
+          {
+            "id": "line-3e2a63",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-892452",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "05 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-b9137d",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Urban Forests & Human Wellbeing",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-47df1c",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Strategic urban tree canopies lower heat-related mortality, trap airborne particulates, and measurably reduce stress.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-b498ae",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-55adc3",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "Street trees intercept fine PM2.5 pollution and nitrogen dioxide along busy roadways",
+              "Cities following the 3-30-300 rule see measurably lower cortisol and improved mental health",
+              "Permeable tree pits capture stormwater runoff before aging city drains overflow",
+              "Shaded asphalt lasts up to 2–3x longer by avoiding extreme thermal cracking"
+            ],
+            "text": "• Street trees intercept fine PM2.5 pollution and nitrogen dioxide along busy roadways\n• Cities following the 3-30-300 rule see measurably lower cortisol and improved mental health\n• Permeable tree pits capture stormwater runoff before aging city drains overflow\n• Shaded asphalt lasts up to 2–3x longer by avoiding extreme thermal cracking",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-67baff",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-6de09b",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "Medellín’s 30 \"Green Corridors\" planted native trees along streets and cut urban surface temperatures by 2°C.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "cht-3db1da",
+            "type": "chart",
+            "role": "chart",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 4.65,
+            "zIndex": 12,
+            "chartType": "bar",
+            "title": "Measured Benefits of 30% Urban Tree Canopy",
+            "categories": [
+              "Cooling (°C x10)",
+              "PM2.5 Removal (%)",
+              "Stormwater Cut (%)",
+              "Energy Saved (%)"
+            ],
+            "series": [
+              {
+                "name": "Impact",
+                "values": [
+                  35,
+                  24,
+                  40,
+                  25
+                ]
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Deforestation & Degradation Crisis",
+        "layout": "text-image",
+        "mainContent": "Earth loses roughly 10 million hectares of forest annually—driven mainly by commodity agriculture, logging, and wildfires.",
+        "bulletPoints": [
+          "Cattle ranching, soy, palm oil, and timber expansion drive over 70% of tropical loss",
+          "Fragmented forest edges dry out rapidly, turning carbon sinks into wildfire carbon sources",
+          "Loss of coastal mangroves exposes millions of residents to severe storm surges",
+          "Primary old-growth forest loss cannot be instantly offset by monoculture plantations"
+        ],
+        "explanation": "Planting fast-growing single-species timber lacks the resilience, soil fungi, and biodiversity of natural native forests.",
+        "example": "Protecting existing primary forests avoids carbon release immediately rather than waiting 40 years for saplings to mature.",
+        "imageQuery": "Deforestation cleared forest logging environmental damage",
+        "speakerNotes": "Clarify the crucial difference between conserving intact old-growth ecosystems versus simplistic monoculture tree planting.",
+        "slideNumber": 6,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-30e143",
+        "elements": [
+          {
+            "id": "line-08f712",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-b876d7",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "06 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-51bd4f",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "The Deforestation & Degradation Crisis",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-cbacd4",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Earth loses roughly 10 million hectares of forest annually—driven mainly by commodity agriculture, logging, and wildfires.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-08653a",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-2518ee",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Cattle ranching, soy, palm oil, and timber expansion drive over 70% of tropical loss",
+              "Fragmented forest edges dry out rapidly, turning carbon sinks into wildfire carbon sources",
+              "Loss of coastal mangroves exposes millions of residents to severe storm surges",
+              "Primary old-growth forest loss cannot be instantly offset by monoculture plantations"
+            ],
+            "text": "• Cattle ranching, soy, palm oil, and timber expansion drive over 70% of tropical loss\n• Fragmented forest edges dry out rapidly, turning carbon sinks into wildfire carbon sources\n• Loss of coastal mangroves exposes millions of residents to severe storm surges\n• Primary old-growth forest loss cannot be instantly offset by monoculture plantations",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-98bacb",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-55670c",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Planting fast-growing single-species timber lacks the resilience, soil fungi, and biodiversity of natural native forests. — Protecting existing primary forests avoids carbon release immediately rather than waiting 40 years for saplings to mature.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Science-Backed Reforestation & Stewardship",
+        "layout": "comparison",
+        "mainContent": "Effective restoration pairs strict forest protection with native multi-species planting and local community rights.",
+        "bulletPoints": [
+          "Prioritize protecting intact primary forests first—conservation beats replacement",
+          "Plant diverse native species mixes tailored to local rainfall, altitude, and soil fungi",
+          "Scale agroforestry so farmers combine food crops with nitrogen-fixing shade trees",
+          "Empower Indigenous land stewards whose territories consistently show the lowest deforestation"
+        ],
+        "explanation": "Satellites and drones now map forest survival rates in real time so restoration grants reward living canopy after 5+ years.",
+        "example": "Ethiopia’s Green Legacy & Africa’s Great Green Wall demonstrate large-scale community-led restoration across degraded drylands.",
+        "imageQuery": "Volunteers planting young tree saplings reforestation soil",
+        "speakerNotes": "Explain why matching the right native tree to the right ecological biome determines long-term sapling survival.",
+        "slideNumber": 7,
+        "imageUrl": "",
+        "originalImageUrl": "",
+        "imageCaption": "",
+        "imageSource": "none",
+        "imageCredit": "",
+        "imageCandidates": [],
+        "imageStatus": "none",
+        "id": "slide-c338d1",
+        "elements": [
+          {
+            "id": "line-a1e1d9",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-52f143",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "07 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-30d295",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "Science-Backed Reforestation & Stewardship",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-f958d5",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "Effective restoration pairs strict forest protection with native multi-species planting and local community rights.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-fdc9f4",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 12,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-b93247",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 11.5,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "Prioritize protecting intact primary forests first—conservation beats replacement",
+              "Plant diverse native species mixes tailored to local rainfall, altitude, and soil fungi",
+              "Scale agroforestry so farmers combine food crops with nitrogen-fixing shade trees",
+              "Empower Indigenous land stewards whose territories consistently show the lowest deforestation"
+            ],
+            "text": "• Prioritize protecting intact primary forests first—conservation beats replacement\n• Plant diverse native species mixes tailored to local rainfall, altitude, and soil fungi\n• Scale agroforestry so farmers combine food crops with nitrogen-fixing shade trees\n• Empower Indigenous land stewards whose territories consistently show the lowest deforestation",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-f56afb",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 12,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-919c18",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 11.5,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "Satellites and drones now map forest survival rates in real time so restoration grants reward living canopy after 5+ years. — Ethiopia’s Green Legacy & Africa’s Great Green Wall demonstrate large-scale community-led restoration across degraded drylands.",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 8,
+        "title": "Thank You!",
+        "layout": "thank-you",
+        "mainContent": "Thank you for your time and attention — Questions & Discussion",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "aerial view rainforest canopy",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "Thank the audience for their attention and open the floor for questions and discussion.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/CanopyfromAerialTramBraulioCarilloNationalPark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/CanopyfromAerialTramBraulioCarilloNationalPark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageCaption": "CanopyfromAerialTramBraulioCarilloNationalPark",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/CanopyfromAerialTramBraulioCarilloNationalPark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ef/CanopyfromAerialTramBraulioCarilloNationalPark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "caption": "CanopyfromAerialTramBraulioCarilloNationalPark",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1280,
+            "height": 960,
+            "relevanceScore": 33
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Costa_rica_santa_elena_skywalk.jpg/1280px-Costa_rica_santa_elena_skywalk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Costa_rica_santa_elena_skywalk.jpg/1280px-Costa_rica_santa_elena_skywalk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Canopy walkway",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hero_shot_extra222.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hero_shot_extra222.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Skyrail Rainforest Cableway",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 530,
+            "height": 331,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pacific_skyline%2C_Kitlope_Heritage_Conservancy.jpg/1280px-Pacific_skyline%2C_Kitlope_Heritage_Conservancy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pacific_skyline%2C_Kitlope_Heritage_Conservancy.jpg/1280px-Pacific_skyline%2C_Kitlope_Heritage_Conservancy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Great Bear Rainforest",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 664,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Afternoon_Clouds_over_the_Amazon_Rainforest.jpg/1280px-Afternoon_Clouds_over_the_Amazon_Rainforest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Afternoon_Clouds_over_the_Amazon_Rainforest.jpg/1280px-Afternoon_Clouds_over_the_Amazon_Rainforest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Afternoon Clouds over the Amazon Rainforest",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 5600,
+            "height": 7200,
+            "relevanceScore": 18
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Chiapas_Rainforest_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/87/Chiapas_Rainforest_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Rainforest",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1216,
+            "height": 1228,
+            "relevanceScore": 16
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-80d48f",
+        "elements": [
+          {
+            "id": "line-4cd4a8",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-303edd",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "08 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-05ad11",
+            "type": "shape",
+            "role": "card",
+            "x": 1.15,
+            "y": 1.25,
+            "w": 11.03,
+            "h": 5.05,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.6,
+              "borderRadius": 0.22,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-618e95",
+            "type": "text",
+            "role": "kicker",
+            "x": 1.6,
+            "y": 1.85,
+            "w": 10.13,
+            "h": 0.36,
+            "zIndex": 20,
+            "text": "THE IMPORTANCE OF TREES",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 11,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-3a1c70",
+            "type": "text",
+            "role": "title",
+            "x": 1.6,
+            "y": 2.45,
+            "w": 10.13,
+            "h": 1.35,
+            "zIndex": 20,
+            "text": "Thank You!",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 48,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-80f899",
+            "type": "text",
+            "role": "subtitle",
+            "x": 2,
+            "y": 3.95,
+            "w": 9.33,
+            "h": 1.2,
+            "zIndex": 20,
+            "text": "Thank you for your time and attention — Questions & Discussion",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 18,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "language": "English",
+    "mode": "ai",
+    "isDemo": false,
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "Tree",
+        "url": "https://en.wikipedia.org/wiki/Tree",
+        "snippet": "In botany, a tree is a perennial plant with an elongated stem, or trunk, usually supporting branches and leaves. In some usages, the definition of a tree may be narrower, e.g., including only woody plants with secondary growth, only plants that are usable for timber, or only plants above a specified height. Wider definitions include talle",
+        "provider": "Wikipedia Article"
+      }
+    ],
+    "languageAudit": {
+      "valid": true,
+      "targetLanguage": "English",
+      "score": 100,
+      "issues": []
+    },
+    "qualityAudit": {
+      "overallStatus": "FAIL",
+      "passedCount": 5,
+      "warningCount": 1,
+      "failedCount": 1
+    },
+    "generatedAt": "2026-12-11T15:33:09.848Z",
+    "theme": "editorial",
+    "dimensions": {
+      "width": 13.333,
+      "height": 7.5,
+      "unit": "in"
+    }
+  },
+  "validation": {
+    "overallStatus": "PASS",
+    "passedCount": 7,
+    "warningCount": 0,
+    "failedCount": 0,
+    "repetitionStatus": "PASS",
+    "checks": [
+      {
+        "id": "slide-count",
+        "category": "Slide Count",
+        "status": "PASS",
+        "message": "Slide count matches requirements (8 of 8 slides).",
+        "affectedSlides": []
+      },
+      {
+        "id": "repetition",
+        "category": "Repetition",
+        "status": "PASS",
+        "message": "No repetitive slide content or duplicate titles detected across the deck.",
+        "affectedSlides": []
+      },
+      {
+        "id": "structure",
+        "category": "Structure",
+        "status": "PASS",
+        "message": "Logical progression confirmed from introduction and core concepts to conclusion.",
+        "affectedSlides": []
+      },
+      {
+        "id": "relevance",
+        "category": "Relevance",
+        "status": "PASS",
+        "message": "Content strongly aligns with the presentation topic and objective (67% key-term coverage).",
+        "affectedSlides": []
+      },
+      {
+        "id": "audience",
+        "category": "Audience Suitability",
+        "status": "PASS",
+        "message": "Language, bullet density (9.9 words/bullet avg), and tone match \"College Students\".",
+        "affectedSlides": []
+      },
+      {
+        "id": "completeness",
+        "category": "Completeness",
+        "status": "PASS",
+        "message": "All slides include title, core content, structured bullets, explanation, and visual suggestions.",
+        "affectedSlides": []
+      },
+      {
+        "id": "speaker-notes",
+        "category": "Speaker Notes",
+        "status": "PASS",
+        "message": "Speaker notes are available and substantive across all 8 slides.",
+        "affectedSlides": []
+      }
+    ],
+    "suggestedImprovements": [],
+    "validatedAt": "2026-12-11T15:44:43.061Z"
+  },
+  "executedAt": "2026-12-11T15:33:09.854Z"
+}

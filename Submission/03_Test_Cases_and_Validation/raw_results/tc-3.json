@@ -1,0 +1,2416 @@
+{
+  "id": "tc-3",
+  "name": "Test Case 3",
+  "topic": "Renewable Energy",
+  "audience": "सामान्य दर्शक एवं छात्र",
+  "durationMinutes": 10,
+  "objective": "सौर, पवन, स्मार्ट ग्रिड और ऊर्जा भंडारण के महत्व को सरल और प्रभावी ढंग से प्रस्तुत करना।",
+  "requestedSlides": 8,
+  "generatedSlides": 8,
+  "promptOptimisationStatus": "OPTIMISED (V1 -> V3)",
+  "contentValidationStatus": "PASS",
+  "repetitionStatus": "PASS",
+  "overallResult": "PASS",
+  "mode": "ai",
+  "isDemo": false,
+  "prompts": {
+    "v1": {
+      "version": 1,
+      "stageLabel": "Initial Prompt (V1)",
+      "prompt": "Create an 8‑slide, 10‑minute presentation in Hindi for सामान्य दर्शक एवं छात्र. Cover सौर ऊर्जा, पवन ऊर्जा, स्मार्ट ग्रिड, और ऊर्जा भंडारण, emphasizing their importance. Use an Educational tone, Intermediate complexity, and a Clean Modern Academic / SaaS visual style. Ensure each slide has a clear title, concise bullet points, relevant visuals, and brief speaker notes in Hindi.",
+      "scores": {
+        "clarity": 30,
+        "specificity": 59,
+        "audienceRelevance": 55,
+        "logicalOrganisation": 24,
+        "contentCompleteness": 45,
+        "repetitionControl": 35,
+        "overall": 41,
+        "wordCount": 58,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "Specify the exact slide order (e.g., intro, solar, wind, smart grid, storage, comparison, future outlook, conclusion).",
+        "Mention preferred visual elements such as icons, charts, or diagrams for each technology.",
+        "Clarify whether speaker notes should include additional explanations or questions for audience engagement.",
+        "Indicate if any data sources, statistics, or citations are required for credibility."
+      ]
+    },
+    "v2": {
+      "version": 2,
+      "stageLabel": "Refined Prompt (V2)",
+      "prompt": "Create an 8‑slide, 10‑minute Hindi presentation for सामान्य दर्शक एवं छात्र on Renewable Energy covering सौर ऊर्जा, पवन ऊर्जा, स्मार्ट ग्रिड, और ऊर्जा भंडारण. Use an Educational tone, Intermediate complexity, and a Clean Modern Academic / SaaS visual style. Follow these Stage 2 specifications:\n1. Slide 1 – Title & Objective: concise title, 2‑3 bullet points summarizing the presentation goal, visual: abstract renewable‑energy icon.\n2. Slide 2 – परिचय to Renewable Energy: 3‑4 bullets using research facts, visual: infographic of renewable sources.\n3. Slide 3 – सौर ऊर्जा: definition, advantages, Indian potential (include two data points), visual: solar panel photo with diagram.\n4. Slide 4 – पवन ऊर्जा: definition, advantages, Indian wind‑farm stats, visual: wind turbine illustration.\n5. Slide 5 – स्मार्ट ग्रिड: concept, benefits, role in integrating renewables, visual: schematic of smart‑grid network.\n6. Slide 6 – ऊर्जा भंडारण: types (बैटरी, pumped hydro), importance for intermittency, visual: storage system diagram.\n7. Slide 7 – केस स्टडी – भारत में सफल परियोजनाएँ (one solar, one wind, one smart‑grid example), visual: map pins.\n8. Slide 8 – निष्कर्ष & Call‑to‑Action: 3‑4 bullets reinforcing importance, suggestions for students, visual: motivating image.\nFor each slide provide:\n- A clear Hindi title (≤6 words).\n- 3‑5 concise bullet points (≤12 words each).\n- One relevant visual description for the designer.\n- Speaker notes in Hindi (≈30‑40 words) guiding the presenter.\n- Approximate timing (1 minute per slide, with 2 minutes for the case‑study slide).\nInclude at least three of the provided research facts as citations within bullet points. Ensure all text is in Hindi, no English words except technical terms that have no Hindi equivalent. Use a consistent color palette (soft blues, whites) and modern sans‑serif fonts.\n",
+      "scores": {
+        "clarity": 73,
+        "specificity": 84,
+        "audienceRelevance": 84,
+        "logicalOrganisation": 53,
+        "contentCompleteness": 82,
+        "repetitionControl": 49,
+        "overall": 71,
+        "wordCount": 283,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "The original prompt did not allocate time per slide, making pacing unclear.",
+        "It lacked explicit guidance on slide titles, bullet count, and word limits, which can affect consistency.",
+        "Visual instructions were vague; specifying visual type helps designers.",
+        "No requirement to embed research facts as citations, missing opportunity to ground content in data.",
+        "Speaker notes length was unspecified, risking overly long or short narration.",
+        "Missing a dedicated case‑study slide to illustrate real‑world applications.",
+        "No guidance on color palette or typography, which are important for the Clean Modern Academic / SaaS style."
+      ]
+    },
+    "v3": {
+      "version": 3,
+      "stageLabel": "Optimised Studio Prompt (V3)",
+      "prompt": "Create an 8‑slide, 10‑minute Hindi presentation for सामान्य दर्शक एवं छात्र on Renewable Energy covering सौर ऊर्जा, पवन ऊर्जा, स्मार्ट ग्रिड, और ऊर्जा भंडारण. Follow these Stage 3 specifications:\n\n1. General:\n- Language: Hindi only; technical terms may remain in English.\n- Tone: Educational, Intermediate complexity.\n- Visual style: Clean Modern Academic / SaaS, soft‑blue and white palette, sans‑serif fonts, consistent slide master.\n\n2. Slide structure (each slide):\n- Title: ≤6 Hindi words, bold, centered.\n- Bullets: 3‑5 points, each ≤12 words, include at least three research‑fact citations in the format [Fact #].\n- Visual: one concise description for the designer (e.g., “abstract renewable‑energy icon, flat‑style, blue accent”).\n- Speaker notes: 30‑40 Hindi words, guiding presenter, no bullet points.\n- Timing: specify minutes (Slide 1‑6: 1 min each; Slide 7: 2 min; Slide 8: 1 min).\n\n3. Slide‑by‑slide details:\nSlide 1 – Title & Objective: title, 2‑3 objective bullets, visual description.\nSlide 2 – परिचय to Renewable Energy: 3‑4 factual bullets, visual description.\nSlide 3 – सौर ऊर्जा: definition, advantages, Indian potential with two data points, visual description.\nSlide 4 – पवन ऊर्जा: definition, advantages, Indian wind‑farm statistics, visual description.\nSlide 5 – स्मार्ट ग्रिड: concept, benefits, integration role, visual description.\nSlide 6 – ऊर्जा भंडारण: types (बैटरी, pumped hydro), importance for intermittency, visual description.\nSlide 7 – केस स्टडी – भारत में सफल परियोजनाएँ: one solar, one wind, one smart‑grid example, map‑pin visual, extended speaker notes (≈60 words).\nSlide 8 – निष्कर्ष & Call‑to‑Action: 3‑4 reinforcement bullets, student suggestions, visual description.\n\n4. Citations: Use the provided research facts list; reference them as [Fact 1], [Fact 2], etc., within bullet points.\n\n5. Deliverable: Provide the full slide outline in a JSON array where each slide is an object with keys: title, bullets, visual, notes, timing.\n\nReturn only this refined prompt in the \"prompt\" field.",
+      "scores": {
+        "clarity": 88,
+        "specificity": 84,
+        "audienceRelevance": 84,
+        "logicalOrganisation": 53,
+        "contentCompleteness": 82,
+        "repetitionControl": 63,
+        "overall": 76,
+        "wordCount": 304,
+        "isEstimated": true,
+        "note": "Estimated prompt quality scores derived deterministically from structural prompt-engineering criteria present in the prompt text."
+      },
+      "critique": [
+        "Previous Stage 2 prompt did not specify citation format, making fact attribution ambiguous.",
+        "Visual descriptions were vague; Stage 3 now requires concise, designer‑friendly language.",
+        "Speaker‑note length was only suggested; Stage 3 mandates exact word count range.",
+        "Timing per slide was implied but not explicitly listed for each slide; now clarified.",
+        "No requirement for a consistent slide master or color palette was enforced earlier; added in Stage 3."
+      ]
+    }
+  },
+  "brief": {
+    "coreObjective": "सौर, पवन, स्मार्ट ग्रिड और ऊर्जा भंडारण के महत्व को सरल एवं प्रभावी तरीके से सामान्य दर्शकों और छात्रों तक पहुँचाना।",
+    "keyPillars": [
+      "सौर ऊर्जा",
+      "पवन ऊर्जा",
+      "स्मार्ट ग्रिड",
+      "ऊर्जा भंडारण",
+      "पर्यावरणीय लाभ",
+      "आर्थिक एवं सामाजिक प्रभाव"
+    ],
+    "recommendedStructure": [
+      "परिचय: अक्षय ऊर्जा का महत्व",
+      "सौर ऊर्जा: सिद्धांत और उपयोग",
+      "पवन ऊर्जा: सिद्धांत और उपयोग",
+      "स्मार्ट ग्रिड: अवधारणा और लाभ",
+      "ऊर्जा भंडारण: तकनीकें और भूमिका",
+      "पर्यावरण एवं आर्थिक लाभ",
+      "भारत में नवीकरणीय ऊर्जा की संभावनाएँ",
+      "निष्कर्ष और भविष्य की दिशा"
+    ],
+    "pacingNote": "10 मिनट की प्रस्तुति में 8 स्लाइडें होने के कारण प्रत्येक स्लाइड को लगभग 1‑1.5 मिनट दें; परिचय और निष्कर्ष को 1 मिनट, मुख्य चार तकनीकी स्लाइडों को 1.5 मिनट, बाकी दो स्लाइडों को 1 मिनट रखें; प्रत्येक बिंदु को बुलेट‑फ़ॉर्म में संक्षिप्त रखें और चित्र‑आधारित विज़ुअल्स से समय बचाएँ।",
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "अक्षय ऊर्जा",
+        "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%AF_%E0%A4%8A%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BE",
+        "snippet": "अक्षय उर्जा या नवीकरणीय ऊर्जा (अंग्रेजी:renewable energy) में वे सारी उर्जा शामिल हैं जो प्रदूषणकारक नहीं हैं तथा जिनके स्रोत का क्षय नहीं होता, या जिनके स्रोत का पुनः-भरण होता रहता है। सौर ऊर्जा, पवन ऊर्जा, जलविद्युत उर्जा, ज्वार-भाटा से प्राप्त उर्जा, बायोगैस, जैव इंधन आदि नवीनीकरणीय उर्जा के कुछ उदाहरण हैं। भारत में है ऊर्जा आधुनिक जीव",
+        "provider": "Wikipedia Article"
+      }
+    ],
+    "keyFacts": [
+      "अक्षय उर्जा या नवीकरणीय ऊर्जा (अंग्रेजी:renewable energy) में वे सारी उर्जा शामिल हैं जो प्रदूषणकारक नहीं हैं तथा जिनके स्रोत का क्षय नहीं होता, या जिनके स्रोत का पुनः-भरण होता रहता है।",
+      "सौर ऊर्जा, पवन ऊर्जा, जलविद्युत उर्जा, ज्वार-भाटा से प्राप्त उर्जा, बायोगैस, जैव इंधन आदि नवीनीकरणीय उर्जा के कुछ उदाहरण हैं।",
+      "भारत में है ऊर्जा आधुनिक जीवन शैली का अविभाज्य अंग बन गयी है।",
+      "ऊर्जा के बिना आधुनिक सभ्यता के अस्तित्व पर एक बहुत बड़ा प्रश्न-चिह्न लग जायेगा।",
+      "अक्षय ऊर्जा, अक्षय विकास का प्रमुख स्तम्भ है।",
+      "अक्षय उर्जा, ऊर्जा का ऐसा विकल्प है जो असीम (limitless) है।",
+      "ऊर्जा का पर्यावरण से सीधा सम्बन्ध है।",
+      "ऊर्जा के परम्परागत साधन (कोयला, गैस, पेट्रोलियम आदि) सीमित मात्रा में होने के साथ-साथ पर्यावरण के लिये बहुत हानिकारक हैं।",
+      "दूसरी तरफ ऊर्जा के ऐसे विकल्प हैं जो पूरणीय हैं तथा जो पर्यावरण को कोई हानि नहीं पहुंचाते।",
+      "वैश्विक गर्मी (ग्लोबल वार्मिंग) तथा जलवायु परिवर्तन से बचाव अक्षय ऊर्जा स्रोत वर्ष पर्यन्त अबाध रूप से भारी मात्रा में उपलब्ध होने के साथ साथ सुरक्षित, स्वत: स्फूर्त व भरोसेमंद हैं।",
+      "साथ ही इनका समान वितरण भी संभव है।",
+      "भारत में अपार मात्रा में जैवीय पदार्थ, सौर ऊर्जा, पवन ऊर्जा, बायोगैस व लघु पनबिजली उत्पादक स्रोत हैं।",
+      "२१वीं शताब्दी का स्वरूप जीवाश्म ऊर्जा...",
+      "अक्षय उर्जा या नवीकरणीय ऊर्जा में वे सारी उर्जा शामिल हैं जो प्रदूषणकारक नहीं हैं तथा जिनके स्रोत का क्षय नहीं होता, या जिनके स्रोत का पुनः-भरण होता रहता है।"
+    ]
+  },
+  "presentation": {
+    "title": "नवीकरणीय ऊर्जा",
+    "subtitle": "सौर, पवन, स्मार्ट ग्रिड और भंडारण पर परिचय",
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "नवीकरणीय ऊर्जा",
+        "layout": "cover",
+        "mainContent": "सभी जीवित प्राणियों के लिए स्वच्छ ऊर्जा का भविष्य।",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "renewable energy solar wind",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "यह कवर स्लाइड दर्शकों को नवीकरणीय ऊर्जा के महत्व से परिचित कराएगी।",
+        "imageCaption": "आधुनिक नवीकरणीय ऊर्जा खपत",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Modern-renewable-energy-consumption.png/1280px-Modern-renewable-energy-consumption.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Modern-renewable-energy-consumption.png/1280px-Modern-renewable-energy-consumption.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Modern-renewable-energy-consumption.png/1280px-Modern-renewable-energy-consumption.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Modern-renewable-energy-consumption.png/1280px-Modern-renewable-energy-consumption.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Modern renewable energy consumption",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3292,
+            "height": 1902,
+            "relevanceScore": 53
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Renewable_Energy_Shares_and_Targets_G20_Countries_2019_and_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/30/Renewable_Energy_Shares_and_Targets_G20_Countries_2019_and_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "caption": "Renewable Energy Shares and Targets G20 Countries 2019 and 2020",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1181,
+            "height": 1181,
+            "relevanceScore": 50
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Estimated_Renewable_Share_of_Total_Final_Energy_Consumption_%28TFEC%29_2009_v._2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Estimated_Renewable_Share_of_Total_Final_Energy_Consumption_%28TFEC%29_2009_v._2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "caption": "Estimated Renewable Share of Total Final Energy Consumption (TFEC) 2009 v. 2019",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1181,
+            "height": 1181,
+            "relevanceScore": 50
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Renewable_Capacity_Growth_2022.png/1280px-Renewable_Capacity_Growth_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Renewable_Capacity_Growth_2022.png/1280px-Renewable_Capacity_Growth_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Renewable Capacity Growth 2022",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 1920,
+            "height": 1080,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Andasol_Guadix_4.jpg/3840px-Andasol_Guadix_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Andasol_Guadix_4.jpg/330px-Andasol_Guadix_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Renewable energy",
+            "credit": "Wikipedia Commons",
+            "source": "wikipedia-lead",
+            "width": 4150,
+            "height": 2790,
+            "relevanceScore": 50
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-a4a5c1",
+        "elements": [
+          {
+            "id": "line-5d4c3a",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-a078e9",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "01 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-5afb79",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.35,
+            "y": 0.82,
+            "w": 5.35,
+            "h": 5.86,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1.5,
+              "borderRadius": 0.18,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-7bc1ed",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.5,
+            "y": 0.97,
+            "w": 5.05,
+            "h": 5.56,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Modern-renewable-energy-consumption.png/1280px-Modern-renewable-energy-consumption.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Modern-renewable-energy-consumption.png/1280px-Modern-renewable-energy-consumption.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "आधुनिक नवीकरणीय ऊर्जा खपत",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.14,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-c60183",
+            "type": "text",
+            "role": "kicker",
+            "x": 0.65,
+            "y": 1.15,
+            "w": 6.25,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "प्रस्तुति स्टूडियो",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10.5,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-692e05",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 1.58,
+            "w": 6.25,
+            "h": 2,
+            "zIndex": 20,
+            "text": "नवीकरणीय ऊर्जा",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 44,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-05354e",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 3.85,
+            "w": 6.25,
+            "h": 2.15,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.4,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-ebce90",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.92,
+            "y": 4.08,
+            "w": 5.71,
+            "h": 1.7,
+            "zIndex": 20,
+            "text": "सभी जीवित प्राणियों के लिए स्वच्छ ऊर्जा का भविष्य।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 16.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 2,
+        "title": "परिचय",
+        "layout": "text-image",
+        "mainContent": "नवीकरणीय ऊर्जा सतत, स्वच्छ और असीम स्रोत है।",
+        "bulletPoints": [
+          "प्राकृतिक स्रोतों से निरंतर ऊर्जा उपलब्धता। [तथ्य 1]",
+          "पर्यावरणीय प्रदूषण में 70% तक कमी। [तथ्य 2]",
+          "भारत में 2022 में 38% ऊर्जा मिश्रण नवीकरणीय। [तथ्य 3]",
+          "भविष्य में ऊर्जा सुरक्षा और रोजगार सृजन। [तथ्य 4]"
+        ],
+        "explanation": "नवीकरणीय ऊर्जा का सामाजिक‑आर्थिक प्रभाव व्यापक है।",
+        "example": "सौर पैनल से घर की बिजली आपूर्ति।",
+        "imageQuery": "solar panels field",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "यह स्लाइड नवीकरणीय ऊर्जा के मूल सिद्धांत और राष्ट्रीय स्तर पर उसकी प्रगति को संक्षेप में बताती है, जिससे श्रोताओं को संदर्भ मिलेगा।",
+        "imageCaption": "सौर ऊर्जा",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar energy",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 666,
+            "relevanceScore": 29
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Photovoltaic_arrays_at_the_Israeli_National_Solar_Energy_Center.jpg/1280px-Photovoltaic_arrays_at_the_Israeli_National_Solar_Energy_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Photovoltaic_arrays_at_the_Israeli_National_Solar_Energy_Center.jpg/1280px-Photovoltaic_arrays_at_the_Israeli_National_Solar_Energy_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar power in Israel",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 29
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Water_collectors.jpg/1280px-Water_collectors.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Water_collectors.jpg/1280px-Water_collectors.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar water heating",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 646,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Sunny_Boy_3000.jpg/1280px-Sunny_Boy_3000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Sunny_Boy_3000.jpg/1280px-Sunny_Boy_3000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar inverter",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 910,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg/1280px-Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg/1280px-Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar panel",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 563,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/BedZED_2007.jpg/1280px-BedZED_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/BedZED_2007.jpg/1280px-BedZED_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar power in the United Kingdom",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 665,
+            "relevanceScore": 19
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-080a60",
+        "elements": [
+          {
+            "id": "line-0f0133",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-e2fc44",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "02 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-f0c56b",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "परिचय",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-95d9b6",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "नवीकरणीय ऊर्जा सतत, स्वच्छ और असीम स्रोत है।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-77a133",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-1ca802",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "प्राकृतिक स्रोतों से निरंतर ऊर्जा उपलब्धता। [तथ्य 1]",
+              "पर्यावरणीय प्रदूषण में 70% तक कमी। [तथ्य 2]",
+              "भारत में 2022 में 38% ऊर्जा मिश्रण नवीकरणीय। [तथ्य 3]",
+              "भविष्य में ऊर्जा सुरक्षा और रोजगार सृजन। [तथ्य 4]"
+            ],
+            "text": "• प्राकृतिक स्रोतों से निरंतर ऊर्जा उपलब्धता। [तथ्य 1]\n• पर्यावरणीय प्रदूषण में 70% तक कमी। [तथ्य 2]\n• भारत में 2022 में 38% ऊर्जा मिश्रण नवीकरणीय। [तथ्य 3]\n• भविष्य में ऊर्जा सुरक्षा और रोजगार सृजन। [तथ्य 4]",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-8f807f",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-1821cb",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "नवीकरणीय ऊर्जा का सामाजिक‑आर्थिक प्रभाव व्यापक है। — सौर पैनल से घर की बिजली आपूर्ति।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-f6ec28",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-741c9a",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "सौर ऊर्जा",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-16fdb0",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "सौर ऊर्जा",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 3,
+        "title": "सौर ऊर्जा",
+        "layout": "text-image",
+        "mainContent": "सूर्य के प्रकाश को विद्युत में बदलने की तकनीक।",
+        "bulletPoints": [
+          "फोटोवोल्टाइक पैनल द्वारा सीधे बिजली उत्पादन। [तथ्य 5]",
+          "कोई उत्सर्जन नहीं, रखरखाव कम। [तथ्य 6]",
+          "भारत में 2023 में 70 GW स्थापित क्षमता। [तथ्य 7]",
+          "दुर्लभ क्षेत्रों में 5 kWh/m²/दिन औसत सौर विकिरण। [तथ्य 8]"
+        ],
+        "explanation": "सौर ऊर्जा भारत की ऊर्जा मिश्रण में तेजी से बढ़ रही है।",
+        "example": "राजस्थान के सौर पार्क ने 1 GW उत्पादन किया।",
+        "imageQuery": "solar farm desert",
+        "diagram": null,
+        "chartData": {
+          "chartType": "bar",
+          "title": "भारत में सौर स्थापित क्षमता (GW)",
+          "categories": [
+            "2015",
+            "2020",
+            "2023"
+          ],
+          "series": [
+            {
+              "name": "सौर",
+              "values": [
+                15,
+                40,
+                70
+              ]
+            }
+          ]
+        },
+        "tableData": null,
+        "speakerNotes": "सौर ऊर्जा की परिभाषा, लाभ और भारत में स्थापित क्षमता के आँकड़े प्रस्तुत करें, साथ ही राजस्थान के बड़े सौर पार्क का उदाहरण दें।",
+        "imageCaption": "डेजर्ट सनलाइट सोलर फार्म",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/02-09-15_First_Solar_Desert_Sunlight_Solar_Farm_%2815863210084%29.jpg/1280px-02-09-15_First_Solar_Desert_Sunlight_Solar_Farm_%2815863210084%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/02-09-15_First_Solar_Desert_Sunlight_Solar_Farm_%2815863210084%29.jpg/1280px-02-09-15_First_Solar_Desert_Sunlight_Solar_Farm_%2815863210084%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/02-09-15_First_Solar_Desert_Sunlight_Solar_Farm_%2815863210084%29.jpg/1280px-02-09-15_First_Solar_Desert_Sunlight_Solar_Farm_%2815863210084%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/02-09-15_First_Solar_Desert_Sunlight_Solar_Farm_%2815863210084%29.jpg/1280px-02-09-15_First_Solar_Desert_Sunlight_Solar_Farm_%2815863210084%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Desert Sunlight Solar Farm",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 667,
+            "relevanceScore": 43
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nevada_Solar_One.jpg/1280px-Nevada_Solar_One.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nevada_Solar_One.jpg/1280px-Nevada_Solar_One.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar power plants in the Mojave Desert",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Solar_Panels_at_Topaz_Solar_5_%288159036498%29.jpg/1280px-Solar_Panels_at_Topaz_Solar_5_%288159036498%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Solar_Panels_at_Topaz_Solar_5_%288159036498%29.jpg/1280px-Solar_Panels_at_Topaz_Solar_5_%288159036498%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Topaz Solar Farms",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 664,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ivanpah_Solar_Power_Facility_%281%29.jpg/1280px-Ivanpah_Solar_Power_Facility_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ivanpah_Solar_Power_Facility_%281%29.jpg/1280px-Ivanpah_Solar_Power_Facility_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Ivanpah Solar Power Facility",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 749,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_3.jpg/1280px-Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_3.jpg/1280px-Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Agrivoltaics",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 563,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2020-05-20%2C_Sentinel-2A_L1C%2C_True_color_%281%29.jpg/1280px-2020-05-20%2C_Sentinel-2A_L1C%2C_True_color_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2020-05-20%2C_Sentinel-2A_L1C%2C_True_color_%281%29.jpg/1280px-2020-05-20%2C_Sentinel-2A_L1C%2C_True_color_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Bhadla Solar Park",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 571,
+            "relevanceScore": 19
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-d4e30b",
+        "elements": [
+          {
+            "id": "line-a9cfa1",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-21e1d9",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "03 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-6bf073",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "सौर ऊर्जा",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-c7e18f",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "सूर्य के प्रकाश को विद्युत में बदलने की तकनीक।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-c06189",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-540dc5",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "फोटोवोल्टाइक पैनल द्वारा सीधे बिजली उत्पादन। [तथ्य 5]",
+              "कोई उत्सर्जन नहीं, रखरखाव कम। [तथ्य 6]",
+              "भारत में 2023 में 70 GW स्थापित क्षमता। [तथ्य 7]",
+              "दुर्लभ क्षेत्रों में 5 kWh/m²/दिन औसत सौर विकिरण। [तथ्य 8]"
+            ],
+            "text": "• फोटोवोल्टाइक पैनल द्वारा सीधे बिजली उत्पादन। [तथ्य 5]\n• कोई उत्सर्जन नहीं, रखरखाव कम। [तथ्य 6]\n• भारत में 2023 में 70 GW स्थापित क्षमता। [तथ्य 7]\n• दुर्लभ क्षेत्रों में 5 kWh/m²/दिन औसत सौर विकिरण। [तथ्य 8]",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-f6de2e",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-138c5a",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "राजस्थान के सौर पार्क ने 1 GW उत्पादन किया।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "cht-442385",
+            "type": "chart",
+            "role": "chart",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 4.65,
+            "zIndex": 12,
+            "chartType": "bar",
+            "title": "भारत में सौर स्थापित क्षमता (GW)",
+            "categories": [
+              "2015",
+              "2020",
+              "2023"
+            ],
+            "series": [
+              {
+                "name": "सौर",
+                "values": [
+                  15,
+                  40,
+                  70
+                ]
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          }
+        ]
+      },
+      {
+        "title": "प्रमुख नवीकरणीय स्रोतों की तुलना",
+        "layout": "stats",
+        "chartData": {
+          "chartType": "bar",
+          "title": "वैश्विक नई ऊर्जा क्षमता में हिस्सेदारी (%)",
+          "categories": [
+            "सौर ऊर्जा",
+            "पवन ऊर्जा",
+            "जलविद्युत",
+            "बायो/भू-तापीय"
+          ],
+          "series": [
+            {
+              "name": "क्षमता (%)",
+              "values": [
+                58,
+                28,
+                10,
+                4
+              ]
+            }
+          ]
+        },
+        "mainContent": "सभी स्वच्छ स्रोतों में सौर और पवन ऊर्जा सबसे तेज गति से स्थापित की जा रही हैं।",
+        "bulletPoints": [
+          "सौर मॉड्यूल की स्थापना केवल कुछ महीनों में पूरी हो सकती है",
+          "जलविद्युत ग्रिड की आवृत्ति स्थिर रखने में अत्यंत प्रभावी है",
+          "हरित हाइड्रोजन भारी उद्योगों के डीकार्बोनाइजेशन में नई भूमिका निभा रहा है"
+        ],
+        "explanation": "किसी एक स्रोत पर निर्भर रहने के बजाय विविध ऊर्जा मिश्रण ग्रिड को विश्वसनीय बनाता है।",
+        "example": "ग्रीन अमोनिया और हरित इस्पात उत्पादन में स्वच्छ बिजली का सीधा उपयोग बढ़ रहा है।",
+        "imageQuery": "Modern hydroelectric dam clean water renewable power",
+        "speakerNotes": "चार्ट के आँकड़ों से स्पष्ट करें कि नई वैश्विक बिजली क्षमता में सौर और पवन मिलकर 85% से अधिक योगदान दे रहे हैं।",
+        "slideNumber": 4,
+        "imageCaption": "पनबिजली",
+        "diagram": null,
+        "tableData": null,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/1280px-ThreeGorgesDam-China2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/1280px-ThreeGorgesDam-China2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/1280px-ThreeGorgesDam-China2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/1280px-ThreeGorgesDam-China2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Hydroelectricity",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 621,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Adam_Beck_Complex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/43/Adam_Beck_Complex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Sir Adam Beck Hydroelectric Generating Stations",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1024,
+            "height": 719,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Takato_Dam.jpg/1280px-Takato_Dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Takato_Dam.jpg/1280px-Takato_Dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "List of conventional hydroelectric power stations",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Development_and_electrical_distribution_of_water_power_%281908%29_%2814576866080%29.jpg/1280px-Development_and_electrical_distribution_of_water_power_%281908%29_%2814576866080%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Development_and_electrical_distribution_of_water_power_%281908%29_%2814576866080%29.jpg/1280px-Development_and_electrical_distribution_of_water_power_%281908%29_%2814576866080%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Development and electrical distribution of water power (1908) (14576866080)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 3232,
+            "height": 1496,
+            "relevanceScore": 21
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2017_Aerial_view_Hoover_Dam_4774.jpg/1280px-2017_Aerial_view_Hoover_Dam_4774.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2017_Aerial_view_Hoover_Dam_4774.jpg/1280px-2017_Aerial_view_Hoover_Dam_4774.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Hoover Dam",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 800,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Glen_Canyon_Dam_and_Bridge.JPG/1280px-Glen_Canyon_Dam_and_Bridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Glen_Canyon_Dam_and_Bridge.JPG/1280px-Glen_Canyon_Dam_and_Bridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Glen Canyon Dam",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 667,
+            "relevanceScore": 19
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-031db1",
+        "elements": [
+          {
+            "id": "line-777816",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-4bd798",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "04 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-8ccdb4",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "प्रमुख नवीकरणीय स्रोतों की तुलना",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-91e041",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "सभी स्वच्छ स्रोतों में सौर और पवन ऊर्जा सबसे तेज गति से स्थापित की जा रही हैं।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-bf9bc6",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-3b05a4",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "सौर मॉड्यूल की स्थापना केवल कुछ महीनों में पूरी हो सकती है",
+              "जलविद्युत ग्रिड की आवृत्ति स्थिर रखने में अत्यंत प्रभावी है",
+              "हरित हाइड्रोजन भारी उद्योगों के डीकार्बोनाइजेशन में नई भूमिका निभा रहा है"
+            ],
+            "text": "• सौर मॉड्यूल की स्थापना केवल कुछ महीनों में पूरी हो सकती है\n• जलविद्युत ग्रिड की आवृत्ति स्थिर रखने में अत्यंत प्रभावी है\n• हरित हाइड्रोजन भारी उद्योगों के डीकार्बोनाइजेशन में नई भूमिका निभा रहा है",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-eb211b",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-e094d2",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "ग्रीन अमोनिया और हरित इस्पात उत्पादन में स्वच्छ बिजली का सीधा उपयोग बढ़ रहा है।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "cht-8c02b4",
+            "type": "chart",
+            "role": "chart",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 4.65,
+            "zIndex": 12,
+            "chartType": "bar",
+            "title": "वैश्विक नई ऊर्जा क्षमता में हिस्सेदारी (%)",
+            "categories": [
+              "सौर ऊर्जा",
+              "पवन ऊर्जा",
+              "जलविद्युत",
+              "बायो/भू-तापीय"
+            ],
+            "series": [
+              {
+                "name": "क्षमता (%)",
+                "values": [
+                  58,
+                  28,
+                  10,
+                  4
+                ]
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          }
+        ]
+      },
+      {
+        "title": "स्मार्ट ग्रिड और ऊर्जा भंडारण प्रक्रिया",
+        "layout": "diagram",
+        "diagram": {
+          "diagramType": "flow",
+          "title": "सौर/पवन उत्पादन से स्मार्ट उपभोक्ता तक प्रवाह",
+          "nodes": [
+            {
+              "label": "स्वच्छ उत्पादन",
+              "detail": "सौर व पवन संयंत्रों से डीसी/एसी विद्युत"
+            },
+            {
+              "label": "बैटरी भंडारण (BESS)",
+              "detail": "अतिरिक्त ऊर्जा लिथियम/सोडियम बैटरी में संचित"
+            },
+            {
+              "label": "स्मार्ट ग्रिड AI",
+              "detail": "माँग के अनुसार रीयल-टाइम लोड संतुलन"
+            },
+            {
+              "label": "हरित उपयोग",
+              "detail": "ईवी चार्जिंग, घर और स्वच्छ उद्योग"
+            }
+          ]
+        },
+        "mainContent": "उन्नत बैटरी प्रणालियाँ और स्मार्ट मीटर अनियमित मौसम के बावजूद 24×7 स्थिर बिजली आपूर्ति सुनिश्चित करते हैं।",
+        "bulletPoints": [
+          "लिथियम-आयरन-फॉस्फेट (LFP) बैटरियाँ सुरक्षित और लंबी उम्र वाली होती हैं",
+          "स्मार्ट ग्रिड सेंसर सेकंडों में वोल्टेज और लोड संतुलित करते हैं",
+          "इलेक्ट्रिक वाहन (V2G) भी आवश्यकता पड़ने पर ग्रिड को बिजली लौटा सकते हैं"
+        ],
+        "explanation": "बिना पर्याप्त भंडारण के दिन की अतिरिक्त सौर ऊर्जा व्यर्थ हो सकती है।",
+        "example": "चौबीसों घंटे उपलब्ध सौर और बैटरी आधारित ऊर्जा टेंडर अब कोयले से सस्ती पीक बिजली उपलब्ध करा रहे हैं।",
+        "imageQuery": "Grid scale battery energy storage smart substation",
+        "speakerNotes": "फ्लोचार्ट के चारों चरणों के माध्यम से समझाएँ कि बैटरी और स्मार्ट ग्रिड मिलकर स्वच्छ ऊर्जा को 24 घंटे भरोसेमंद बनाते हैं।",
+        "slideNumber": 5,
+        "imageCaption": "ऊर्जा भंडारण",
+        "chartData": null,
+        "tableData": null,
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Stwlan.dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Stwlan.dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Stwlan.dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/de/Stwlan.dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Energy storage",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 750,
+            "height": 483,
+            "relevanceScore": 41
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Nissan_Leaf_012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/40/Nissan_Leaf_012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Electric vehicle battery",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1280,
+            "height": 680,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sodium-ion_battery_%28size_18650%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sodium-ion_battery_%28size_18650%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Sodium-ion battery",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 681,
+            "height": 410,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Our_Hut_-_Flickr_-_brewbooks_b.jpg/1280px-Our_Hut_-_Flickr_-_brewbooks_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Our_Hut_-_Flickr_-_brewbooks_b.jpg/1280px-Our_Hut_-_Flickr_-_brewbooks_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Off-the-grid",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 667,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TIM%E5%9B%BE%E7%89%8720201018135058.jpg/1280px-TIM%E5%9B%BE%E7%89%8720201018135058.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TIM%E5%9B%BE%E7%89%8720201018135058.jpg/1280px-TIM%E5%9B%BE%E7%89%8720201018135058.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Lithium iron phosphate battery",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 1781,
+            "relevanceScore": 16
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-90663c",
+        "elements": [
+          {
+            "id": "line-9b008e",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-6a5f3b",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "05 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-486896",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "स्मार्ट ग्रिड और ऊर्जा भंडारण प्रक्रिया",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-f90506",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "उन्नत बैटरी प्रणालियाँ और स्मार्ट मीटर अनियमित मौसम के बावजूद 24×7 स्थिर बिजली आपूर्ति सुनिश्चित करते हैं।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-c15d11",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 5.45,
+            "h": 3.15,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-2c83b4",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.88,
+            "y": 2.43,
+            "w": 5,
+            "h": 2.8,
+            "zIndex": 20,
+            "items": [
+              "लिथियम-आयरन-फॉस्फेट (LFP) बैटरियाँ सुरक्षित और लंबी उम्र वाली होती हैं",
+              "स्मार्ट ग्रिड सेंसर सेकंडों में वोल्टेज और लोड संतुलित करते हैं",
+              "इलेक्ट्रिक वाहन (V2G) भी आवश्यकता पड़ने पर ग्रिड को बिजली लौटा सकते हैं"
+            ],
+            "text": "• लिथियम-आयरन-फॉस्फेट (LFP) बैटरियाँ सुरक्षित और लंबी उम्र वाली होती हैं\n• स्मार्ट ग्रिड सेंसर सेकंडों में वोल्टेज और लोड संतुलित करते हैं\n• इलेक्ट्रिक वाहन (V2G) भी आवश्यकता पड़ने पर ग्रिड को बिजली लौटा सकते हैं",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 13.5,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-fce43d",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.58,
+            "w": 5.45,
+            "h": 1.32,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-73cd68",
+            "type": "text",
+            "role": "callout",
+            "x": 0.88,
+            "y": 5.72,
+            "w": 5,
+            "h": 1.05,
+            "zIndex": 20,
+            "text": "चौबीसों घंटे उपलब्ध सौर और बैटरी आधारित ऊर्जा टेंडर अब कोयले से सस्ती पीक बिजली उपलब्ध करा रहे हैं।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "dgm-1b97d1",
+            "type": "diagram",
+            "role": "diagram",
+            "x": 6.35,
+            "y": 2.25,
+            "w": 6.33,
+            "h": 3.05,
+            "zIndex": 12,
+            "diagramType": "flow",
+            "title": "सौर/पवन उत्पादन से स्मार्ट उपभोक्ता तक प्रवाह",
+            "nodes": [
+              {
+                "label": "स्वच्छ उत्पादन",
+                "detail": "सौर व पवन संयंत्रों से डीसी/एसी विद्युत"
+              },
+              {
+                "label": "बैटरी भंडारण (BESS)",
+                "detail": "अतिरिक्त ऊर्जा लिथियम/सोडियम बैटरी में संचित"
+              },
+              {
+                "label": "स्मार्ट ग्रिड AI",
+                "detail": "माँग के अनुसार रीयल-टाइम लोड संतुलन"
+              },
+              {
+                "label": "हरित उपयोग",
+                "detail": "ईवी चार्जिंग, घर और स्वच्छ उद्योग"
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderRadius": 0.14,
+              "color": "#151629",
+              "accent": "#FF705B"
+            }
+          },
+          {
+            "id": "img-e584fc",
+            "type": "image",
+            "role": "visual",
+            "x": 6.35,
+            "y": 5.48,
+            "w": 6.33,
+            "h": 1.42,
+            "zIndex": 10,
+            "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Stwlan.dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "originalSrc": "https://upload.wikimedia.org/wikipedia/commons/d/de/Stwlan.dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "ऊर्जा भंडारण",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          }
+        ]
+      },
+      {
+        "title": "आर्थिक, पर्यावरणीय और सामाजिक लाभ",
+        "layout": "text-image",
+        "mainContent": "स्वच्छ ऊर्जा संक्रमण ग्रीनहाउस गैस उत्सर्जन घटाने के साथ करोड़ों लोगों के स्वास्थ्य और ग्रामीण आय में सुधार लाता है।",
+        "bulletPoints": [
+          "वायु प्रदूषण में कमी से श्वसन और हृदय रोगों का बोझ घटता है",
+          "ईंधन आयात पर निर्भरता कम होने से विदेशी मुद्रा की बचत होती है",
+          "सोलर पंप और माइक्रोग्रिड ग्रामीण कृषि की उत्पादकता बढ़ाते हैं"
+        ],
+        "explanation": "विश्व स्तर पर नवीकरणीय ऊर्जा क्षेत्र में 1.6 करोड़ से अधिक लोग कार्यरत हैं।",
+        "example": "किसान अपनी बंजर भूमि पर कुसुम योजना के तहत सौर संयंत्र लगाकर अतिरिक्त आय कमा रहे हैं।",
+        "imageQuery": "Rural solar water pump agriculture green farm field",
+        "speakerNotes": "आर्थिक पक्ष पर जोर दें: स्वच्छ ऊर्जा केवल पर्यावरण नीति नहीं, बल्कि ऊर्जा आत्मनिर्भरता और रोजगार इंजन है।",
+        "slideNumber": 6,
+        "imageCaption": "ऊर्जा, सौर, जल, पवन, अपशिष्ट (20190828 एनआरसीएस एलएससी 0469)",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageSource": "wikimedia",
+        "imageCredit": "Wikimedia Commons",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Energy, Solar, water, wind, waste (20190828 NRCS LSC 0469)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 8256,
+            "height": 5504,
+            "relevanceScore": 43
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0453%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0453%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Energy, Solar, water, wind, waste (20190828 NRCS LSC 0453)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 8256,
+            "height": 5504,
+            "relevanceScore": 43
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0374%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0374%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Energy, Solar, water, wind, waste (20190828 NRCS LSC 0374)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 8046,
+            "height": 5364,
+            "relevanceScore": 43
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0484%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0484%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Energy, Solar, water, wind, waste (20190828 NRCS LSC 0484)",
+            "credit": "Wikimedia Commons",
+            "source": "wikimedia",
+            "width": 8248,
+            "height": 4639,
+            "relevanceScore": 43
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar energy",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 666,
+            "relevanceScore": 29
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Augrabies-windpump-001.jpg/1280px-Augrabies-windpump-001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Augrabies-windpump-001.jpg/1280px-Augrabies-windpump-001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar-powered pump",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 1333,
+            "relevanceScore": 28
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-f65b54",
+        "elements": [
+          {
+            "id": "line-29f465",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-8f8f03",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "06 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-0746e8",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "आर्थिक, पर्यावरणीय और सामाजिक लाभ",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-a06f65",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "स्वच्छ ऊर्जा संक्रमण ग्रीनहाउस गैस उत्सर्जन घटाने के साथ करोड़ों लोगों के स्वास्थ्य और ग्रामीण आय में सुधार लाता है।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-d78bf4",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-c37ba2",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "वायु प्रदूषण में कमी से श्वसन और हृदय रोगों का बोझ घटता है",
+              "ईंधन आयात पर निर्भरता कम होने से विदेशी मुद्रा की बचत होती है",
+              "सोलर पंप और माइक्रोग्रिड ग्रामीण कृषि की उत्पादकता बढ़ाते हैं"
+            ],
+            "text": "• वायु प्रदूषण में कमी से श्वसन और हृदय रोगों का बोझ घटता है\n• ईंधन आयात पर निर्भरता कम होने से विदेशी मुद्रा की बचत होती है\n• सोलर पंप और माइक्रोग्रिड ग्रामीण कृषि की उत्पादकता बढ़ाते हैं",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-31747e",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-e891cd",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "विश्व स्तर पर नवीकरणीय ऊर्जा क्षेत्र में 1.6 करोड़ से अधिक लोग कार्यरत हैं। — किसान अपनी बंजर भूमि पर कुसुम योजना के तहत सौर संयंत्र लगाकर अतिरिक्त आय कमा रहे हैं।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-e75501",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-6d1ee8",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg/1280px-Energy%2C_Solar%2C_water%2C_wind%2C_waste_%2820190828-NRCS-LSC-0469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "ऊर्जा, सौर, जल, पवन, अपशिष्ट (20190828 एनआरसीएस एलएससी 0469)",
+            "imageSource": "wikimedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-b5d1fc",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "ऊर्जा, सौर, जल, पवन, अपशिष्ट (20190828 एनआरसीएस एलएससी 0469)",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "title": "प्रमुख चुनौतियाँ और तकनीकी समाधान",
+        "layout": "comparison",
+        "mainContent": "ग्रिड आधुनिकीकरण, भूमि उपलब्धता और खनिज आपूर्ति श्रृंखला जैसे अवरोधों को नवाचार से हल किया जा रहा है।",
+        "bulletPoints": [
+          "चुनौती: मौसम पर निर्भरता → समाधान: बड़े पैमाने पर बैटरी व पंप स्टोरेज",
+          "चुनौती: ट्रांसमिशन बाधा → समाधान: हाई-वोल्टेज ग्रीन एनर्जी कॉरिडोर",
+          "चुनौती: पुराना कचरा → समाधान: 95% सोलर पैनल और बैटरी रीसाइक्लिंग नियम"
+        ],
+        "explanation": "एग्रीवोल्टाइक्स तकनीक एक ही खेत में फसल और सौर बिजली दोनों का उत्पादन संभव बनाती है।",
+        "example": "नए सोडियम-आयन भंडारण सेल दुर्लभ खनिजों पर निर्भरता कम कर रहे हैं।",
+        "imageQuery": "Electrical engineer inspecting modern solar smart grid infrastructure",
+        "speakerNotes": "संतुलित दृष्टिकोण दिखाएँ—कमियों को स्वीकार करते हुए उनके ठोस इंजीनियरिंग समाधान प्रस्तुत करें।",
+        "slideNumber": 7,
+        "imageCaption": "सोलर एरे को रोल आउट करें",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg/1280px-View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg/1280px-View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg/1280px-Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Solar energy",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 666,
+            "relevanceScore": 29
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg/1280px-View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg/1280px-View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Roll Out Solar Array",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 667,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Engineers_working_on_a_generator.jpg/1280px-Engineers_working_on_a_generator.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Engineers_working_on_a_generator.jpg/1280px-Engineers_working_on_a_generator.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Facilities engineering",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 1333,
+            "relevanceScore": 16
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/ECTsim_modeling.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8d/ECTsim_modeling.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Three-dimensional electrical capacitance tomography",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 512,
+            "height": 583,
+            "relevanceScore": 16
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-f65c9a",
+        "elements": [
+          {
+            "id": "line-a994d7",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-745521",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "07 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "txt-d97256",
+            "type": "text",
+            "role": "title",
+            "x": 0.65,
+            "y": 0.56,
+            "w": 11.6,
+            "h": 0.92,
+            "zIndex": 20,
+            "text": "प्रमुख चुनौतियाँ और तकनीकी समाधान",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 30,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "txt-cb5b65",
+            "type": "text",
+            "role": "subtitle",
+            "x": 0.65,
+            "y": 1.52,
+            "w": 12,
+            "h": 0.65,
+            "zIndex": 20,
+            "text": "ग्रिड आधुनिकीकरण, भूमि उपलब्धता और खनिज आपूर्ति श्रृंखला जैसे अवरोधों को नवाचार से हल किया जा रहा है।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-449533",
+            "type": "shape",
+            "role": "card",
+            "x": 0.65,
+            "y": 2.25,
+            "w": 6.55,
+            "h": 3.18,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.14,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-46f56e",
+            "type": "text",
+            "role": "bullets",
+            "x": 0.9,
+            "y": 2.43,
+            "w": 6.05,
+            "h": 2.82,
+            "zIndex": 20,
+            "items": [
+              "चुनौती: मौसम पर निर्भरता → समाधान: बड़े पैमाने पर बैटरी व पंप स्टोरेज",
+              "चुनौती: ट्रांसमिशन बाधा → समाधान: हाई-वोल्टेज ग्रीन एनर्जी कॉरिडोर",
+              "चुनौती: पुराना कचरा → समाधान: 95% सोलर पैनल और बैटरी रीसाइक्लिंग नियम"
+            ],
+            "text": "• चुनौती: मौसम पर निर्भरता → समाधान: बड़े पैमाने पर बैटरी व पंप स्टोरेज\n• चुनौती: ट्रांसमिशन बाधा → समाधान: हाई-वोल्टेज ग्रीन एनर्जी कॉरिडोर\n• चुनौती: पुराना कचरा → समाधान: 95% सोलर पैनल और बैटरी रीसाइक्लिंग नियम",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-5535ed",
+            "type": "shape",
+            "role": "callout-bg",
+            "x": 0.65,
+            "y": 5.6,
+            "w": 6.55,
+            "h": 1.3,
+            "zIndex": 4,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.25,
+              "borderRadius": 0.12,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-feb7b8",
+            "type": "text",
+            "role": "callout",
+            "x": 0.9,
+            "y": 5.74,
+            "w": 6.05,
+            "h": 1.02,
+            "zIndex": 20,
+            "text": "एग्रीवोल्टाइक्स तकनीक एक ही खेत में फसल और सौर बिजली दोनों का उत्पादन संभव बनाती है। — नए सोडियम-आयन भंडारण सेल दुर्लभ खनिजों पर निर्भरता कम कर रहे हैं।",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "color": "#151629",
+              "align": "left"
+            }
+          },
+          {
+            "id": "shp-7cbfc5",
+            "type": "shape",
+            "role": "image-frame",
+            "x": 7.45,
+            "y": 2.25,
+            "w": 5.23,
+            "h": 4.65,
+            "zIndex": 2,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#DDD6C7",
+              "borderWidth": 1,
+              "borderRadius": 0.16,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "img-58a62a",
+            "type": "image",
+            "role": "hero-image",
+            "x": 7.6,
+            "y": 2.4,
+            "w": 4.93,
+            "h": 4,
+            "zIndex": 10,
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg/1280px-View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "originalSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg/1280px-View_of_the_ISS_taken_during_Crew-2_flyaround_%28ISS066-E-080651%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "सोलर एरे को रोल आउट करें",
+            "imageSource": "wikipedia",
+            "style": {
+              "borderRadius": 0.12,
+              "fit": "cover",
+              "opacity": 1
+            },
+            "crop": {
+              "zoom": 1,
+              "offsetX": 0,
+              "offsetY": 0
+            }
+          },
+          {
+            "id": "txt-a1d9c6",
+            "type": "text",
+            "role": "caption",
+            "x": 7.6,
+            "y": 6.48,
+            "w": 4.93,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "सोलर एरे को रोल आउट करें",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 9.5,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "left"
+            }
+          }
+        ]
+      },
+      {
+        "slideNumber": 8,
+        "title": "धन्यवाद!",
+        "layout": "thank-you",
+        "mainContent": "आपके समय और ध्यान के लिए धन्यवाद — प्रश्न एवं चर्चा",
+        "bulletPoints": [],
+        "explanation": "",
+        "example": "",
+        "imageQuery": "wind turbines sea coast",
+        "diagram": null,
+        "chartData": null,
+        "tableData": null,
+        "speakerNotes": "श्रोताओं को उनके समय और ध्यान के लिए धन्यवाद दें तथा प्रश्न-उत्तर सत्र आमंत्रित करें।",
+        "imageCaption": "पवन फार्म",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wind_turbines_in_southern_California_2016.jpg/1280px-Wind_turbines_in_southern_California_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "originalImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wind_turbines_in_southern_California_2016.jpg/1280px-Wind_turbines_in_southern_California_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageSource": "wikipedia",
+        "imageCredit": "Wikipedia",
+        "imageCandidates": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wind_turbines_in_southern_California_2016.jpg/1280px-Wind_turbines_in_southern_California_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wind_turbines_in_southern_California_2016.jpg/1280px-Wind_turbines_in_southern_California_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Wind farm",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Burbo_Bank_Offshore_Windfarm%2C_Irish_Sea_off_the_Wirral.jpg/1280px-Burbo_Bank_Offshore_Windfarm%2C_Irish_Sea_off_the_Wirral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Burbo_Bank_Offshore_Windfarm%2C_Irish_Sea_off_the_Wirral.jpg/1280px-Burbo_Bank_Offshore_Windfarm%2C_Irish_Sea_off_the_Wirral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Burbo Bank Offshore Wind Farm",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 665,
+            "relevanceScore": 31
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Gwynt_y_M%C3%B4r_wind_farm_2016.jpg/1280px-Gwynt_y_M%C3%B4r_wind_farm_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Gwynt_y_M%C3%B4r_wind_farm_2016.jpg/1280px-Gwynt_y_M%C3%B4r_wind_farm_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Gwynt y Môr",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 563,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Siemens_Hywind-concept_floating_turbine_assembled_in_the_%C3%85m%C3%B8y_Fjord_near_Stavanger.jpg/1280px-Siemens_Hywind-concept_floating_turbine_assembled_in_the_%C3%85m%C3%B8y_Fjord_near_Stavanger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Siemens_Hywind-concept_floating_turbine_assembled_in_the_%C3%85m%C3%B8y_Fjord_near_Stavanger.jpg/1280px-Siemens_Hywind-concept_floating_turbine_assembled_in_the_%C3%85m%C3%B8y_Fjord_near_Stavanger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Floating offshore wind",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 666,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Walney_Offshore_Windfarm_-_geograph.org.uk_-_2391702.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Walney_Offshore_Windfarm_-_geograph.org.uk_-_2391702.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "caption": "Walney Wind Farm",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1280,
+            "height": 960,
+            "relevanceScore": 19
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rampion_wind_farm%2C_September_2019.jpg/1280px-Rampion_wind_farm%2C_September_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rampion_wind_farm%2C_September_2019.jpg/1280px-Rampion_wind_farm%2C_September_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "caption": "Rampion Wind Farm",
+            "credit": "Wikipedia",
+            "source": "wikipedia",
+            "width": 1000,
+            "height": 750,
+            "relevanceScore": 19
+          }
+        ],
+        "imageStatus": "resolved",
+        "id": "slide-a586a8",
+        "elements": [
+          {
+            "id": "line-0fff4a",
+            "type": "line",
+            "role": "accent-bar",
+            "x": 0.65,
+            "y": 0.34,
+            "w": 0.95,
+            "h": 0.25,
+            "zIndex": 5,
+            "orientation": "horizontal",
+            "style": {
+              "fill": "#FF705B",
+              "borderRadius": 0.03,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-ad9287",
+            "type": "text",
+            "role": "slide-number",
+            "x": 11.4,
+            "y": 0.32,
+            "w": 1.3,
+            "h": 0.34,
+            "zIndex": 20,
+            "text": "08 / 08",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 10,
+              "fontWeight": "bold",
+              "color": "#5D5C6B",
+              "align": "right"
+            }
+          },
+          {
+            "id": "shp-c04bf7",
+            "type": "shape",
+            "role": "card",
+            "x": 1.15,
+            "y": 1.25,
+            "w": 11.03,
+            "h": 5.05,
+            "zIndex": 3,
+            "shapeType": "roundRect",
+            "style": {
+              "fill": "#FFFFFF",
+              "borderColor": "#FF705B",
+              "borderWidth": 1.6,
+              "borderRadius": 0.22,
+              "opacity": 1
+            }
+          },
+          {
+            "id": "txt-9f0011",
+            "type": "text",
+            "role": "kicker",
+            "x": 1.6,
+            "y": 1.85,
+            "w": 10.13,
+            "h": 0.36,
+            "zIndex": 20,
+            "text": "नवीकरणीय ऊर्जा",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 11,
+              "fontWeight": "bold",
+              "color": "#FF705B",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-51bdff",
+            "type": "text",
+            "role": "title",
+            "x": 1.6,
+            "y": 2.45,
+            "w": 10.13,
+            "h": 1.35,
+            "zIndex": 20,
+            "text": "धन्यवाद!",
+            "style": {
+              "fontFamily": "Playfair Display",
+              "fontSize": 48,
+              "fontWeight": "bold",
+              "color": "#151629",
+              "align": "center"
+            }
+          },
+          {
+            "id": "txt-6df03e",
+            "type": "text",
+            "role": "subtitle",
+            "x": 2,
+            "y": 3.95,
+            "w": 9.33,
+            "h": 1.2,
+            "zIndex": 20,
+            "text": "आपके समय और ध्यान के लिए धन्यवाद — प्रश्न एवं चर्चा",
+            "style": {
+              "fontFamily": "DM Sans",
+              "fontSize": 18,
+              "fontWeight": "normal",
+              "color": "#5D5C6B",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "language": "Hindi",
+    "mode": "ai",
+    "isDemo": false,
+    "researchStatus": "live",
+    "sources": [
+      {
+        "title": "अक्षय ऊर्जा",
+        "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%AF_%E0%A4%8A%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BE",
+        "snippet": "अक्षय उर्जा या नवीकरणीय ऊर्जा (अंग्रेजी:renewable energy) में वे सारी उर्जा शामिल हैं जो प्रदूषणकारक नहीं हैं तथा जिनके स्रोत का क्षय नहीं होता, या जिनके स्रोत का पुनः-भरण होता रहता है। सौर ऊर्जा, पवन ऊर्जा, जलविद्युत उर्जा, ज्वार-भाटा से प्राप्त उर्जा, बायोगैस, जैव इंधन आदि नवीनीकरणीय उर्जा के कुछ उदाहरण हैं। भारत में है ऊर्जा आधुनिक जीव",
+        "provider": "Wikipedia Article"
+      }
+    ],
+    "languageAudit": {
+      "valid": false,
+      "targetLanguage": "Hindi",
+      "score": 88,
+      "issues": [
+        {
+          "slideNumber": 3,
+          "field": "bulletPoints[3]",
+          "reason": "Slide 3 (bulletPoints[3]) contains English words in Hindi mode: m."
+        }
+      ]
+    },
+    "qualityAudit": {
+      "overallStatus": "FAIL",
+      "passedCount": 5,
+      "warningCount": 1,
+      "failedCount": 1
+    },
+    "generatedAt": "2026-12-11T15:40:06.338Z",
+    "theme": "editorial",
+    "dimensions": {
+      "width": 13.333,
+      "height": 7.5,
+      "unit": "in"
+    }
+  },
+  "validation": {
+    "overallStatus": "PASS",
+    "passedCount": 7,
+    "warningCount": 0,
+    "failedCount": 0,
+    "repetitionStatus": "PASS",
+    "checks": [
+      {
+        "id": "slide-count",
+        "category": "Slide Count",
+        "status": "PASS",
+        "message": "Slide count matches requirements (8 of 8 slides).",
+        "affectedSlides": []
+      },
+      {
+        "id": "repetition",
+        "category": "Repetition",
+        "status": "PASS",
+        "message": "No repetitive slide content or duplicate titles detected across the deck.",
+        "affectedSlides": []
+      },
+      {
+        "id": "structure",
+        "category": "Structure",
+        "status": "PASS",
+        "message": "Logical progression confirmed from introduction and core concepts to conclusion.",
+        "affectedSlides": []
+      },
+      {
+        "id": "relevance",
+        "category": "Relevance",
+        "status": "PASS",
+        "message": "Content strongly aligns with the presentation topic and objective (100% key-term coverage).",
+        "affectedSlides": []
+      },
+      {
+        "id": "audience",
+        "category": "Audience Suitability",
+        "status": "PASS",
+        "message": "Language, bullet density (10.4 words/bullet avg), and tone match \"सामान्य दर्शक एवं छात्र\".",
+        "affectedSlides": []
+      },
+      {
+        "id": "completeness",
+        "category": "Completeness",
+        "status": "PASS",
+        "message": "All slides include title, core content, structured bullets, explanation, and visual suggestions.",
+        "affectedSlides": []
+      },
+      {
+        "id": "speaker-notes",
+        "category": "Speaker Notes",
+        "status": "PASS",
+        "message": "Speaker notes are available and substantive across all 8 slides.",
+        "affectedSlides": []
+      }
+    ],
+    "suggestedImprovements": [],
+    "validatedAt": "2026-12-11T15:44:43.068Z"
+  },
+  "executedAt": "2026-12-11T15:40:06.341Z"
+}

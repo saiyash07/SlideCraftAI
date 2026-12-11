@@ -1,0 +1,62 @@
+[
+  {
+    "id": "usr-3439b0fb3c85",
+    "displayName": "Stuti Saxena",
+    "username": "stutxyy",
+    "email": "stuti@gmail.com",
+    "passwordHash": "7f8c549958ba32606a1900a14fe15537a3f3d0cdba4762136959b453b2f9b0e8f3dbb06409202b964a9b474e833faa3259ed3a3ed3733cdf0a9c194811beccf9",
+    "salt": "503559c17f760022b42948690f82f65f",
+    "age": "",
+    "gender": "",
+    "avatarId": "vega",
+    "customAvatarUrl": "",
+    "preferredLanguage": "English",
+    "defaultTheme": "cyber-pulse",
+    "settings": {
+      "themeMode": "light",
+      "accentColor": "#FF705B",
+      "interfaceDensity": "comfortable",
+      "reducedMotion": false,
+      "defaultSlideCount": 8,
+      "defaultDepth": "Moderate",
+      "defaultLanguage": "English",
+      "defaultTone": "Professional",
+      "defaultTransition": "fade",
+      "autoGenerateSpeakerNotes": true,
+      "autoSearchImages": true,
+      "autoSaveLocal": true
+    },
+    "createdAt": "2026-12-10T15:24:18.534Z",
+    "updatedAt": "2026-12-10T15:24:22.598Z"
+  },
+  {
+    "id": "usr-bd6d69deb835",
+    "displayName": "Stuti Saxena",
+    "username": "stuti",
+    "email": "stuti12@gmail.com",
+    "passwordHash": "8c29d20f9aed460ad9d49e1c0eedcfeae172df286b894e5dc9e826151931b2c74a9054c462212fdd0489bd3f99b0d9bd2db19102df2feef4654ae9aaf03dbce3",
+    "salt": "fd3cb7c63d088a0fc7cf6f8c0cf2501e",
+    "age": "",
+    "gender": "",
+    "avatarId": "aria",
+    "customAvatarUrl": "",
+    "preferredLanguage": "English",
+    "defaultTheme": "cyber-pulse",
+    "settings": {
+      "themeMode": "light",
+      "accentColor": "#FF705B",
+      "interfaceDensity": "comfortable",
+      "reducedMotion": false,
+      "defaultSlideCount": 8,
+      "defaultDepth": "Moderate",
+      "defaultLanguage": "English",
+      "defaultTone": "Professional",
+      "defaultTransition": "fade",
+      "autoGenerateSpeakerNotes": true,
+      "autoSearchImages": true,
+      "autoSaveLocal": true
+    },
+    "createdAt": "2026-12-11T19:06:36.337Z",
+    "updatedAt": "2026-12-11T19:06:55.762Z"
+  }
+]
